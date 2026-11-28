@@ -1,0 +1,7 @@
+# ai-memory project marker (read by the lifecycle hooks, walked up from cwd).
+# Pins ALL memory for this repo to the "catraca_bike" project (bare name,
+# the Oct-18 convention), overriding the parent bikedex marker for this subtree.
+# Without it, sessions here fall back to the git remote (faoliveira-catraca_bike).
+# Format: key = "value" (double-quoted).
+workspace = "default"
+project = "catraca_bike"
