@@ -47,5 +47,9 @@
       "tipo": "loja",
       "acessado_em": "2026-11-18"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "twodogs/classic-s3-350w.webp",
+    "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-classic-s3-350w/"
+  }
 }

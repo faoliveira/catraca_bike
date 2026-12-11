@@ -42,5 +42,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "twodogs/extreme-e1-500w.webp",
+    "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-extreme-e1-500w/"
+  }
 }

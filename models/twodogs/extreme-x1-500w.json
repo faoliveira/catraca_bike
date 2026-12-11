@@ -44,5 +44,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "twodogs/extreme-x1-500w.webp",
+    "fonte_url": "https://twodogs.com/produto/bicicleta-mtb-eletrica-two-dogs-extreme-x1-500w-48v/"
+  }
 }

@@ -42,5 +42,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "twodogs/bigfoot-t1-750w.webp",
+    "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-bigfoot-t1-750w/"
+  }
 }
