@@ -1,0 +1,55 @@
+{
+  "marca": "LikeBike",
+  "modelo": "Cityfun S",
+  "ano": null,
+  "slug": "cityfun-s",
+  "categoria": "ebike",
+  "url_fabricante": "https://likebikebr.com/products/cityfun-s-adult-folding-e-bike-for-urban-commuting-500w-motor-top-speed-38km-h-46km-range-20-inch-anti-slip-tires",
+  "preco_sugerido_brl": 7700,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco mecânico, rotores 160 mm",
+    "peso_kg": 32.2,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 499.2,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 47,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://likebikebr.com/products/cityfun-s-adult-folding-e-bike-for-urban-commuting-500w-motor-top-speed-38km-h-46km-range-20-inch-anti-slip-tires",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://likebikebr.com/products/cityfun-s-adult-folding-e-bike-for-urban-commuting-500w-motor-top-speed-38km-h-46km-range-20-inch-anti-slip-tires"
+    }
+  ],
+  "imagem": {
+    "arquivo": "likebike/cityfun-s.webp",
+    "fonte_url": "https://likebikebr.com/products/cityfun-s-adult-folding-e-bike-for-urban-commuting-500w-motor-top-speed-38km-h-46km-range-20-inch-anti-slip-tires"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "marca": "LikeBike",
+  "modelo": "U11",
+  "ano": null,
+  "slug": "u11",
+  "categoria": "ebike",
+  "url_fabricante": "https://likebikebr.com/products/likebike-bicicleta-eletrica-u11-com-pneus-largos-e-alta-autonomia",
+  "preco_sugerido_brl": 12000,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico, rotores 180 mm",
+    "peso_kg": 37.43,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 873.6,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 70,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://likebikebr.com/products/likebike-bicicleta-eletrica-u11-com-pneus-largos-e-alta-autonomia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://likebikebr.com/products/likebike-bicicleta-eletrica-u11-com-pneus-largos-e-alta-autonomia"
+    }
+  ],
+  "imagem": {
+    "arquivo": "likebike/u11.webp",
+    "fonte_url": "https://likebikebr.com/products/likebike-bicicleta-eletrica-u11-com-pneus-largos-e-alta-autonomia"
+  }
+}
