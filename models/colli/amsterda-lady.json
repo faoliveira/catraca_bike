@@ -11,6 +11,7 @@
     "material": "Alumínio 6061 (Colli Urbano Low)",
     "tamanhos": null,
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": "Shimano ESSA 1x8 (cassete 11-45D)",
     "velocidades": 8,
     "tipo_freio": "Disco Shimano MT-200, rotor 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

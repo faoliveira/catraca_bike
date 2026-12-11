@@ -16,6 +16,7 @@
       "XG"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 25
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano Tourney (RD-TY300/TX30) 1x7, cassete Shunfeng 14-34D",
     "velocidades": 7,
     "tipo_freio": "Disco hidráulico Logan M500, rotores 160/180 mm",
-    "peso_kg": 18.59
+    "peso_kg": 18.59,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Caloi C40 (motor de cubo), 36V, com sensor de cadência",
     "potencia_w": 250,
     "torque_nm": 40,
     "bateria_wh": 176.4,
+    "bateria_removivel": null,
     "autonomia_declarada_km": 25,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null

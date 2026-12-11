@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM XX1 Eagle AXS",
     "velocidades": null,
     "tipo_freio": "Disco hidráulico Shimano XT M8100, rotor 160 mm",
-    "peso_kg": 10.4
+    "peso_kg": 10.4,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -15,6 +15,7 @@
       "56"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -22,7 +23,8 @@
     "grupo": "microSHIFT Advent X 1x10",
     "velocidades": 10,
     "tipo_freio": "Disco mecânico Shimano",
-    "peso_kg": 13.5
+    "peso_kg": 13.5,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

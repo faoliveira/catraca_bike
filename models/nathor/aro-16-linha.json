@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": 9.5,
+    "carga_max_kg": null,
     "tipo_freio": "Freio traseiro acionado pela maçaneta direita",
     "velocidades": 1
   },
@@ -61,6 +62,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "16",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Aço carbono",
     "suspensao": "rigida",

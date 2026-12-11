@@ -15,6 +15,7 @@
       "L (19)"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,16 +23,19 @@
     "grupo": "Shimano Deore 1x11",
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Shimano BR-MT410, rotor 160 mm",
-    "peso_kg": 23.8
+    "peso_kg": 23.8,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Motor central Bafang M430",
     "potencia_w": 350,
     "torque_nm": 110,
     "bateria_wh": 655,
+    "bateria_removivel": null,
     "autonomia_declarada_km": 100,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 45,
     "largura_cm": 74,
     "entre_eixos_cm": null

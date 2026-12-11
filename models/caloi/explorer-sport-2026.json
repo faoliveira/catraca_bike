@@ -17,6 +17,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Cues 1x9",
     "velocidades": 9,
     "tipo_freio": "Disco hidráulico Logan, rotores de 160/180 mm",
-    "peso_kg": 14.61
+    "peso_kg": 14.61,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

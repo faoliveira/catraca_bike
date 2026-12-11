@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,16 +23,19 @@
     "grupo": "Shimano Deore 11V",
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Shimano BR-MT410, rotor dianteiro 180 mm e traseiro 160 mm",
-    "peso_kg": 22
+    "peso_kg": 22,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Oggi T-110 (central)",
     "potencia_w": 250,
     "torque_nm": 110,
     "bateria_wh": 504,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
     "vel_max_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null

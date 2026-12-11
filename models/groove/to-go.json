@@ -11,6 +11,7 @@
     "material": "Magnésio",
     "tamanhos": null,
     "aro": "20",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -18,16 +19,19 @@
     "grupo": "Shimano 1x7",
     "velocidades": 7,
     "tipo_freio": "Disco hidráulico BH-M880",
-    "peso_kg": 20
+    "peso_kg": 20,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Motor no cubo traseiro 36V",
     "potencia_w": 250,
     "torque_nm": 35,
     "bateria_wh": 280,
+    "bateria_removivel": null,
     "autonomia_declarada_km": 55,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 62,
     "entre_eixos_cm": null

@@ -16,6 +16,7 @@
       "G"
     ],
     "aro": "27.5/29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM SX Eagle 1x12 (câmbio traseiro NX Eagle)",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 180/160 mm",
-    "peso_kg": 14.15
+    "peso_kg": 14.15,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

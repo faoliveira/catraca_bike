@@ -13,6 +13,7 @@
       "17"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -20,7 +21,8 @@
     "grupo": "Index 3x7V (RD-L100)",
     "velocidades": 21,
     "tipo_freio": "Disco mecânico Bolids LD-BB8R, rotores 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

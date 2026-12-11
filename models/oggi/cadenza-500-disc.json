@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano 105 2x11",
     "velocidades": 22,
     "tipo_freio": "Disco hidráulico Shimano 105 BR-R7020, rotores SM-RT70S 160 mm (diant.) e 140 mm (tras.)",
-    "peso_kg": 8.4
+    "peso_kg": 8.4,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

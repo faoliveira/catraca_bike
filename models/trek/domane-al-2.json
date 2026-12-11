@@ -19,6 +19,7 @@
       "61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -26,7 +27,8 @@
     "grupo": "Shimano Claris R2000 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco mecânico Tektro C550, pistão duplo, flat mount, rotores 160 mm",
-    "peso_kg": 10.35
+    "peso_kg": 10.35,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

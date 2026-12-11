@@ -11,6 +11,7 @@
     "material": "Alumínio 6061 T4-T6",
     "tamanhos": null,
     "aro": "24",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -18,7 +19,8 @@
     "grupo": "Shimano Altus 1x8",
     "velocidades": 8,
     "tipo_freio": "Disco hidráulico Shimano BR-MT410, rotores 160 mm",
-    "peso_kg": 12.1
+    "peso_kg": 12.1,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano Deore XT Di2 12V",
     "velocidades": 12,
     "tipo_freio": "Disco Shimano Deore XT BL-M8200/BR-M8220 4 pistões, rotores 180/160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

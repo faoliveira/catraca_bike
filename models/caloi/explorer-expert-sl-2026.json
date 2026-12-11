@@ -17,6 +17,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Cues U6000 1x11 (cassete LG300 11-50T)",
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160/180 mm",
-    "peso_kg": 13.98
+    "peso_kg": 13.98,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

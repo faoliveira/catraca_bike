@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Shimano Tourney 3x7",
     "peso_kg": 14.5,
+    "carga_max_kg": null,
     "tipo_freio": "Disco mecânico, discos 160 mm",
     "velocidades": 21
   },
@@ -21,6 +22,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "29",
+    "pneu_largura": null,
     "curso_mm": 100,
     "material": "Alumínio 6061",
     "suspensao": "hardtail",

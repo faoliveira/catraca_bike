@@ -11,6 +11,7 @@
     "material": "Alumínio",
     "tamanhos": ["P", "M", "G"],
     "aro": "29",
+    "pneu_largura": "2.4",
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -18,7 +19,8 @@
     "grupo": "Shimano Cues 1x10",
     "velocidades": 10,
     "tipo_freio": "Disco hidráulico",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": 120
   },
   "ebike": null,
   "fontes": [

@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "27.5",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 130
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Cues 1x10",
     "velocidades": 10,
     "tipo_freio": "Disco hidráulico Shimano BL-MT401/BR-MT410, rotores 180/160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -18,6 +18,7 @@
       "GG"
     ],
     "aro": "27.5/29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -25,7 +26,8 @@
     "grupo": "Shimano CUES U4000 1x9",
     "velocidades": 9,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 180/160 mm",
-    "peso_kg": 15.1
+    "peso_kg": 15.1,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

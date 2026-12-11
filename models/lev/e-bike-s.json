@@ -11,6 +11,7 @@
     "material": "Aço",
     "tamanhos": null,
     "aro": "22",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -18,16 +19,19 @@
     "grupo": null,
     "velocidades": 1,
     "tipo_freio": "Freios tambor",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Motor elétrico 350 W",
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 432,
+    "bateria_removivel": null,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 27,
     "largura_cm": null,
     "entre_eixos_cm": null

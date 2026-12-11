@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 110
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano XTR Di2 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano XTR, rotores 160 mm",
-    "peso_kg": 10.6
+    "peso_kg": 10.6,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

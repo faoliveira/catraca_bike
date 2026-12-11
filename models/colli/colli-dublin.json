@@ -11,6 +11,7 @@
     "material": "Alumínio com Cabeamento Interno",
     "tamanhos": null,
     "aro": "20",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": "Shimano Acera 1x8 (M315/M360, 28D)",
     "velocidades": 8,
     "tipo_freio": "Disco hidráulico Colli",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

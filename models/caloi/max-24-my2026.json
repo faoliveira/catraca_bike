@@ -13,6 +13,7 @@
       "M"
     ],
     "aro": "24",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -20,7 +21,8 @@
     "grupo": "Caloi Indexado 3x7V",
     "velocidades": 21,
     "tipo_freio": "V-brake de aço",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

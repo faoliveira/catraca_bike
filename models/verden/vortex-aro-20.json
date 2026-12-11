@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Shimano Tourney 1x7V",
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "Disco mecânico",
     "velocidades": 7
   },
@@ -26,6 +27,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "20",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Alumínio",
     "suspensao": null,

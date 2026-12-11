@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": 10.6,
+    "carga_max_kg": null,
     "tipo_freio": "V-brake dianteiro e traseiro",
     "velocidades": 1
   },
@@ -36,6 +37,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "20",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Aço carbono",
     "suspensao": "rigida",

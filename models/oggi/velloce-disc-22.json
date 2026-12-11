@@ -18,6 +18,7 @@
       "XL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "Shimano Claris 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco Shimano Claris BR-R317",
-    "peso_kg": 11.7
+    "peso_kg": 11.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

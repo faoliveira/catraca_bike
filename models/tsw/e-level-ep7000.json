@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Hidráulico Shimano MT401 rotores 180 mm",
-    "peso_kg": 23.8
+    "peso_kg": 23.8,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Shimano DU-E7000 (central)",
     "potencia_w": 250,
     "torque_nm": 60,
     "bateria_wh": 504,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": null,
     "vel_max_kmh": 25,
     "largura_cm": 80,
     "entre_eixos_cm": null

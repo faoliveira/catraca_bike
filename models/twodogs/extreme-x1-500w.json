@@ -13,6 +13,7 @@
       "18"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -20,16 +21,19 @@
     "grupo": "Shimano 7 velocidades",
     "velocidades": 7,
     "tipo_freio": "Disco mecânico",
-    "peso_kg": 26
+    "peso_kg": 26,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Hub 500W 48V Brushless",
     "potencia_w": 500,
     "torque_nm": null,
     "bateria_wh": 480,
+    "bateria_removivel": null,
     "autonomia_declarada_km": 40,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 66,
     "entre_eixos_cm": null

@@ -16,6 +16,7 @@
       "21"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano CUES 2x9",
     "velocidades": 18,
     "tipo_freio": "Disco hidráulico Shimano, rotor 160 mm",
-    "peso_kg": 15
+    "peso_kg": 15,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

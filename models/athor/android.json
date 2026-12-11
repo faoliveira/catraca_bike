@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Shimano Tourney 3x7V (TY301/EF-41)",
     "peso_kg": 14.1,
+    "carga_max_kg": null,
     "tipo_freio": "Disco mecânico, discos 160 mm",
     "velocidades": 21
   },
@@ -26,6 +27,7 @@
   "preco_sugerido_brl": 1000,
   "quadro": {
     "aro": "29",
+    "pneu_largura": null,
     "curso_mm": 100,
     "material": "Alumínio 6061",
     "suspensao": "hardtail",

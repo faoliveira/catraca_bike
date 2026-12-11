@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 44
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM GX Eagle",
     "velocidades": null,
     "tipo_freio": "Disco Shimano M7100, rotores 180/160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

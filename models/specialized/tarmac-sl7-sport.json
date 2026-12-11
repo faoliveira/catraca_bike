@@ -19,6 +19,7 @@
       "61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -26,7 +27,8 @@
     "grupo": "Shimano 105 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico Shimano 105, rotores 160/140 mm",
-    "peso_kg": 8.25
+    "peso_kg": 8.25,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

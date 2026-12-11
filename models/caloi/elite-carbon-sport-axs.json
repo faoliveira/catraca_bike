@@ -15,6 +15,7 @@
       "G"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 110
   },
@@ -22,7 +23,8 @@
     "grupo": "SRAM S1000/GX T-Type AXS 1x12 eletrônico (cassete E70 10-52T)",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Level, rotores 160/180 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

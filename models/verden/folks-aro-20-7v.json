@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "7 velocidades",
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "Alumínio (V-Brake)",
     "velocidades": 7
   },
@@ -36,6 +37,7 @@
   "preco_sugerido_brl": 470,
   "quadro": {
     "aro": "20",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": null,
     "suspensao": null,

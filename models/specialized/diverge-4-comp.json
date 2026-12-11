@@ -18,6 +18,7 @@
       "61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "SRAM Apex AXS / S1000 Eagle AXS 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Apex",
-    "peso_kg": 9.7
+    "peso_kg": 9.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM X1 Eagle AXS 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano MT500, rotores SM-RT30 180 mm",
-    "peso_kg": 13.5
+    "peso_kg": 13.5,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

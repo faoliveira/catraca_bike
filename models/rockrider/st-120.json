@@ -14,6 +14,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -21,7 +22,8 @@
     "grupo": "microSHIFT 3x8",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico Logan HDM500, rotores 160 mm",
-    "peso_kg": 15.4
+    "peso_kg": 15.4,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

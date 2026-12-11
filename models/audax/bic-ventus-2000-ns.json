@@ -15,6 +15,7 @@
       "54"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Tiagra 2x10",
     "velocidades": 20,
     "tipo_freio": "Pinça de freio Shimano BR-4700 (ferradura)",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

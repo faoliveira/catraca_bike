@@ -36,6 +36,7 @@ const MENSAGENS_DE_PADRAO: Array<[(padrao: string) => boolean, string]> = [
   [(p) => p.includes("magazinevoce"), "use a URL do mesmo produto em magazineluiza.com.br, não a do Magazine Você"],
   [(p) => p.includes("-02-29"), "use uma data no formato AAAA-MM-DD"],
   [(p) => p.includes("700c"), "use o aro em polegadas (29, 27.5, 27.5/29) ou 700c, sem aspas"],
+  [(p) => p.includes("mm)"), "use a largura do pneu em polegadas (2.4, 4.0) ou em milímetros (38mm), sem aspas"],
   // Antes da foto de modelo: o padrão da dica também contém "\\.webp", e vale a primeira mensagem que casa.
   [(p) => p.startsWith("^acessorios"), "use o caminho da foto no formato acessorios/<slug>.webp"],
   [(p) => p.includes("reddit\\.com"), "use o endereço de uma conversa do Reddit, sem parâmetros: https://www.reddit.com/r/<subreddit>/comments/<id>/"],
@@ -91,7 +92,10 @@ export function traduzirErros(erros: ErrorObject[], dados: unknown): Array<{ cam
   for (const grupo of porCampo.values()) {
     const aceitaNull = grupo.some((e) => e.keyword === "type" && e.params.type === "null");
     const relevantes = grupo.filter((e) => !(e.keyword === "type" && e.params.type === "null"));
-    const especifico = relevantes.find((e) => e.keyword !== "type") ?? relevantes[0] ?? grupo[0];
+    // Sobrou só a queixa do ramo null: o erro de verdade está num campo de dentro (ebike.potencia_w, por exemplo),
+    // que tem o próprio grupo. Sem este corte, o bloco ganhava um "use null ou null" a mais.
+    if (relevantes.length === 0) continue;
+    const especifico = relevantes.find((e) => e.keyword !== "type") ?? relevantes[0];
     if (!especifico) continue;
     const nome = especifico.instancePath.split("/").pop() ?? "";
     const campo = campoDe(especifico);

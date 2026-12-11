@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM S200 Eagle 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM DB4, rotores 180/160 mm",
-    "peso_kg": 14.16
+    "peso_kg": 14.16,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -13,6 +13,7 @@
       "M"
     ],
     "aro": "26",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 30
   },
@@ -20,7 +21,8 @@
     "grupo": "Caloi Indexado 3x7",
     "velocidades": 21,
     "tipo_freio": "V-brake de alumínio",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

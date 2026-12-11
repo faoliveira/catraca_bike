@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Indexado 3x7V",
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "Disco mecânico",
     "velocidades": 21
   },
@@ -26,6 +27,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "29",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Alumínio",
     "suspensao": "hardtail",

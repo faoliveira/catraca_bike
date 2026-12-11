@@ -11,6 +11,7 @@
     "material": "Alumínio (Quadro SMITT 29, cabeamento embutido)",
     "tamanhos": null,
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": "Stout/LTWO 1x12 (pedivela 38D, cassete FIRST 11-50D)",
     "velocidades": 12,
     "tipo_freio": "Disco mecânico (a cabo) First, rotor 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

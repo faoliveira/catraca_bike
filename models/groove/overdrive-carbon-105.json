@@ -16,6 +16,7 @@
       "XL (56)"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano 105 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico Shimano 105 BR-R7170, rotores SM-RT70 160/140 mm",
-    "peso_kg": 8.2
+    "peso_kg": 8.2,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

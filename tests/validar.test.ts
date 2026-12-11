@@ -115,6 +115,18 @@ describe("modelos", () => {
     expect(problemas).toContainEqual({ arquivo: BIKE, campo: "quadro.aro", mensagem: expect.stringContaining("polegadas") });
   });
 
+  test("largura do pneu com aspas aponta o formato", async () => {
+    const problemas = await problemasCom((p) => editarJson(p, BIKE, (b) => ((b.quadro as Record<string, unknown>).pneu_largura = "2.4\"")));
+    expect(problemas).toContainEqual({ arquivo: BIKE, campo: "quadro.pneu_largura", mensagem: expect.stringContaining("38mm") });
+  });
+
+  test("sensor de assistência fora da lista mostra os valores aceitos", async () => {
+    const EBIKE = "models/exemplo/exemplo-e-urbana.json";
+    const problemas = await problemasCom((p) => editarJson(p, EBIKE, (b) => ((b.ebike as Record<string, unknown>).sensor_assistencia = "PAS")));
+    expect(problemas).toContainEqual({ arquivo: EBIKE, campo: "ebike.sensor_assistencia", mensagem: 'use um destes valores: "torque", "cadencia"' });
+    expect(problemas.filter((p) => p.campo === "ebike")).toEqual([]);
+  });
+
   test("slug diferente do nome do arquivo", async () => {
     const problemas = await problemasCom((p) => editarJson(p, BIKE, (b) => (b.slug = "outro-slug")));
     expect(problemas).toContainEqual({ arquivo: BIKE, campo: "slug", mensagem: expect.stringContaining("nome do arquivo") });

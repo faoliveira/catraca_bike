@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Microshift Mezzo 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco hidráulico Brave",
-    "peso_kg": 14.39
+    "peso_kg": 14.39,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

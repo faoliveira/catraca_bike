@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Cues 1x9V (11x46d)",
     "velocidades": 9,
     "tipo_freio": "Disco hidráulico Shimano MT200, discos 160 mm",
-    "peso_kg": 13.6
+    "peso_kg": 13.6,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

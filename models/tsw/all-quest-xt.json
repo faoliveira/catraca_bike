@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano 1x12 (câmbio Deore XT, alavanca SLX, cassete Deore)",
     "velocidades": 12,
     "tipo_freio": "Hidráulico Shimano Deore XT M8100 rotores 203/180 mm",
-    "peso_kg": 16.7
+    "peso_kg": 16.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -17,6 +17,7 @@
       "XLong"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 170
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM Eagle 70 Transmission 1x12",
     "velocidades": 12,
     "tipo_freio": "Hidráulico TRP Evo Comp HD-M7040 4 pistões, rotores TRP RC06E 200 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

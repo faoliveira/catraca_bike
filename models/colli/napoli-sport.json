@@ -13,6 +13,7 @@
       "15.5"
     ],
     "aro": "24",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -20,7 +21,8 @@
     "grupo": "21 velocidades, roda livre 7V",
     "velocidades": 21,
     "tipo_freio": "Disco dianteiro e traseiro",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

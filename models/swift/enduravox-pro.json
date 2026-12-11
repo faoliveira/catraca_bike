@@ -17,6 +17,7 @@
       "59"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Sora 2x9",
     "velocidades": 18,
     "tipo_freio": "Disco mecânico Shimano BR-RS305, rotores SM-RT30 160 mm",
-    "peso_kg": 10
+    "peso_kg": 10,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

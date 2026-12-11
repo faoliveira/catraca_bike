@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Shimano Nexus 3V",
     "peso_kg": 17,
+    "carga_max_kg": null,
     "tipo_freio": null,
     "velocidades": 3
   },
@@ -31,6 +32,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "26",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": null,
     "suspensao": null,

@@ -16,6 +16,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM GX AXS T-Type 1x12, cassete 10-52T",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Level Silver Stealth",
-    "peso_kg": 11.6
+    "peso_kg": 11.6,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

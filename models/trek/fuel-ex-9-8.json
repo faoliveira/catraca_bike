@@ -17,6 +17,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 150
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM GX Eagle AXS T-Type 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico de 4 pistões SRAM CODE Bronze, rotores 200/180 mm",
-    "peso_kg": 14.53
+    "peso_kg": 14.53,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

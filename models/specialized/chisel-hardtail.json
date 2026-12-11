@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM NX Eagle 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM DB6, rotores 180/160 mm",
-    "peso_kg": 12.58
+    "peso_kg": 12.58,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

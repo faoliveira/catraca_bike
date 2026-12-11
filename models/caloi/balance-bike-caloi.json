@@ -13,6 +13,7 @@
       "Único"
     ],
     "aro": "12",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -20,7 +21,8 @@
     "grupo": null,
     "velocidades": null,
     "tipo_freio": "Freio traseiro a tambor",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

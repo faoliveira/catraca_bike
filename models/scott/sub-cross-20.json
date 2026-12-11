@@ -17,6 +17,7 @@
       "XXL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 63
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Cues RD-U6000 10/11-Speed 11V",
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Tektro TKD 176, rotores 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [
