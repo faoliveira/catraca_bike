@@ -11,7 +11,7 @@
     "material": "Alumínio",
     "tamanhos": null,
     "aro": "20",
-    "pneu_largura": null,
+    "pneu_largura": "4.25",
     "suspensao": null,
     "curso_mm": null
   },
@@ -20,14 +20,14 @@
     "velocidades": 7,
     "tipo_freio": null,
     "peso_kg": 20,
-    "carga_max_kg": null
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Motor elétrico 700 W",
     "potencia_w": 700,
     "torque_nm": null,
     "bateria_wh": 480,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,

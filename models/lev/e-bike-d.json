@@ -27,7 +27,7 @@
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 432,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,

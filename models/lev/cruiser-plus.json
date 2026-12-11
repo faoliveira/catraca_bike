@@ -11,7 +11,7 @@
     "material": "Alumínio",
     "tamanhos": null,
     "aro": "24",
-    "pneu_largura": null,
+    "pneu_largura": "3.0",
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -27,7 +27,7 @@
     "potencia_w": 750,
     "torque_nm": null,
     "bateria_wh": 480,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,

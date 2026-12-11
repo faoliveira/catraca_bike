@@ -20,14 +20,14 @@
     "velocidades": 7,
     "tipo_freio": "Freio a disco dianteiro",
     "peso_kg": 27,
-    "carga_max_kg": null
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Motor elétrico 350 W",
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 360,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
