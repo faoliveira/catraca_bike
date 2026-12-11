@@ -1,0 +1,60 @@
+{
+  "marca": "Sense",
+  "modelo": "Impact E-Trail Sport Forty-5",
+  "ano": null,
+  "slug": "impact-e-trail-sport-forty-5-1ag6k",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.sensebike.com.br/produtos/impact-e-trail-sport-forty-5-1ag6k/",
+  "preco_sugerido_brl": 19990,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio Hidroformado 6061",
+    "tamanhos": [
+      "S",
+      "M",
+      "L"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.4",
+    "suspensao": "hardtail",
+    "curso_mm": 130
+  },
+  "componentes": {
+    "grupo": "Shimano Cues 1x11",
+    "velocidades": 11,
+    "tipo_freio": "Disco hidráulico Tektro Gemini HD-M535 4 pistões, rotores 203 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": "Shimano DU-EP600 (central)",
+    "potencia_w": 250,
+    "torque_nm": 85,
+    "bateria_wh": 630,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": 45,
+    "largura_cm": 80,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.sensebike.com.br/produtos/impact-e-trail-sport-forty-5-1ag6k/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/sm/2026_E-BIKE_CAT_GB/SM-2026_E-BIKE_CAT-000-ENG-GB.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ]
+}
