@@ -1,0 +1,60 @@
+{
+  "marca": "INOW",
+  "modelo": "X50 Action Pro",
+  "ano": null,
+  "slug": "x50-action-pro",
+  "categoria": "ebike",
+  "url_fabricante": "https://inowbrasil.com.br/modelos/x50-action-pro",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Duplo hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 921.6,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://inowbrasil.com.br/modelos/x50-action-pro",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-x50-action-pro-1000w-60km-aut-freio-hidraulico-nfc",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-x50-action-pro-1000w-60km-aut-freio-hidraulico-nfc"
+    }
+  ],
+  "imagem": {
+    "arquivo": "inow/x50-action-pro.webp",
+    "fonte_url": "https://inowbrasil.com.br/modelos/x50-action-pro"
+  }
+}

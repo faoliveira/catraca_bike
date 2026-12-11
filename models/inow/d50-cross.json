@@ -1,0 +1,65 @@
+{
+  "marca": "INOW",
+  "modelo": "D50 Cross",
+  "ano": null,
+  "slug": "d50-cross",
+  "categoria": "ebike",
+  "url_fabricante": "https://inowbrasil.com.br/modelos/d50-cross",
+  "preco_sugerido_brl": 7430,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Duplo hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 748.8,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 50,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://inowbrasil.com.br/modelos/d50-cross",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://lista.mercadolivre.com.br/bicicleta-eletrica-inow-d50-cross",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-inow-d50-cross-1000w-ate-50-km-trilha",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-inow-d50-cross-1000w-ate-50-km-trilha"
+    }
+  ],
+  "imagem": {
+    "arquivo": "inow/d50-cross.webp",
+    "fonte_url": "https://inowbrasil.com.br/modelos/d50-cross"
+  }
+}
