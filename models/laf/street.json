@@ -29,8 +29,8 @@
     "bateria_wh": 864,
     "bateria_removivel": true,
     "autonomia_declarada_km": 60,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 66,
@@ -50,6 +50,11 @@
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-laf-scooter-1000w-18ah-bike-60km-street/up/MLBU5845252853",
       "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.lafbrasil.com.br/manuais/street/manual.pdf",
+      "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
   ],

@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-aurora/",
   "preco_sugerido_brl": 620,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -39,5 +39,9 @@
     {
       "url": "https://www.amazon.com.br/dp/B0B4411BBG"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-aurora.webp",
+    "fonte_url": "https://collibike.com.br/produto/colli-aurora/"
+  }
 }

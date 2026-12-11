@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-0-c-acelerador/",
   "preco_sugerido_brl": 8500,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -37,7 +37,7 @@
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
-    "largura_cm": null,
+    "largura_cm": 68,
     "entre_eixos_cm": null
   },
   "fontes": [
@@ -54,7 +54,7 @@
     {
       "url": "https://loja.indybike.com.br/bicicletas-eletricas/bicicleta-eletrica-mtb-oggi-big-wheel-8-0-8v-acelerador-32kmh-2024",
       "tipo": "loja",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-11"
     },
     {
       "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-29-bw-80-vermelha-9079536-oggi/p",

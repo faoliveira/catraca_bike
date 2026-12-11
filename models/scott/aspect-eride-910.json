@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.scott-sports.com/br/pt_BR/product/scott-aspect-eride-910-bike",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -63,5 +63,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "scott/aspect-eride-910.webp",
+    "fonte_url": "https://www.scott-sports.com/global/en/product/scott-aspect-eride-910-bike"
+  }
 }

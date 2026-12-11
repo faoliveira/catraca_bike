@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://www.soulcycles.com.br/bicicleta-3r5-sram-red-e1-axs-24v-potencia/p",
   "preco_sugerido_brl": 90000,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -39,5 +39,9 @@
     {
       "url": "https://www.soulcycles.com.br/bicicleta-3r5-sram-red-e1-axs-24v-potencia/p"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "soul/3r5-sram-red-e1-axs-24v-potencia.webp",
+    "fonte_url": "https://www.soulcycles.com.br/bicicleta-3r5-sram-red-e1-axs-24v-potencia/p"
+  }
 }

@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-jully/",
   "preco_sugerido_brl": 790,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -29,5 +29,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-jully.webp",
+    "fonte_url": "https://collibike.com.br/produto/colli-jully/"
+  }
 }

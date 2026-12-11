@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.specialized.com/br/pt/turbo-levo-4-expert/p/4263403",
   "preco_sugerido_brl": 85990,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono FACT 11m",
     "tamanhos": [
@@ -38,7 +38,7 @@
     "acelerador": false,
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "torque",
-    "vel_max_kmh": null,
+    "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -57,6 +57,11 @@
       "url": "https://media.specialized.com/support/collateral/LEVO_G4_USER_MANUAL_PORTUGUESE.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.specialized.com/br/pt/electric-bikes",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

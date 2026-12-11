@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-sevilha-cues/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-08",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061, cabeamento interno, Boost 12x148 mm",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-sevilha-cues.webp",
+    "fonte_url": "https://web.archive.org/web/20260314102341/https://collibike.com.br/bicicletas/colli-sevilha-cues/"
+  }
 }

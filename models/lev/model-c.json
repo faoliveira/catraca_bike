@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/products/model-c",
   "preco_sugerido_brl": 7980,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -29,8 +29,8 @@
     "bateria_wh": 648,
     "bateria_removivel": true,
     "autonomia_declarada_km": 40,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
@@ -46,6 +46,15 @@
       "url": "https://golev.com.br/pages/modelc",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-lev-cruiser-model-c-1000w-48v-135ah-preto-20/p/MLB78699578",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "lev/model-c.webp",
+    "fonte_url": "https://golev.com.br/products/model-c"
+  }
 }

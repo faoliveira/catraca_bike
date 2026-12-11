@@ -26,7 +26,7 @@
   },
   "ebike": {
     "motor_tipo": "Cubo traseiro",
-    "potencia_w": 500,
+    "potencia_w": null,
     "torque_nm": null,
     "bateria_wh": 720,
     "bateria_removivel": true,

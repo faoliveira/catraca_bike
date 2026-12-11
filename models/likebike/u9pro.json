@@ -34,12 +34,17 @@
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
-    "entre_eixos_cm": null
+    "entre_eixos_cm": 127
   },
   "fontes": [
     {
       "url": "https://likebikebr.com/products/likebike-bicicleta-eletrica-retro-com-banco-traseiro-e-pneus-largos-u9",
       "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://likebike2b.com.br/products/bicicleta-eletrica-u9-plus-fat-tire-20-48v-1000w-20ah-32-km-h",
+      "tipo": "loja",
       "acessado_em": "2026-12-11"
     }
   ],

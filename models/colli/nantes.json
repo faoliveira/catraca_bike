@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/nantes/",
   "preco_sugerido_brl": 1150,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono 18''",
     "tamanhos": [
@@ -36,5 +36,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/nantes.webp",
+    "fonte_url": "https://collibike.com.br/produto/nantes/"
+  }
 }

@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/pitukinha/",
   "preco_sugerido_brl": 420,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Nylon",
     "tamanhos": null,
@@ -44,5 +44,9 @@
     {
       "url": "https://www.amazon.com.br/dp/B0FXH3TDZY"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/pitukinha.webp",
+    "fonte_url": "https://collibike.com.br/produto/pitukinha/"
+  }
 }

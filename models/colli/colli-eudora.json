@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-eudora/",
   "preco_sugerido_brl": 1440,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -38,5 +38,9 @@
       "tipo": "loja",
       "acessado_em": "2026-11-18"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-eudora.webp",
+    "fonte_url": "https://collibike.com.br/produto/colli-eudora/"
+  }
 }

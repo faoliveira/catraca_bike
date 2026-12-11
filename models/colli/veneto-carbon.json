@@ -6,7 +6,7 @@
   "categoria": "gravel",
   "url_fabricante": "https://collibike.com.br/bicicletas/5590/",
   "preco_sugerido_brl": 24000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "GRAVEL CARBONO T700/T800 STEALTH",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/veneto-carbon.webp",
+    "fonte_url": "https://collibike.com.br/produto/5590/"
+  }
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-21v-freio-a-disco-s21/",
   "preco_sugerido_brl": 1999,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -39,5 +39,9 @@
     {
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-21v-freio-a-disco-s21/"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "krw/krw-s21.webp",
+    "fonte_url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-21v-freio-a-disco-s21/"
+  }
 }

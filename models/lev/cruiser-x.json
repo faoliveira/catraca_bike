@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/pages/cruiser",
   "preco_sugerido_brl": 12980,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -52,5 +52,9 @@
       "tipo": "loja",
       "acessado_em": "2026-11-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "lev/cruiser-x.webp",
+    "fonte_url": "https://golev.com.br/pages/cruiser"
+  }
 }

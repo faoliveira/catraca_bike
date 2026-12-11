@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/airon-aro-24/",
   "preco_sugerido_brl": 1200,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono 14''",
     "tamanhos": null,
@@ -29,5 +29,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/airon-aro-24.webp",
+    "fonte_url": "https://collibike.com.br/produto/airon-aro-24/"
+  }
 }

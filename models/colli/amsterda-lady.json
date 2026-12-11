@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/amsterda-lady/",
   "preco_sugerido_brl": 3500,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061 (Colli Urbano Low)",
     "tamanhos": null,
@@ -29,5 +29,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/amsterda-lady.webp",
+    "fonte_url": "https://collibike.com.br/produto/amsterda-lady/"
+  }
 }

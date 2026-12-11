@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.specialized.com/br/pt/bicicleta-turbo-tero-30/p/216846",
   "preco_sugerido_brl": 26990,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio E5",
     "tamanhos": [
@@ -37,7 +37,7 @@
     "acelerador": false,
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "torque",
-    "vel_max_kmh": null,
+    "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -49,6 +49,11 @@
     },
     {
       "url": "https://media.specialized.com/support/collateral/2022%20TERO%20UM%20EN%20IT%20ES%20PT%20KR%20CNT%20CNS%20JP.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.specialized.com/br/pt/electric-bikes",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }

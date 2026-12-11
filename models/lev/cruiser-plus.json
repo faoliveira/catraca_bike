@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/pages/cruiser",
   "preco_sugerido_brl": 10980,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -29,8 +29,8 @@
     "bateria_wh": 480,
     "bateria_removivel": true,
     "autonomia_declarada_km": 30,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
@@ -41,6 +41,15 @@
       "url": "https://golev.com.br/pages/cruiser",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-CRUISER.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "lev/cruiser-plus.webp",
+    "fonte_url": "https://golev.com.br/pages/cruiser"
+  }
 }

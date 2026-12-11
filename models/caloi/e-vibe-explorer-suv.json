@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://caloi.com/produto/e-vibe-explorer-suv/",
   "preco_sugerido_brl": 17990,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -34,8 +34,8 @@
     "bateria_wh": null,
     "bateria_removivel": null,
     "autonomia_declarada_km": 80,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
@@ -49,6 +49,16 @@
     },
     {
       "url": "http://docs.caloi.com/04%20-%20EL%C3%89TRICA/2-%20E-VIBE%20MOUNTAIN%20BIKE/E-Vibe%20Explorer%20MY2025/Ficha%20t%C3%A9cnica%20E-Vibe%20Explorer%20SUV%20MY25.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://caloi.com/wp-content/uploads/2026/03/CA_2025_SUV_R03-4.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://caloi.com/blog/eletrica/vai-comprar-uma-bike-eletrica-tudo-o-que-voce-precisa-saber-antes-de-decidir/",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }

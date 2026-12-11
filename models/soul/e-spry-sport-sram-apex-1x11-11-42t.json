@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.soulcycles.com.br/e-spry-sport-sram--apex-1x11-11-42t/p",
   "preco_sugerido_brl": 30000,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -38,7 +38,7 @@
     "acelerador": null,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
-    "vel_max_kmh": null,
+    "vel_max_kmh": 25,
     "largura_cm": 76,
     "entre_eixos_cm": null
   },
@@ -47,6 +47,11 @@
       "url": "https://www.soulcycles.com.br/e-spry-sport-sram--apex-1x11-11-42t/p",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://prevenda.soulcycles.com.br/e-spry",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

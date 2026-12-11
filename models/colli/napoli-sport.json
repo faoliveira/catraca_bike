@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/napoli-sport/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-08",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 15,5",
     "tamanhos": [
@@ -36,5 +36,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/napoli-sport.webp",
+    "fonte_url": "https://collibike.com.br/produto/napoli-sport/"
+  }
 }

@@ -32,7 +32,7 @@
     "acelerador": true,
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
-    "vel_max_kmh": null,
+    "vel_max_kmh": 30,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -54,6 +54,11 @@
     },
     {
       "url": "https://rayobike.com.br/produto/dous-city-aro-26-bateria-de-litio",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-duos-city-26-350w-bateria-litio-removivel-cor-preto/p/MLB37319593",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
     }

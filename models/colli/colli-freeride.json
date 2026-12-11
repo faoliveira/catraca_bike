@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-freeride/",
   "preco_sugerido_brl": 2100,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 13,5''",
     "tamanhos": [
@@ -36,5 +36,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-freeride.webp",
+    "fonte_url": "https://web.archive.org/web/20260116120052/https://collibike.com.br/bicicletas/colli-freeride/"
+  }
 }

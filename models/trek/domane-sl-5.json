@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-de-estrada/bicicletas-de-estrada-de-alto-desempenho/domane/domane-sl/domane-sl-5-4%C2%AA-gera%C3%A7%C3%A3o/p/57629/",
   "preco_sugerido_brl": 24990,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono OCLV Série 500",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "trek/domane-sl-5.webp",
+    "fonte_url": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-de-estrada/bicicletas-de-estrada-de-alto-desempenho/domane/domane-sl/domane-sl-5-4%C2%AA-gera%C3%A7%C3%A3o/p/57629/"
+  }
 }

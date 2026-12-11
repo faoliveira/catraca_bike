@@ -52,5 +52,9 @@
       "tipo": "loja",
       "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "duos/sport.webp",
+    "fonte_url": "https://shopsustentavel.com/produto/bicicleta-eletrica-800w-48v-15ah-sport-prata"
+  }
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/zurich-team/",
   "preco_sugerido_brl": 20000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "MTB HT CARBONO T700/T800/T1000 STEALTH",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/zurich-team.webp",
+    "fonte_url": "https://collibike.com.br/produto/zurich-team/"
+  }
 }

@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/nova-potenza-pro/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -36,7 +36,7 @@
     "acelerador": false,
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "torque",
-    "vel_max_kmh": null,
+    "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -59,6 +59,11 @@
     {
       "url": "https://si.shimano.com/en/pdfs/um/7K70A/UM-7K70A-002-ENG.pdf",
       "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.bikerspoint.com.br/bicicleta-oggi-e-bike-potenza-pro-xt-di2-com-suspensao-fox-e-pneus-maxxis-tamanho-l/",
+      "tipo": "loja",
       "acessado_em": "2026-12-11"
     }
   ],

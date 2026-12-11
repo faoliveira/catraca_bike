@@ -29,8 +29,8 @@
     "bateria_wh": 864,
     "bateria_removivel": true,
     "autonomia_declarada_km": 60,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 66,
@@ -45,6 +45,11 @@
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-l40-plus-1000w-48km-autopropelido/up/MLBU4323947049",
       "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.lafbrasil.com.br/manuais/l40-plus/manual.pdf",
+      "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
   ],
