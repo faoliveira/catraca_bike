@@ -22,13 +22,13 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano Deore BR-M6120 4 pistões, rotores 180/160 mm",
-    "peso_kg": 27.6,
+    "peso_kg": 28,
     "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Motor central Bafang M430",
     "potencia_w": 500,
-    "torque_nm": 140,
+    "torque_nm": 120,
     "bateria_wh": 840,
     "bateria_removivel": true,
     "autonomia_declarada_km": 140,
@@ -52,6 +52,11 @@
     },
     {
       "url": "https://www.bafang-e.com/en/oem-area/components/component/motor/m430",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://groovebikes.com.br/wp-content/uploads/2025/08/AP-E-Slap-Alloy-2026.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }

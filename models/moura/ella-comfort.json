@@ -13,8 +13,8 @@
       "M (17\")"
     ],
     "aro": "700c",
-    "pneu_largura": null,
-    "suspensao": "full",
+    "pneu_largura": "50mm",
+    "suspensao": "hardtail",
     "curso_mm": null
   },
   "componentes": {

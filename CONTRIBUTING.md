@@ -119,6 +119,8 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 - `preco_sugerido_brl` é a média ponderada entre o preço do fabricante (peso 2) e a média dos preços nos marketplaces (peso 1), arredondada na dezena. Sem preço no fabricante, vale só a média dos marketplaces; sem preço em lugar nenhum, use `null`, nunca estime.
 - `autonomia_declarada_km` guarda só o valor declarado, nunca uma medição.
 - Não use `0`, texto vazio ou lista vazia para dado desconhecido: use `null`.
+- Quando duas fontes do fabricante dão valores diferentes, vale a mais específica do modelo: a página ou a ficha técnica dele vence o manual genérico da linha e o bloco de texto que se repete igual nas páginas de vários modelos. Entre duas fontes do próprio modelo, vale a que bate com o resto dela (a bateria cujo Wh confere com a tensão e a carga que ela mesma declara, o torque que aparece igual em todas as seções da página). Sem desempate, use `null` e conte a divergência no Pull Request.
+- Em `fontes`, `tipo` diz quem publicou: `fabricante` só para o site, o manual ou a ficha da marca (ou do fabricante do motor), `loja` para página de venda e `review` para teste publicado. Reclamação, fórum e rede social não entram como fonte.
 - `ebike.bateria_wh` pode ser calculado quando a fonte dá tensão e carga (48 V × 15,6 Ah = 748,8 Wh). Nenhum outro valor é calculado ou estimado, exceto `preco_sugerido_brl` (média ponderada, veja acima).
 - O catálogo aceita só bicicletas completas: quadro avulso, scooter e triciclo ficam de fora.
 - `categoria` é `infantil` para bikes sem motor de aro até 20 ou balance, exceto as dobráveis. E-bike continua `ebike`, mesmo com aro pequeno.

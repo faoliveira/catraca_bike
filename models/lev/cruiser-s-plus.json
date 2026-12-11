@@ -29,8 +29,8 @@
     "bateria_wh": 480,
     "bateria_removivel": true,
     "autonomia_declarada_km": 30,
-    "acelerador": true,
-    "assistencia_so_com_pedal": false,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
@@ -39,11 +39,6 @@
   "fontes": [
     {
       "url": "https://golev.com.br/pages/cruiser",
-      "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
-    },
-    {
-      "url": "https://www.reclameaqui.com.br/lev-light-electric-vehicles/problemas-recorrentes-com-bicicletas-da-lev-qualidade-e-durabilidade-questionaveis_8KxnfcXn1HmRGVLu",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
     }
