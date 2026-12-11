@@ -16,7 +16,7 @@
       "XL"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.6",
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -32,11 +32,11 @@
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": null,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -56,6 +56,11 @@
       "url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2024/BES3/DriveUnit_Perf_CX_BDU37x/Bosch-eBike-Manual-BDU37XY_DriveUnit_MY24_WEU_oReg_v1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
