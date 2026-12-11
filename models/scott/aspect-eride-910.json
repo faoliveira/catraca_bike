@@ -17,7 +17,7 @@
       "XL"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.6",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -33,11 +33,11 @@
     "potencia_w": 250,
     "torque_nm": null,
     "bateria_wh": 600,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 25,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -57,6 +57,11 @@
       "url": "https://cdn.css-help-center.prod.connected-biking.cloud/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2026/BES3/DriveUnit_BDU38x_CX/BDU38XY_DriveUnit_MY26_WEU_oReg_v1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.scott-sports.com/global/en/product/scott-aspect-eride-910-bike",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ]
 }
