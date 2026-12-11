@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-madrid-shimano-deore/",
   "preco_sugerido_brl": 7000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061, cabeamento interno, eixo Boost 12x148 mm",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-madrid.webp",
+    "fonte_url": "https://web.archive.org/web/20260213083119/https://collibike.com.br/bicicletas/colli-madrid-shimano-deore/"
+  }
 }

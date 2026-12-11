@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-viena/",
   "preco_sugerido_brl": 1500,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": [
@@ -36,5 +36,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-viena.webp",
+    "fonte_url": "https://collibike.com.br/produto/colli-viena/"
+  }
 }

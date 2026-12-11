@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": null,
   "preco_sugerido_brl": 3199,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -31,5 +31,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-19"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "krw/krw-kr15.webp",
+    "fonte_url": "https://www.netshoes.com.br/p/bicicleta-aro-29-krw-aluminio-12-velocidades-ltwoo-suspensao-hidraulica-sx60-gold-preto+dourado-CGY-0887-120"
+  }
 }

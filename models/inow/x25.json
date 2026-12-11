@@ -29,11 +29,11 @@
     "bateria_wh": 748.8,
     "bateria_removivel": null,
     "autonomia_declarada_km": 50,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
-    "largura_cm": null,
+    "largura_cm": 65,
     "entre_eixos_cm": null
   },
   "fontes": [
@@ -45,6 +45,11 @@
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-x25-inow-bike-autopropelido-branca-50km-branco-20/p/MLB78743163",
       "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1i-3FZhJ4TZobzJuhEdzbuDUXjUAvZmpl/view",
+      "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
   ],

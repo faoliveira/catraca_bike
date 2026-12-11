@@ -29,8 +29,8 @@
     "bateria_wh": 748.8,
     "bateria_removivel": true,
     "autonomia_declarada_km": 60,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 66,
@@ -39,6 +39,11 @@
   "fontes": [
     {
       "url": "https://www.lafbrasil.com.br/bikes/comfort",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.lafbrasil.com.br/manuais/comfort/manual.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }

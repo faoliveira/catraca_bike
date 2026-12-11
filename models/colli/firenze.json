@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://collibike.com.br/bicicletas/firenze/",
   "preco_sugerido_brl": 7000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061 T4+T6",
     "tamanhos": [
@@ -34,5 +34,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/firenze.webp",
+    "fonte_url": "https://collibike.com.br/produto/firenze/"
+  }
 }

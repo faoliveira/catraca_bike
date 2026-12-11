@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-gps/",
   "preco_sugerido_brl": 890,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -39,5 +39,9 @@
     {
       "url": "https://www.amazon.com.br/dp/B07BR968JV"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/gps-aro-20.webp",
+    "fonte_url": "https://collibike.com.br/produto/colli-gps/"
+  }
 }

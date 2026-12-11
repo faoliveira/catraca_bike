@@ -29,11 +29,11 @@
     "bateria_wh": 624,
     "bateria_removivel": null,
     "autonomia_declarada_km": 45,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
-    "largura_cm": null,
+    "largura_cm": 65,
     "entre_eixos_cm": null
   },
   "fontes": [
@@ -45,6 +45,11 @@
     {
       "url": "https://lista.mercadolivre.com.br/bicicleta-eletrica-inow-v20-mini",
       "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1hfkxTsm4WsfwAm38ukj9jG3iiSYcBPN_/view",
+      "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
   ],

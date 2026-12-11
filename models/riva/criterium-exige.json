@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://rivacycles.com/products/bicicleta-riva-criterium-exige",
   "preco_sugerido_brl": 5890,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Aço Cromoly SAE 4130",
     "tamanhos": [
@@ -38,5 +38,9 @@
     {
       "url": "https://rivacycles.com/products/bicicleta-riva-criterium-exige"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "riva/criterium-exige.webp",
+    "fonte_url": "https://rivacycles.com/products/bicicleta-riva-criterium-exige"
+  }
 }

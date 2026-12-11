@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/razzo-t130/",
   "preco_sugerido_brl": 30740,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -36,7 +36,7 @@
     "acelerador": null,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
-    "vel_max_kmh": null,
+    "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -55,6 +55,11 @@
       "url": "https://www.mercadolivre.com.br/loja/oggi",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://oggibikes.com.br/da-para-fazer-enduro-com-uma-bike-eletrica-da-oggi",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

@@ -29,12 +29,12 @@
     "bateria_wh": 864,
     "bateria_removivel": null,
     "autonomia_declarada_km": 60,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
-    "largura_cm": null,
-    "entre_eixos_cm": null
+    "largura_cm": 66,
+    "entre_eixos_cm": 105
   },
   "fontes": [
     {
@@ -44,6 +44,16 @@
     },
     {
       "url": "https://lista.mercadolivre.com.br/bicicleta-eletrica-inow-v40-pro",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-inow-v40-pro-1000w-lancamento-2026/up/MLBU3506688576",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://pensemobi.com/produto/v40-pro/",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
     }

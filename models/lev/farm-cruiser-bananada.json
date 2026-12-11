@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/products/farm-cruiser-bananada",
   "preco_sugerido_brl": 10980,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": null,
     "tamanhos": null,
@@ -47,5 +47,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "lev/farm-cruiser-bananada.webp",
+    "fonte_url": "https://golev.com.br/products/farm-cruiser-bananada"
+  }
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://tswbike.com/p/1144/yukon-x1-axs-500",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -34,5 +34,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "tsw/yukon-x1-axs-500.webp",
+    "fonte_url": "https://tswbike.com/bike/yukon-x1-axs-500"
+  }
 }

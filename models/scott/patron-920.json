@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.scott-sports.com/br/pt_BR/product/scott-patron-920-bike",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -62,5 +62,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "scott/patron-920.webp",
+    "fonte_url": "https://www.scott-sports.com/be/en/product/scott-patron-920-bike"
+  }
 }

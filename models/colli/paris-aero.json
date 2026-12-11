@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://collibike.com.br/bicicletas/paris-aero/",
   "preco_sugerido_brl": 20000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono T700/T800/T1000 Stealth",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/paris-aero.webp",
+    "fonte_url": "https://collibike.com.br/produto/paris-aero/"
+  }
 }

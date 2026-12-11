@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-moscow/",
   "preco_sugerido_brl": 3000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061, cabeamento interno",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-moscow.webp",
+    "fonte_url": "https://web.archive.org/web/20260315231125/https://collibike.com.br/bicicletas/colli-moscow/"
+  }
 }

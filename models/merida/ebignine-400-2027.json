@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.merida-bikes.com/en/bike/6449/ebignine-400",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio eBIG.NINE LITE III (PROLITE 66 triple butted)",
     "tamanhos": [
@@ -37,7 +37,7 @@
     "acelerador": false,
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "torque",
-    "vel_max_kmh": null,
+    "vel_max_kmh": 25,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -59,6 +59,11 @@
     },
     {
       "url": "https://productinfo.shimano.com/en/product/DU-EP600",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://merida-cdn.m-c-g.net/merida-v2/crud-raw/master/media/downloads/manuals/e-bikes/merida-instruction-manual-EPAC-EN-2023-02-10.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }

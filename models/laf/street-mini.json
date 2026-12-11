@@ -29,8 +29,8 @@
     "bateria_wh": 624,
     "bateria_removivel": null,
     "autonomia_declarada_km": 50,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 65,
@@ -45,6 +45,11 @@
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-street-mini-750w-autopropelido-32kmh/up/MLBU6198865935",
       "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.lafbrasil.com.br/manuais/street-mini/manual.pdf",
+      "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
   ],

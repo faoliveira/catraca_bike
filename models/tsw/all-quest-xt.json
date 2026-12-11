@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://tswbike.com/p/790/all-quest-xt",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono Toray",
     "tamanhos": [
@@ -33,5 +33,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "tsw/all-quest-xt.webp",
+    "fonte_url": "https://tswbike.com/bike/all-quest-xt"
+  }
 }

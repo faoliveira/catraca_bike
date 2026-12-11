@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-razzo-pro-2027/",
   "preco_sugerido_brl": 39900,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -33,10 +33,10 @@
     "bateria_wh": 840,
     "bateria_removivel": true,
     "autonomia_declarada_km": null,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
     "sensor_assistencia": null,
-    "vel_max_kmh": null,
+    "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
   },
@@ -50,6 +50,11 @@
       "url": "https://oggibikes.com.br/modelos-eletricas/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.sterzobicicletas.com.br/produtos/bicicleta-eletrica-oggi-razzo-pro-t-130-sram-eagle-70-12v-2027/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

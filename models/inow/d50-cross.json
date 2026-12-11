@@ -29,8 +29,8 @@
     "bateria_wh": 748.8,
     "bateria_removivel": null,
     "autonomia_declarada_km": 50,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
@@ -49,6 +49,11 @@
     },
     {
       "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-inow-d50-cross-1000w-ate-50-km-trilha",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-bike-1000w-alarme-nfc-d50-motocross-inow-preto-20/p/MLB80264063",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
     }

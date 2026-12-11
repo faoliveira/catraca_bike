@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "http://docs.caloi.com/04%20-%20EL%C3%89TRICA/1%20-%20SUBCATEGORIA%20E-VIBE%20URBANA/Mobylette/Ficha%20T%C3%A9cnica%20-%20Mobylette_MY21.pdf",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio liga 6061",
     "tamanhos": [
@@ -44,5 +44,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "caloi/mobylette-my21.webp",
+    "fonte_url": "https://roccabikeshop.com/produtos/bicicleta-eletrica-caloi-mobyllete/"
+  }
 }

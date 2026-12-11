@@ -29,8 +29,8 @@
     "bateria_wh": 748.8,
     "bateria_removivel": null,
     "autonomia_declarada_km": 50,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
@@ -44,6 +44,11 @@
     },
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-inow-v20-brake-pro-com-aro-20-48v-e-15-ah/p/MLB39369910",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bike-bicicleta-eletrica-inow-v20-brake-pro-autopropelido-60km-autonomia-32kmh/p/MLB77892413",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
     }

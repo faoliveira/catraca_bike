@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-denver/",
   "preco_sugerido_brl": 1600,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061, cabeamento interno",
     "tamanhos": [
@@ -33,5 +33,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-denver.webp",
+    "fonte_url": "https://www.amazonasbike.com.br/bicicleta-colli-denver-21v-aro-29/p/hbge001"
+  }
 }

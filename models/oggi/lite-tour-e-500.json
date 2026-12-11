@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/lite-tour-e-500/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061 T6",
     "tamanhos": [
@@ -38,13 +38,13 @@
     "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": null,
-    "entre_eixos_cm": null
+    "entre_eixos_cm": 102.5
   },
   "fontes": [
     {
       "url": "https://oggibikes.com.br/bike/lite-tour-e-500/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-11"
     },
     {
       "url": "https://oggibikes.com.br/modelos-eletricas/",

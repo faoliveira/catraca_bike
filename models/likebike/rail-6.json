@@ -33,8 +33,8 @@
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
-    "largura_cm": null,
-    "entre_eixos_cm": null
+    "largura_cm": 68.58,
+    "entre_eixos_cm": 132.08
   },
   "fontes": [
     {

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-para-trilhas/bikes-para-all-mountain/fuel/fuel-ex/fuel-ex-9-8-gx-axs-t-type-6%C2%AA-gera%C3%A7%C3%A3o/p/41572/",
   "preco_sugerido_brl": 49990,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Carbono OCLV Mountain",
     "tamanhos": [
@@ -35,5 +35,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "trek/fuel-ex-9-8.webp",
+    "fonte_url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-para-trilhas/bikes-para-all-mountain/fuel/fuel-ex/fuel-ex-9-8-gx-axs-t-type-6%C2%AA-gera%C3%A7%C3%A3o/p/41572/"
+  }
 }

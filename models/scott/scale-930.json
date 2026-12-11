@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.scott-sports.com/br/pt_BR/product/scott-scale-930-bike",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-08",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -36,5 +36,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "scott/scale-930.webp",
+    "fonte_url": "https://www.scott-sports.com/nz/en/product/scott-scale-930-bike"
+  }
 }

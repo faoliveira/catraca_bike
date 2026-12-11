@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.focus-bikes.com/int/jam2-6-8",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 7005 hidroformado",
     "tamanhos": [
@@ -37,15 +37,15 @@
     "acelerador": false,
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "torque",
-    "vel_max_kmh": null,
-    "largura_cm": null,
+    "vel_max_kmh": 25,
+    "largura_cm": 80,
     "entre_eixos_cm": null
   },
   "fontes": [
     {
       "url": "https://www.focus-bikes.com/int/jam2-6-8",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-11"
     },
     {
       "url": "https://www.bosch-ebike.com/en/products/drive-unit",
@@ -59,6 +59,11 @@
     },
     {
       "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.focus-bikes.com/manuals/e-bike/bosch/focus_performance-line-cx_purion200_660925000.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }

@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-munique/",
   "preco_sugerido_brl": 2000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "Alumínio 6061 (Colli Slim)",
     "tamanhos": [
@@ -46,5 +46,9 @@
     {
       "url": "https://www.amazon.com.br/dp/B0CGMJNJF6"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/colli-munique.webp",
+    "fonte_url": "https://collibike.com.br/produto/colli-munique/"
+  }
 }

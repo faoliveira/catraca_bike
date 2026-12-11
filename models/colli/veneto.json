@@ -6,7 +6,7 @@
   "categoria": "gravel",
   "url_fabricante": "https://collibike.com.br/bicicletas/veneto/",
   "preco_sugerido_brl": 7000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-11",
   "quadro": {
     "material": "GRAVEL HT ALUMÍNIO 6061 T4+T6 STEALTH",
     "tamanhos": [
@@ -39,5 +39,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "colli/veneto.webp",
+    "fonte_url": "https://collibike.com.br/produto/veneto/"
+  }
 }
