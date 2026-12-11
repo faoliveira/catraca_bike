@@ -1,0 +1,60 @@
+{
+  "marca": "LAF",
+  "modelo": "V20 Ultra",
+  "ano": null,
+  "slug": "v20-ultra",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lafbrasil.com.br/bikes/v20-ultra",
+  "preco_sugerido_brl": 6740,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Zoom",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lafbrasil.com.br/bikes/v20-ultra",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-v20-ultra-1000w-48kmh-autopropelido/up/MLBU6243187632",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-v20-ultra-1000w-48kmh-autopropelido/up/MLBU6243187632"
+    }
+  ],
+  "imagem": {
+    "arquivo": "laf/v20-ultra.webp",
+    "fonte_url": "https://www.lafbrasil.com.br/bikes/v20-ultra"
+  }
+}
