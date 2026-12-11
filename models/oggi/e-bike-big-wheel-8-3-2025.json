@@ -15,7 +15,7 @@
       "L"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.40",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -31,11 +31,11 @@
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": 504,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 43,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -55,6 +55,11 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/um/7K70A/UM-7K70A-002-ENG.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ]
 }

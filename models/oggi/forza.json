@@ -15,7 +15,7 @@
       "L"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.60",
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -31,11 +31,11 @@
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": 630,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -60,6 +60,11 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-oggi-forza-cues-2024-cor-cinzapreto/p/MLB34264757",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/um/7K70A/UM-7K70A-002-ENG.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

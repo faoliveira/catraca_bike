@@ -15,7 +15,7 @@
       "19"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.30",
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -35,7 +35,7 @@
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null

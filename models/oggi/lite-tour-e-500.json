@@ -15,7 +15,7 @@
       "L"
     ],
     "aro": "700c",
-    "pneu_largura": null,
+    "pneu_largura": "32mm",
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -35,7 +35,7 @@
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null

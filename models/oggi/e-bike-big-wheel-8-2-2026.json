@@ -15,7 +15,7 @@
       "L"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.40",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -31,7 +31,7 @@
     "potencia_w": 250,
     "torque_nm": 110,
     "bateria_wh": 630,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
