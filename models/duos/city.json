@@ -1,0 +1,70 @@
+{
+  "marca": "Duos",
+  "modelo": "City",
+  "ano": null,
+  "slug": "city",
+  "categoria": "ebike",
+  "url_fabricante": "https://duosbikes.com.br/about.html",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": "2.1",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico dianteiro e traseiro",
+    "peso_kg": 22.8,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 374.4,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://duosbikes.com.br/about.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.maobike.com.br/e-bikes-duos-city-aro-26",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.primeadventure.com.br/bicicleta/bicicleta-eletrica-duos-city-aluminio-lithium-350w-preta",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://rayobike.com.br/produto/dous-city-aro-26-bateria-de-litio",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://rayobike.com.br/produto/dous-city-aro-26-bateria-de-litio"
+    }
+  ],
+  "imagem": {
+    "arquivo": "duos/city.webp",
+    "fonte_url": "https://duosbikes.com.br/about.html"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "marca": "Duos",
+  "modelo": "Confort",
+  "ano": null,
+  "slug": "confort",
+  "categoria": "ebike",
+  "url_fabricante": "https://duosemobi.com.br/produto/duos-confort/",
+  "preco_sugerido_brl": 4850,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Aço carbono SAE 1020",
+    "tamanhos": null,
+    "aro": "24/26",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Tambor dianteiro e traseiro",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 800,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 35,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": 65,
+    "entre_eixos_cm": 130
+  },
+  "fontes": [
+    {
+      "url": "https://duosemobi.com.br/produto/duos-confort/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://duosemobi.com.br/wp-content/uploads/2023/02/MANUAL-CONFORT-FULL.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-duos-confort-800w-aro-26-preta-autonomia-32km-alarme/p/MLB34144205",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.casasbahia.com.br/bicicleta-eletrica-new-confort-800w-48v-15ah-violeta/p/1581979311",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-duos-confort-800w-aro-26-preta-autonomia-32km-alarme/p/MLB34144205"
+    },
+    {
+      "url": "https://www.casasbahia.com.br/bicicleta-eletrica-new-confort-800w-48v-15ah-violeta/p/1581979311"
+    }
+  ],
+  "imagem": {
+    "arquivo": "duos/confort.webp",
+    "fonte_url": "https://duosemobi.com.br/produto/duos-confort/"
+  }
+}
