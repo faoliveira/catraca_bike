@@ -34,7 +34,7 @@
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 32,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -54,6 +54,11 @@
       "url": "https://si.shimano.com/pt/pdfs/um/72F0B/UM-72F0B-000-POR.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/sm/2020_E-BIKE_CAT_US/SM-2020_E-BIKE_CAT-003-ENG-US.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
