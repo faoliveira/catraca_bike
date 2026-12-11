@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano XTR Di2 12v",
     "velocidades": 12,
     "tipo_freio": "Shimano XTR BL-M9220 2 pistões, rotores RT-CL900 160/180 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

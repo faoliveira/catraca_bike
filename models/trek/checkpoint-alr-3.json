@@ -18,6 +18,7 @@
       "GG"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "Shimano CUES U6000 GS 1x10",
     "velocidades": 10,
     "tipo_freio": "Disco mecânico Tektro C550 de pistão duplo, flat mount, rotores Tektro 160 mm",
-    "peso_kg": 10.41
+    "peso_kg": 10.41,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -16,6 +16,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -23,16 +24,19 @@
     "grupo": "SRAM NX Eagle 12V (cassete PG1230 11-50D)",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM DB8, rotor 203 mm",
-    "peso_kg": 27.6
+    "peso_kg": 27.6,
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Bosch Performance Line CX (G4), 36 V",
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": 750,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": 80,
     "entre_eixos_cm": null

@@ -11,6 +11,7 @@
     "material": "Aço carbono",
     "tamanhos": null,
     "aro": "20",
+    "pneu_largura": "4.0",
     "suspensao": null,
     "curso_mm": null
   },
@@ -18,16 +19,19 @@
     "grupo": "Shimano TX-50 7 velocidades",
     "velocidades": 7,
     "tipo_freio": "Disco mecânico",
-    "peso_kg": 23
+    "peso_kg": 23,
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Motor traseiro 750W Brushless",
     "potencia_w": 750,
     "torque_nm": null,
     "bateria_wh": 499.2,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 50,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -38,5 +42,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "twodogs/bigfoot-t1-750w.webp",
+    "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-bigfoot-t1-750w/"
+  }
 }

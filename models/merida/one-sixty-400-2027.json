@@ -17,6 +17,7 @@
       "XLong"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 170
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano CUES U6000 1x11",
     "velocidades": 11,
     "tipo_freio": "Hidráulico SRAM DB4 4 pistões, rotores SRAM CenterLine 200 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

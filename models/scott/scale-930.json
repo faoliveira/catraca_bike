@@ -18,6 +18,7 @@
       "XXL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 110
   },
@@ -25,7 +26,8 @@
     "grupo": "SRAM NX Eagle 12 Speed 12V",
     "velocidades": 12,
     "tipo_freio": "Disco Shimano MT200",
-    "peso_kg": 13.7
+    "peso_kg": 13.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

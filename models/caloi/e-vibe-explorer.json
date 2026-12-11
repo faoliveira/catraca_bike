@@ -16,6 +16,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": "2.25",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano Acera/Altus 8V (RD-M3020/SL-M315, cassete HG400 11-40D)",
     "velocidades": 8,
     "tipo_freio": "Disco hidráulico Logan M500",
-    "peso_kg": 22.95
+    "peso_kg": 22.95,
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Caloi C75 (central/mid-drive), 36V",
     "potencia_w": 250,
     "torque_nm": 75,
     "bateria_wh": 504,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -42,6 +46,11 @@
       "url": "https://caloi.com/produto/e-vibe-explorer/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://caloi.com/wp-content/uploads/2025/12/CA_2025_MANUAL_E_EXPLORER.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

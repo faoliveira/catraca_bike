@@ -17,6 +17,7 @@
       "56"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Essa 1x8",
     "velocidades": 8,
     "tipo_freio": "Shimano Essa U2030, rotor 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

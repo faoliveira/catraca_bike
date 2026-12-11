@@ -16,6 +16,7 @@
       "G"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM Rival XPLR AXS E1 1x13",
     "velocidades": 13,
     "tipo_freio": "Disco, montagem plana, rotores SRAM Paceline Centerlock 160 mm",
-    "peso_kg": 9.49
+    "peso_kg": 9.49,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

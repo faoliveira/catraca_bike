@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Altus/Acera 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco hidráulico Sentec, rotores Shimano SM-RT10 160 mm",
-    "peso_kg": 10.8
+    "peso_kg": 10.8,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

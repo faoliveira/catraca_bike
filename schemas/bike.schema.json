@@ -145,6 +145,18 @@
               "type": "null"
             }
           ]
+        },
+        "pneu_largura": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(?:\\d(?:\\.\\d{1,2})?|[1-9]\\d{1,2}mm)(?:\\/(?:\\d(?:\\.\\d{1,2})?|[1-9]\\d{1,2}mm))?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -152,7 +164,8 @@
         "tamanhos",
         "aro",
         "suspensao",
-        "curso_mm"
+        "curso_mm",
+        "pneu_largura"
       ],
       "additionalProperties": false
     },
@@ -203,13 +216,26 @@
               "type": "null"
             }
           ]
+        },
+        "carga_max_kg": {
+          "anyOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Peso máximo que o fabricante aceita, em kg: ciclista e carga juntos."
         }
       },
       "required": [
         "grupo",
         "velocidades",
         "tipo_freio",
-        "peso_kg"
+        "peso_kg",
+        "carga_max_kg"
       ],
       "additionalProperties": false
     },
@@ -262,6 +288,13 @@
                 }
               ]
             },
+            "bateria_removivel": {
+              "description": "true quando a fonte diz que a bateria sai da bike para carregar; false quando ela é fixa ou integrada sem remoção.",
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
             "autonomia_declarada_km": {
               "anyOf": [
                 {
@@ -284,6 +317,21 @@
                 "boolean",
                 "null"
               ]
+            },
+            "sensor_assistencia": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "torque",
+                    "cadencia"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "O sensor que liga a assistência, quando a fonte o nomeia: torque (mede a força no pedal) ou cadencia (só percebe que o pedal gira). \"Sensor PAS\" sem dizer qual é null."
             },
             "vel_max_kmh": {
               "anyOf": [
@@ -325,9 +373,11 @@
             "potencia_w",
             "torque_nm",
             "bateria_wh",
+            "bateria_removivel",
             "autonomia_declarada_km",
             "acelerador",
             "assistencia_so_com_pedal",
+            "sensor_assistencia",
             "vel_max_kmh",
             "largura_cm",
             "entre_eixos_cm"

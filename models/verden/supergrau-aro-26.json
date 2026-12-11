@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Shimano Tourney 1x7V (RD-TZ31/Revoshift)",
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "Disco mecânico",
     "velocidades": 7
   },
@@ -31,6 +32,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "26",
+    "pneu_largura": null,
     "curso_mm": 100,
     "material": null,
     "suspensao": "hardtail",

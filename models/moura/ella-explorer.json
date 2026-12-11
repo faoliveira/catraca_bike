@@ -11,6 +11,7 @@
     "material": "Alumínio",
     "tamanhos": null,
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": null
   },
@@ -18,16 +19,19 @@
     "grupo": "Shimano Altus",
     "velocidades": 8,
     "tipo_freio": "Disco hidráulico 160 mm Shimano MT-200",
-    "peso_kg": 26
+    "peso_kg": 26,
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Bafang M430 Central 350 W",
     "potencia_w": 350,
     "torque_nm": 120,
     "bateria_wh": 720,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 80,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": 72,
     "entre_eixos_cm": null
@@ -42,6 +46,16 @@
       "url": "https://www.ebikeella.com.br/pages/ella-explorer",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.moura.com.br/blog/modelos-ella-moura",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.bafang-e.com/en/oem-area/components/component/motor/m430",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

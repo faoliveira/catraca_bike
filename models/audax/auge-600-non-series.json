@@ -15,6 +15,7 @@
       "21"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,7 +23,8 @@
     "grupo": "SRAM SX/NX Eagle 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano BL-MT201R rotores 160 mm",
-    "peso_kg": 13.21
+    "peso_kg": 13.21,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

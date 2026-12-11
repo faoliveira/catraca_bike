@@ -14,6 +14,7 @@
       "L (19)"
     ],
     "aro": "29",
+    "pneu_largura": "2.40",
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -21,16 +22,19 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano Deore BR-M6120 4 pistões, rotores 180/160 mm",
-    "peso_kg": 27.6
+    "peso_kg": 27.6,
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Motor central Bafang M430",
     "potencia_w": 500,
     "torque_nm": 140,
     "bateria_wh": 840,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 140,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -40,6 +44,16 @@
       "url": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-slap-alloy/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://groovebikes.com.br/wp-content/uploads/2025/08/Ficha-Tecnica-Completa_E-Slap-Full-Alloy-2.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.bafang-e.com/en/oem-area/components/component/motor/m430",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

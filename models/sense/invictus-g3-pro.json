@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -22,7 +23,8 @@
     "grupo": "SRAM S1000 Eagle AXS T-Type",
     "velocidades": 12,
     "tipo_freio": "Hidráulico Shimano Deore BR-M6100 2 pistões, discos 180/160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "V-Brake e contra pedal",
     "velocidades": 1
   },
@@ -31,6 +32,7 @@
   "preco_sugerido_brl": 1710,
   "quadro": {
     "aro": "26",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Aço carbono",
     "suspensao": null,

@@ -14,6 +14,7 @@
       "M"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 130
   },
@@ -21,16 +22,19 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano MT420, rotores 180 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Motor central Shimano STEPS DU-E8000",
     "potencia_w": 250,
     "torque_nm": 70,
     "bateria_wh": 630,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 32,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -50,6 +54,11 @@
       "url": "https://si.shimano.com/pt/pdfs/um/72F0B/UM-72F0B-000-POR.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/sm/2020_E-BIKE_CAT_US/SM-2020_E-BIKE_CAT-003-ENG-US.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

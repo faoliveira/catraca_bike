@@ -1,0 +1,67 @@
+{
+  "marca": "StreetGo",
+  "modelo": "S17",
+  "ano": null,
+  "slug": "s17",
+  "categoria": "ebike",
+  "url_fabricante": "https://streetgo.com.br/e-bike-s17/",
+  "preco_sugerido_brl": 9950,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "Único"
+    ],
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": 70
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney TY500 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Tektro HD-M535 4 pistões, rotores 180 mm",
+    "peso_kg": 36,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": 80,
+    "bateria_wh": 960,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 70,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://streetgo.com.br/e-bike-s17/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://streetgo.com.br/home-modelos-bikes/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.ridersbikeshop.com.br/todos/bicicleta-eletrica-street-go-s17-aro-20-preto-oggi",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-oggi-street-go-s17-cor-preto-48v/p/MLB68583684",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "streetgo/s17.webp",
+    "fonte_url": "https://streetgo.com.br/e-bike-s17/"
+  }
+}

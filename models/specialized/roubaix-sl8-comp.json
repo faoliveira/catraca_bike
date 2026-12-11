@@ -20,6 +20,7 @@
       "64"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -27,7 +28,8 @@
     "grupo": "SRAM Rival AXS E1 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico SRAM Rival AXS E1, rotores 160/160 mm",
-    "peso_kg": 8.75
+    "peso_kg": 8.75,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

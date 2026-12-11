@@ -13,6 +13,7 @@
       "13.5"
     ],
     "aro": "26",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -20,7 +21,8 @@
     "grupo": null,
     "velocidades": 21,
     "tipo_freio": "Disco mecânico",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

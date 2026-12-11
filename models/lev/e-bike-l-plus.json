@@ -11,6 +11,7 @@
     "material": "Alumínio",
     "tamanhos": null,
     "aro": "26",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -18,16 +19,19 @@
     "grupo": "Shimano 7 velocidades",
     "velocidades": 7,
     "tipo_freio": "Freios a disco",
-    "peso_kg": 28
+    "peso_kg": 28,
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Motor elétrico 350 W",
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 480,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null

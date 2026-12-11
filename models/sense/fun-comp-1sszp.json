@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Altus/Tourney 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco hidráulico Shimano ST-EF505, rotores 160 mm",
-    "peso_kg": 14.1
+    "peso_kg": 14.1,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

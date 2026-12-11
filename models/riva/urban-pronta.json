@@ -15,6 +15,7 @@
       "59"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -22,7 +23,8 @@
     "grupo": "Gates Carbon Drive CDN (correia), single speed",
     "velocidades": 1,
     "tipo_freio": "Ferradura (rim brake) Promax R315/RL570",
-    "peso_kg": 9.7
+    "peso_kg": 9.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

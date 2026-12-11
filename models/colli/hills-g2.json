@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano Acera 2x8 (FC-M315 36/22D, cassete 11-32 8V)",
     "velocidades": 16,
     "tipo_freio": "Disco hidráulico Colli, rotor 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

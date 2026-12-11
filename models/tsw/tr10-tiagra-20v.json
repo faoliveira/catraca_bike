@@ -17,6 +17,7 @@
       "580"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Tiagra 2x10",
     "velocidades": 20,
     "tipo_freio": "Disco hidráulico Shimano Tiagra ST-4720, rotores 160/160 mm",
-    "peso_kg": 11.07
+    "peso_kg": 11.07,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

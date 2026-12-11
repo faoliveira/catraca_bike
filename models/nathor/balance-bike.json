@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": 2.78,
+    "carga_max_kg": null,
     "tipo_freio": "Freio traseiro a tambor",
     "velocidades": null
   },
@@ -116,6 +117,7 @@
   "preco_sugerido_brl": 170,
   "quadro": {
     "aro": null,
+    "pneu_largura": null,
     "curso_mm": null,
     "material": null,
     "suspensao": null,

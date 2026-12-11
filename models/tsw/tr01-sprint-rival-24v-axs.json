@@ -17,6 +17,7 @@
       "580"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM Rival eTap AXS 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico SRAM Rival, rotores 160/140 mm",
-    "peso_kg": 8.14
+    "peso_kg": 8.14,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

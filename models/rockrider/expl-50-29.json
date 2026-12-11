@@ -15,6 +15,7 @@
       "G"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 80
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano 3x7",
     "velocidades": 21,
     "tipo_freio": "Disco mecânico Joysun MDA11, rotores 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

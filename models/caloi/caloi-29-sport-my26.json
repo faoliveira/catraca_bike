@@ -15,6 +15,7 @@
       "G"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Tourney TY500/TY300 3x7",
     "velocidades": 21,
     "tipo_freio": "Disco mecânico Logan, rotores 160 mm",
-    "peso_kg": 15.48
+    "peso_kg": 15.48,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

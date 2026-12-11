@@ -17,6 +17,7 @@
       "56"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "LTWOO R2 1x7",
     "velocidades": 7,
     "tipo_freio": "Disco mecânico, rotor de 160 mm",
-    "peso_kg": 11.7
+    "peso_kg": 11.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

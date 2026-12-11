@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "26",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano Cues 1x10 (cassete 11-48D)",
     "velocidades": 10,
     "tipo_freio": "Disco hidráulico Colli, rotor 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

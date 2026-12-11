@@ -17,6 +17,7 @@
       "XLong"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 150
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM Eagle 90 Transmission 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM DB8 Stealth 4 pistões, rotores 200 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

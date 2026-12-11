@@ -11,6 +11,7 @@
     "material": "Alumínio SMITT 29, cabeamento embutido",
     "tamanhos": null,
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": "Shimano Altus RD-M370 (traseiro) + First (dianteiro), 3x9",
     "velocidades": 27,
     "tipo_freio": "Disco mecânico (a cabo) FIRST em alumínio, rotor 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

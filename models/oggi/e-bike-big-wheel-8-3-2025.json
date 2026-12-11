@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": "2.40",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -22,16 +23,19 @@
     "grupo": "Shimano Cues 11V",
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Shimano Deore M4100, rotores 180 mm",
-    "peso_kg": 22.2
+    "peso_kg": 22.2,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Shimano EP6 (central)",
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": 504,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 43,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -51,6 +55,15 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/um/7K70A/UM-7K70A-002-ENG.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "oggi/e-bike-big-wheel-8-3-2025.webp",
+    "fonte_url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-3-2025/"
+  }
 }

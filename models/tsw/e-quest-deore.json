@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Hidráulico Shimano MT401 rotores 203 mm",
-    "peso_kg": 25.06
+    "peso_kg": 25.06,
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Shimano EP6 (central)",
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": 504,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 25,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -52,6 +56,16 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://cdn.sanity.io/files/0m21kron/production/26811c29f96dc80696102282bc8a4046af04454a.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/sm/2026_E-BIKE_CAT_GB/SM-2026_E-BIKE_CAT-000-ENG-GB.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

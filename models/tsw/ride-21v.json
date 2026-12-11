@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Tourney 3x7",
     "velocidades": 21,
     "tipo_freio": "Disco hidráulico Shimano EZ Fire Plus ST-EF505, rotores 160 mm",
-    "peso_kg": 14.56
+    "peso_kg": 14.56,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

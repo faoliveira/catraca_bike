@@ -11,6 +11,7 @@
     "material": "Aço carbono",
     "tamanhos": null,
     "aro": "24",
+    "pneu_largura": null,
     "suspensao": null,
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": "Single, alavanca 7V",
     "velocidades": 7,
     "tipo_freio": "Disco dianteiro e traseiro",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

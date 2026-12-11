@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": "2.4",
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano XT M8130 / CUES U8000 LinkGlide 1x11",
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Magura MT5 4 pistões, rotores 203 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": 138
   },
   "ebike": {
     "motor_tipo": "Bosch Performance Line CX",
     "potencia_w": 250,
     "torque_nm": null,
     "bateria_wh": 800,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -52,6 +56,16 @@
       "url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2024/BES3/DriveUnit_Perf_CX_BDU37x/Bosch-eBike-Manual-BDU37XY_DriveUnit_MY24_WEU_oReg_v1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

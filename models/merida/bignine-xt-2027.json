@@ -17,6 +17,7 @@
       "XXL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano XT Di2 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano XT M8200, rotores 180 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

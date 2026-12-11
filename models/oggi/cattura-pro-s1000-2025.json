@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM S1000 T-Type AXS 1x12",
     "velocidades": 12,
     "tipo_freio": "SRAM Level TL, rotores HS2 180 mm (diant.) e 160 mm (tras.)",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

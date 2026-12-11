@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM X0 Eagle AXS T-Type 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Level Ultimate, rotores 180/160 mm",
-    "peso_kg": 11.53
+    "peso_kg": 11.53,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -18,6 +18,7 @@
       "61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "SRAM Force AXS E1 XPLR 1x13",
     "velocidades": 13,
     "tipo_freio": "Disco hidráulico SRAM Force E1",
-    "peso_kg": 8.22
+    "peso_kg": 8.22,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

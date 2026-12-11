@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 130
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano Cues 1x10",
     "velocidades": 10,
     "tipo_freio": "Disco hidráulico Magura MT30 2 pistões, rotores Magura MDR-C 203 mm",
-    "peso_kg": 16.5
+    "peso_kg": 16.5,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

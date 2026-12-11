@@ -18,6 +18,7 @@
       "XXL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "Shimano 105 (R7100/R7120) 2x",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico Shimano 105 BR-R7170",
-    "peso_kg": 8.49
+    "peso_kg": 8.49,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

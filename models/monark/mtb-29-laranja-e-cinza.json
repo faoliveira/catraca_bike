@@ -11,6 +11,7 @@
     "material": "Alumínio SMITT 29, cabeamento embutido",
     "tamanhos": null,
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": "Stout/LTWO 2x10",
     "velocidades": 20,
     "tipo_freio": "Disco mecânico (a cabo) FIRST em alumínio, adaptador 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

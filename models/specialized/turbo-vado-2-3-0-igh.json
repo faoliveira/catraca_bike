@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "27.5",
+    "pneu_largura": "2.3",
     "suspensao": "hardtail",
     "curso_mm": 80
   },
@@ -23,16 +24,19 @@
     "grupo": "Enviolo Integrated Gear Hub (correia Gates Carbon Drive)",
     "velocidades": null,
     "tipo_freio": "Disco hidráulico Shimano BR-MT200, rotores 180/180 mm",
-    "peso_kg": 26.4
+    "peso_kg": 26.4,
+    "carga_max_kg": 136
   },
   "ebike": {
     "motor_tipo": "Specialized 2.0E",
     "potencia_w": 250,
     "torque_nm": 50,
     "bateria_wh": 530,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 90,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 32,
     "largura_cm": 68,
     "entre_eixos_cm": null

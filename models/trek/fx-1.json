@@ -15,6 +15,7 @@
       "G"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Acera M3020-8 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco mecânico Tektro MD-U310, rotores 160 mm",
-    "peso_kg": 13
+    "peso_kg": 13,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

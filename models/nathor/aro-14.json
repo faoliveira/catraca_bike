@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": 6.84,
+    "carga_max_kg": null,
     "tipo_freio": "Freio a disco",
     "velocidades": null
   },
@@ -26,6 +27,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "14",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Alumínio",
     "suspensao": "rigida",

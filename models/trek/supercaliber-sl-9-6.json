@@ -17,6 +17,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 110
   },
@@ -24,7 +25,8 @@
     "grupo": "SRAM Eagle 70 T-Type 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico de 4 pistões SRAM DB 6, rotores 180/160 mm",
-    "peso_kg": 12.93
+    "peso_kg": 12.93,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

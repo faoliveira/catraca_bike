@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco Shimano Deore M4100",
-    "peso_kg": 12
+    "peso_kg": 12,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

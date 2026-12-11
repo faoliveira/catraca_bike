@@ -13,6 +13,7 @@
       "Único"
     ],
     "aro": "26",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -20,7 +21,8 @@
     "grupo": "Shimano Tourney SL-TX30 1x7V",
     "velocidades": 7,
     "tipo_freio": "V-Brake alumínio",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

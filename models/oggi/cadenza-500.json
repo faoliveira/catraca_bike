@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano 105 Di2 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco Shimano 105 BR-R7170, rotores RT70 160 mm (diant.) e 140 mm (tras.)",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -15,6 +15,7 @@
       "59"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -22,7 +23,8 @@
     "grupo": "Sturmey Archer RX-RF5 IGH 5 velocidades",
     "velocidades": 5,
     "tipo_freio": "Ferradura (rim brake) Promax RC-482",
-    "peso_kg": 9.7
+    "peso_kg": 9.7,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

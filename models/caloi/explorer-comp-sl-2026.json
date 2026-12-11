@@ -17,6 +17,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Cues 1x10 com tecnologia LinkGlide",
     "velocidades": 10,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160/180 mm",
-    "peso_kg": 14.82
+    "peso_kg": 14.82,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

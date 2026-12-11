@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "Shimano Altus 2x9V (M2000/Rapidfire)",
     "peso_kg": 13.9,
+    "carga_max_kg": null,
     "tipo_freio": "Disco hidráulico Shimano BL-MT201, discos 160 mm",
     "velocidades": 18
   },
@@ -21,6 +22,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "29",
+    "pneu_largura": null,
     "curso_mm": 100,
     "material": "Alumínio 6061",
     "suspensao": "hardtail",

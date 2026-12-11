@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": "2.50",
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano Deore XT BL-M8200 / BR-M8220, rotores 203 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Shimano DU-EP801 (central)",
     "potencia_w": 250,
     "torque_nm": null,
     "bateria_wh": 871,
+    "bateria_removivel": null,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": 80,
     "entre_eixos_cm": null

@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Altus/Alivio 2x8",
     "velocidades": 16,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm",
-    "peso_kg": 14.75
+    "peso_kg": 14.75,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

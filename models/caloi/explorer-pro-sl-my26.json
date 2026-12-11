@@ -17,6 +17,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Deore M6100 1x12 (cassete 10-51T)",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160/180 mm",
-    "peso_kg": 12.44
+    "peso_kg": 12.44,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

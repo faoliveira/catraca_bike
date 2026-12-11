@@ -18,6 +18,7 @@
       "XL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "SRAM Force eTap AXS 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco SRAM Force, rotores 160/140 mm Centerlock",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

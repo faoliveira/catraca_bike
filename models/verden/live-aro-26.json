@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": "3x6 (18 velocidades)",
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "V-Brake em nylon",
     "velocidades": 18
   },
@@ -41,6 +42,7 @@
   "preco_sugerido_brl": 810,
   "quadro": {
     "aro": "26",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": null,
     "suspensao": null,

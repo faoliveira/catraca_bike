@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 120
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM S1000 Eagle AXS 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Motive Bronze, rotores 180/160 mm",
-    "peso_kg": 11.78
+    "peso_kg": 11.78,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

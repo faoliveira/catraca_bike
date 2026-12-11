@@ -11,6 +11,7 @@
     "material": "Aço carbono com chapa de reforço",
     "tamanhos": null,
     "aro": "20",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": null,
     "velocidades": 1,
     "tipo_freio": "V-brake (cabos de aço)",
-    "peso_kg": 13.4
+    "peso_kg": 13.4,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

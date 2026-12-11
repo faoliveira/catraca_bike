@@ -33,8 +33,8 @@ O contrato completo está em [`schemas/bike.schema.json`](schemas/bike.schema.js
 | `url_fabricante` | sim | Página do modelo no fabricante, ou `null` |
 | `preco_sugerido_brl` | sim | Média ponderada em reais: `(2 × preço do fabricante + média dos marketplaces) ÷ 3`, arredondada na dezena; sem preço no fabricante, usa só a média dos marketplaces; sem preço em lugar nenhum, `null` |
 | `atualizado_em` | sim | Data da última verificação, `AAAA-MM-DD`, não futura |
-| `quadro` | sim | `material`, `tamanhos`, `aro`, `suspensao`, `curso_mm` (cada um pode ser `null`) |
-| `componentes` | sim | `grupo`, `velocidades`, `tipo_freio`, `peso_kg` (cada um pode ser `null`) |
+| `quadro` | sim | `material`, `tamanhos`, `aro`, `pneu_largura`, `suspensao`, `curso_mm` (cada um pode ser `null`) |
+| `componentes` | sim | `grupo`, `velocidades`, `tipo_freio`, `peso_kg`, `carga_max_kg` (cada um pode ser `null`) |
 | `ebike` | sim | `null` em bike sem motor; o bloco completo em `categoria: "ebike"` |
 | `fontes` | sim | Ao menos uma: `url`, `tipo` (`fabricante`, `loja` ou `review`) e `acessado_em` |
 | `imagem` | não | `arquivo` e `fonte_url`, preenchidos pelo mantenedor quando a foto é publicada (veja [Foto do modelo](#foto-do-modelo)) |
@@ -58,6 +58,7 @@ Os exemplos abaixo também estão em [`tests/fixtures/valido/`](tests/fixtures/v
     "material": "Alumínio",
     "tamanhos": ["P", "M", "G"],
     "aro": "29",
+    "pneu_largura": "2.4",
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -65,7 +66,8 @@ Os exemplos abaixo também estão em [`tests/fixtures/valido/`](tests/fixtures/v
     "grupo": "Shimano Cues 1x10",
     "velocidades": 10,
     "tipo_freio": "Disco hidráulico",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": 120
   },
   "ebike": null,
   "fontes": [
@@ -93,9 +95,11 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
   "potencia_w": 350,
   "torque_nm": null,
   "bateria_wh": 748.8,
+  "bateria_removivel": true,
   "autonomia_declarada_km": 60,
   "acelerador": false,
   "assistencia_so_com_pedal": true,
+  "sensor_assistencia": "cadencia",
   "vel_max_kmh": 25,
   "largura_cm": null,
   "entre_eixos_cm": null
@@ -105,6 +109,8 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 - `potencia_w` é a potência nominal do motor, a que a Resolução Contran 996/2023 limita. Se a página da bike nomeia o motor, mas só dá a potência de pico (como os 600 W do Shimano EP8) ou não dá potência nenhuma, use a nominal que o fabricante do motor publica, com a página dele em `fontes`. Se ele não publicar, use `null`.
 - `assistencia_so_com_pedal` só é `true` quando uma fonte diz que o motor assiste exclusivamente durante a pedalada. A falta de acelerador na página da bike não prova isso.
 - A documentação oficial do fabricante do motor também serve de fonte para `acelerador` e `assistencia_so_com_pedal` quando diz que o sistema só assiste enquanto se pedala, ou que ele não tem acelerador e que a força do motor acompanha a força nos pedais (é o que a Shimano escreve sobre o EP6 e o EP8). Nesse caso, a bike recebe `acelerador: false` e `assistencia_so_com_pedal: true`, com essa página em `fontes` e `tipo` `"fabricante"`, a menos que a página da bike mostre um acelerador. O modo de assistência a pé, que move a bike até 6 km/h sem pedalar, não muda a resposta, porque o § 4º do art. 2º da resolução o permite na bicicleta elétrica. O recurso que segura a assistência por um instante depois da pedalada, como o Extended Boost da Bosch e o assist carry over da Shimano, também não muda. Sem essa documentação, vale o que a página da bike disser.
+- `sensor_assistencia` é `"torque"` quando a fonte diz que o sensor mede a força no pedal, e `"cadencia"` quando diz que ele só percebe o giro do pedal. "Sensor PAS" ou "pedal assistido" sem dizer qual é ficam `null`: os dois tipos se chamam PAS. Quando a página da bike nomeia o motor e não o sensor, vale a documentação do fabricante do motor (a Shimano e a Bosch dizem qual sensor cada sistema usa), com a página dele em `fontes`.
+- `bateria_removivel` é `true` quando a fonte diz que a bateria sai da bike para carregar, e `false` quando diz que ela é fixa. Bateria "integrada ao quadro" não basta para `false`: muitas integradas saem com chave.
 - `vel_max_kmh` é a velocidade máxima com motor declarada pelo fabricante: a maior entre acelerador e assistência, a velocidade máxima de fabricação da Resolução Contran 996/2023. Numa bike com acelerador, se a fonte só informar até onde vai a assistência, use `null`.
 
 ## Regras editoriais
@@ -116,6 +122,8 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 - `ebike.bateria_wh` pode ser calculado quando a fonte dá tensão e carga (48 V × 15,6 Ah = 748,8 Wh). Nenhum outro valor é calculado ou estimado, exceto `preco_sugerido_brl` (média ponderada, veja acima).
 - O catálogo aceita só bicicletas completas: quadro avulso, scooter e triciclo ficam de fora.
 - `categoria` é `infantil` para bikes sem motor de aro até 20 ou balance, exceto as dobráveis. E-bike continua `ebike`, mesmo com aro pequeno.
+- `quadro.pneu_largura` vai como o fabricante escreve: em polegadas sem aspas (`"2.4"`, `"4.0"`) ou em milímetros (`"38mm"`), e com a barra quando muda com o tamanho (`"2.25/2.4"`). Não converta uma unidade na outra. Num pneu `700x38c`, a largura é `"38mm"`. Se o pneu da frente e o de trás tiverem larguras diferentes, use `null`: a barra é só para a largura que muda com o tamanho do quadro.
+- `componentes.carga_max_kg` é o peso máximo que o fabricante aceita, ciclista e carga juntos. Se a fonte só der a carga do bagageiro, ou o peso total com a bike incluída, use `null`: tirar o peso da bike seria um valor calculado.
 - `quadro.aro` vai em polegadas (`"29"`, `"27.5"`, `"27.5/29"` quando muda com o tamanho) ou `"700c"`.
 - A classe Contran, o preço por Wh e o aviso de preço antigo são calculados pelo site. Não entram no JSON.
 

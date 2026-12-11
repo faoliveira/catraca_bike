@@ -16,6 +16,7 @@
       "G"
     ],
     "aro": "700c",
+    "pneu_largura": "32mm",
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -23,16 +24,19 @@
     "grupo": "SRAM Apex XPLR 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Apex D1, flat mount, rotores SRAM Paceline 160 mm",
-    "peso_kg": 14.39
+    "peso_kg": 14.39,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "TQ-HPR60",
     "potencia_w": 250,
     "torque_nm": 60,
     "bateria_wh": 360,
+    "bateria_removivel": false,
     "autonomia_declarada_km": 96,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -47,6 +51,16 @@
       "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Drive_Unit/HPR60_Drive_Unit_BHEN_Rev0100_Web.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/FAQ/domane_plus_ALR",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.tq-ebike.com/en/help-support/faq",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

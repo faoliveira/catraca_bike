@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": 1.65,
+    "carga_max_kg": null,
     "tipo_freio": null,
     "velocidades": null
   },
@@ -36,6 +37,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": null,
+    "pneu_largura": null,
     "curso_mm": null,
     "material": null,
     "suspensao": null,

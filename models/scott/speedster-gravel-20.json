@@ -19,6 +19,7 @@
       "XXL61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -26,7 +27,8 @@
     "grupo": "Shimano GRX RD-RX810 22V",
     "velocidades": 22,
     "tipo_freio": "Disco hidráulico Shimano BR-RX400 Hyd.",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

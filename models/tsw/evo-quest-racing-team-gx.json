@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM GX Eagle AXS T-Type",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Level, rotores 180/160 mm",
-    "peso_kg": 10.3
+    "peso_kg": 10.3,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -14,6 +14,7 @@
       "G (19)"
     ],
     "aro": "700c",
+    "pneu_largura": "45mm",
     "suspensao": "hardtail",
     "curso_mm": 80
   },
@@ -21,16 +22,19 @@
     "grupo": "Shimano 1x7",
     "velocidades": 7,
     "tipo_freio": "Disco hidráulico Karasawa HDM-2E",
-    "peso_kg": 25.4
+    "peso_kg": 25.4,
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Motor no cubo traseiro, 36 V",
     "potencia_w": 250,
     "torque_nm": 35,
     "bateria_wh": 475,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 50,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": 66,
     "entre_eixos_cm": null
@@ -50,6 +54,16 @@
       "url": "https://www.mercadolivre.com.br/loja/groove-297922",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://groovebikes.com.br/wp-content/uploads/2025/09/Ficha-Tecnica-Completa_E-Urban.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://groovebikes.com.br/wp-content/uploads/2025/09/AP-E-Urban-1.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

@@ -19,6 +19,7 @@
       "XXL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -26,7 +27,8 @@
     "grupo": "Shimano Tiagra RD-4700-GS 20V",
     "velocidades": 20,
     "tipo_freio": "Disco hidráulico Shimano BR-R4770",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

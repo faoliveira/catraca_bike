@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "full",
     "curso_mm": 160
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano XT/Deore 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano Deore 6120 4 pistões, rotores 203 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": 138
   },
   "ebike": {
     "motor_tipo": "Shimano EP801",
     "potencia_w": 250,
     "torque_nm": 85,
     "bateria_wh": 601,
+    "bateria_removivel": false,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -52,6 +56,16 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-UK/products/components/pdp.P-DU-EP801.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

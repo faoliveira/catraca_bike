@@ -17,6 +17,7 @@
       "XG"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Deore M6200 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm (180 mm em G e XG)",
-    "peso_kg": 14.08
+    "peso_kg": 14.08,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -4,7 +4,7 @@
   "ano": 2026,
   "slug": "e-bike-big-wheel-8-4-2026",
   "categoria": "ebike",
-  "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4-2026/",
+  "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
   "preco_sugerido_brl": 21900,
   "atualizado_em": "2026-11-10",
   "quadro": {
@@ -15,6 +15,7 @@
       "L"
     ],
     "aro": "29",
+    "pneu_largura": "2.40",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -22,16 +23,19 @@
     "grupo": "SRAM Eagle 70 12V",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano Deore M6200 4 pistões, rotores 180 mm",
-    "peso_kg": 22.2
+    "peso_kg": 22.2,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Oggi T-130 (central)",
     "potencia_w": 500,
     "torque_nm": 130,
     "bateria_wh": 840,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
     "vel_max_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -46,6 +50,15 @@
       "url": "https://oggibikes.com.br/modelos-eletricas/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "oggi/e-bike-big-wheel-8-4-2026.webp",
+    "fonte_url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/"
+  }
 }

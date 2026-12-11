@@ -17,6 +17,7 @@
       "XL"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -24,7 +25,8 @@
     "grupo": "Shimano Tourney (pedivela triplo 42/34/24, roda livre 7V)",
     "velocidades": 14,
     "tipo_freio": "Disco hidráulico ADX, rotores 160 mm",
-    "peso_kg": 15
+    "peso_kg": 15,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

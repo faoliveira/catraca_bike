@@ -16,6 +16,7 @@
       "XL"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "Shimano GRX 1x12",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico Shimano GRX BR-RX820, rotores SM-RT64 160 mm Centerlock",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

@@ -11,6 +11,7 @@
     "material": null,
     "tamanhos": null,
     "aro": "700c",
+    "pneu_largura": "47mm",
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -18,16 +19,19 @@
     "grupo": null,
     "velocidades": 7,
     "tipo_freio": null,
-    "peso_kg": 23.5
+    "peso_kg": 23.5,
+    "carga_max_kg": null
   },
   "ebike": {
     "motor_tipo": "Cubo traseiro",
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 748.8,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 60,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "cadencia",
     "vel_max_kmh": 25,
     "largura_cm": null,
     "entre_eixos_cm": null

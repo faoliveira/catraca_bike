@@ -18,6 +18,7 @@
       "61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -25,7 +26,8 @@
     "grupo": "Shimano Ultegra Di2 R8150 2x12",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico Shimano Ultegra BR-R8170 Hydraulic Brake",
-    "peso_kg": 7.12
+    "peso_kg": 7.12,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

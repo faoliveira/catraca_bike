@@ -16,6 +16,7 @@
       "L"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -23,7 +24,8 @@
     "grupo": "SRAM GX AXS XPLR 1x12, alavanca Rival E1 AXS",
     "velocidades": 12,
     "tipo_freio": "Disco hidráulico SRAM Rival E1 flat mount, rotores 160 mm",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

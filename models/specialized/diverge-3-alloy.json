@@ -19,6 +19,7 @@
       "61"
     ],
     "aro": "700c",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -26,7 +27,8 @@
     "grupo": "Shimano CUES RD-U6020 2x10",
     "velocidades": 20,
     "tipo_freio": "Disco hidráulico Shimano CUES BR-U6030 Hydraulic disc",
-    "peso_kg": 10.48
+    "peso_kg": 10.48,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

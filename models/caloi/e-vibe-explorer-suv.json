@@ -16,6 +16,7 @@
       "GG"
     ],
     "aro": "29",
+    "pneu_largura": "2.4",
     "suspensao": "hardtail",
     "curso_mm": 130
   },
@@ -23,16 +24,19 @@
     "grupo": "Shimano Cues 10V (RD-U6000, cassete LG300 11-48D)",
     "velocidades": 10,
     "tipo_freio": "Disco Shimano BR-MT410 (post mount)",
-    "peso_kg": null
+    "peso_kg": null,
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Caloi C100 (central/mid-drive), 36V",
     "potencia_w": 350,
     "torque_nm": 100,
     "bateria_wh": null,
+    "bateria_removivel": null,
     "autonomia_declarada_km": 80,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -42,6 +46,11 @@
       "url": "https://caloi.com/produto/e-vibe-explorer-suv/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "http://docs.caloi.com/04%20-%20EL%C3%89TRICA/2-%20E-VIBE%20MOUNTAIN%20BIKE/E-Vibe%20Explorer%20MY2025/Ficha%20t%C3%A9cnica%20E-Vibe%20Explorer%20SUV%20MY25.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

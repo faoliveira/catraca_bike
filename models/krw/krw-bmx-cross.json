@@ -11,6 +11,7 @@
     "material": "Aço carbono",
     "tamanhos": null,
     "aro": "20",
+    "pneu_largura": null,
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -18,7 +19,8 @@
     "grupo": null,
     "velocidades": null,
     "tipo_freio": "V-Brake",
-    "peso_kg": 13
+    "peso_kg": 13,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [

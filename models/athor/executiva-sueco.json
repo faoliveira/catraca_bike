@@ -5,6 +5,7 @@
   "componentes": {
     "grupo": null,
     "peso_kg": null,
+    "carga_max_kg": null,
     "tipo_freio": "Freio Sueco",
     "velocidades": 1
   },
@@ -21,6 +22,7 @@
   "preco_sugerido_brl": null,
   "quadro": {
     "aro": "26",
+    "pneu_largura": null,
     "curso_mm": null,
     "material": "Aço carbono",
     "suspensao": null,

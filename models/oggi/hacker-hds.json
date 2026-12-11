@@ -15,6 +15,7 @@
       "19"
     ],
     "aro": "29",
+    "pneu_largura": null,
     "suspensao": "hardtail",
     "curso_mm": 100
   },
@@ -22,7 +23,8 @@
     "grupo": "Shimano Tourney 3x8",
     "velocidades": 24,
     "tipo_freio": "Disco hidráulico Absolute DXU-1901 / Logan HD-M220 / Nutt Y-2",
-    "peso_kg": 14.5
+    "peso_kg": 14.5,
+    "carga_max_kg": null
   },
   "ebike": null,
   "fontes": [
