@@ -126,6 +126,7 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 - `categoria` é `infantil` para bikes sem motor de aro até 20 ou balance, exceto as dobráveis. E-bike continua `ebike`, mesmo com aro pequeno.
 - `quadro.pneu_largura` vai como o fabricante escreve: em polegadas sem aspas (`"2.4"`, `"4.0"`) ou em milímetros (`"38mm"`), e com a barra quando muda com o tamanho (`"2.25/2.4"`). Não converta uma unidade na outra. Num pneu `700x38c`, a largura é `"38mm"`. Se o pneu da frente e o de trás tiverem larguras diferentes, use `null`: a barra é só para a largura que muda com o tamanho do quadro.
 - `componentes.carga_max_kg` é o peso máximo que o fabricante aceita, ciclista e carga juntos. Se a fonte só der a carga do bagageiro, ou o peso total com a bike incluída, use `null`: tirar o peso da bike seria um valor calculado.
+- `quadro.tamanhos` lista os tamanhos do modelo com os rótulos que o fabricante usa na ficha dele (`"MG"`, `"XG"`, `"GG"`), sem padronizar entre marcas. Não use a tabela de tamanhos genérica da família, que costuma trazer tamanhos e rótulos de outros modelos, nem o seletor da loja, que mostra só o que está em estoque.
 - `quadro.aro` vai em polegadas (`"29"`, `"27.5"`, `"27.5/29"` quando muda com o tamanho) ou `"700c"`.
 - A classe Contran, o preço por Wh e o aviso de preço antigo são calculados pelo site. Não entram no JSON.
 
