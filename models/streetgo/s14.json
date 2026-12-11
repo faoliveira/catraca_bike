@@ -1,0 +1,68 @@
+{
+  "marca": "StreetGo",
+  "modelo": "S14",
+  "ano": null,
+  "slug": "s14",
+  "categoria": "ebike",
+  "url_fabricante": "https://streetgo.com.br/e-bike-s14/",
+  "preco_sugerido_brl": 10130,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": 70
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney TY500 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Tektro HD-M535 4 pistões, rotores 180 mm",
+    "peso_kg": 34,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": 80,
+    "bateria_wh": 960,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 70,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://streetgo.com.br/e-bike-s14/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.elevenbikes.com.br/bicicletas/e-bikes/bicicleta-eletrica-street-go-s14-750wh-pto-2024",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-street-go-s14-aro-20-750w-960wh-preto/p/MLB44908657",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.elevenbikes.com.br/bicicletas/e-bikes/bicicleta-eletrica-street-go-s14-750wh-pto-2024"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-street-go-s14-aro-20-750w-960wh-preto/p/MLB44908657"
+    }
+  ],
+  "imagem": {
+    "arquivo": "streetgo/s14.webp",
+    "fonte_url": "https://streetgo.com.br/e-bike-s14/"
+  }
+}
