@@ -1,0 +1,55 @@
+{
+  "marca": "Rava",
+  "modelo": "Nina Teen 16\"",
+  "ano": null,
+  "slug": "nina-teen-16",
+  "categoria": "infantil",
+  "url_fabricante": "https://ravacycle.com.br/produtos/nina-teen-16",
+  "preco_sugerido_brl": 1150,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": "16",
+    "pneu_largura": null,
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Roda livre 1 velocidade",
+    "velocidades": 1,
+    "tipo_freio": "V-Brake",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/nina-teen-16",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-infantil-rava-menina-teen-aro-16-rodinha-feminina-cor-verde/p/MLB24920539",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-infantil-aro-16-rava-nina-teen-feminina/up/MLBU5307818155",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-infantil-rava-menina-teen-aro-16-rodinha-feminina-cor-verde/p/MLB24920539"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-infantil-aro-16-rava-nina-teen-feminina/up/MLBU5307818155"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/nina-teen-16.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/nina-teen-16"
+  }
+}

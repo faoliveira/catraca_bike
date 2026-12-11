@@ -1,0 +1,68 @@
+{
+  "marca": "Rava",
+  "modelo": "e-Pulse 2025",
+  "ano": 2025,
+  "slug": "e-pulse-2025",
+  "categoria": "ebike",
+  "url_fabricante": "https://ravacycle.com.br/produtos/e-pulse-2025",
+  "preco_sugerido_brl": 11230,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico, rotores 180 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 750,
+    "torque_nm": 80,
+    "bateria_wh": 748.8,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/e-pulse-2025",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-rava-e-pulse-alloy-750w-48v-aro-20/up/MLBU5415786654",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-rava-e-pulse-alloy-800w-48v-aro-20-br/up/MLBU4047955272",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-rava-e-pulse-alloy-750w-48v-aro-20/up/MLBU5415786654"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-rava-e-pulse-alloy-800w-48v-aro-20-br/up/MLBU4047955272"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/e-pulse-2025.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/e-pulse-2025"
+  }
+}

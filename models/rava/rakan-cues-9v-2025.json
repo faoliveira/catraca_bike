@@ -1,0 +1,60 @@
+{
+  "marca": "Rava",
+  "modelo": "Rakan Cues 9V",
+  "ano": 2025,
+  "slug": "rakan-cues-9v-2025",
+  "categoria": "mtb",
+  "url_fabricante": "https://ravacycle.com.br/produtos/rakan-cues-9v-2025",
+  "preco_sugerido_brl": 4280,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.1",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Cues 1x9",
+    "velocidades": 9,
+    "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/rakan-cues-9v-2025",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-mtb-rava-rakan-cues-9v-aro-29-freio-hidraulico/up/MLBU4193896401",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-aro-29-rakan-shimano-cues-9v-rava-cor-azul-tamanho-do-quadro-m-17/p/MLB68271017",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-mtb-rava-rakan-cues-9v-aro-29-freio-hidraulico/up/MLBU4193896401"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-aro-29-rakan-shimano-cues-9v-rava-cor-azul-tamanho-do-quadro-m-17/p/MLB68271017"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/rakan-cues-9v-2025.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/rakan-cues-9v-2025"
+  }
+}

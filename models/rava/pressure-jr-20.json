@@ -1,0 +1,55 @@
+{
+  "marca": "Rava",
+  "modelo": "Pressure Jr 20\"",
+  "ano": null,
+  "slug": "pressure-jr-20",
+  "categoria": "infantil",
+  "url_fabricante": "https://ravacycle.com.br/produtos/pressure-jr-20",
+  "preco_sugerido_brl": 1530,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "2.1",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico, rotores 160 mm",
+    "peso_kg": 13.1,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/pressure-jr-20",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-2843889485-bicicleta-tsw-rava-pressure-jr-aro-20-infantil-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4232915396-bicicleta-aro-20-tsw-rava-pressure-jr-infantil-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-2843889485-bicicleta-tsw-rava-pressure-jr-aro-20-infantil-_JM"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4232915396-bicicleta-aro-20-tsw-rava-pressure-jr-infantil-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/pressure-jr-20.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/pressure-jr-20"
+  }
+}

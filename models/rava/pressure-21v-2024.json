@@ -1,0 +1,51 @@
+{
+  "marca": "Rava",
+  "modelo": "Pressure 21V",
+  "ano": 2024,
+  "slug": "pressure-21v-2024",
+  "categoria": "urbana",
+  "url_fabricante": "https://ravacycle.com.br/produtos/pressure-21v-2024",
+  "preco_sugerido_brl": 3160,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "S",
+      "M",
+      "L"
+    ],
+    "aro": "29",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/pressure-21v-2024",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5133159054-bicicleta-rava-pressure-21v-shimano-mtb-aluminio-aro-29-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5133159054-bicicleta-rava-pressure-21v-shimano-mtb-aluminio-aro-29-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/pressure-21v-2024.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/pressure-21v-2024"
+  }
+}

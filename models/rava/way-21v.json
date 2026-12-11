@@ -1,0 +1,58 @@
+{
+  "marca": "Rava",
+  "modelo": "Way 21V",
+  "ano": null,
+  "slug": "way-21v",
+  "categoria": "urbana",
+  "url_fabricante": "https://ravacycle.com.br/produtos/way-21v",
+  "preco_sugerido_brl": 2780,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "16",
+      "18"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/way-21v",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-aro-29-21v-shimano-urbana-rava-way-aluminio-branca-cor-cinza-tamanho-do-quadro-16/p/MLB69894155",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-way-urbana-aro-29-21v-shimano-aluminio-branca/up/MLBU2995239121",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-aro-29-21v-shimano-urbana-rava-way-aluminio-branca-cor-cinza-tamanho-do-quadro-16/p/MLB69894155"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-way-urbana-aro-29-21v-shimano-aluminio-branca/up/MLBU2995239121"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/way-21v.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/way-21v"
+  }
+}

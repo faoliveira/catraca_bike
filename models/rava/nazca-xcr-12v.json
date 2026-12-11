@@ -1,0 +1,58 @@
+{
+  "marca": "Rava",
+  "modelo": "Nazca XCR 12V",
+  "ano": null,
+  "slug": "nazca-xcr-12v",
+  "categoria": "mtb",
+  "url_fabricante": "https://ravacycle.com.br/produtos/nazca-xcr-12v",
+  "preco_sugerido_brl": 8020,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "M",
+      "L"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.35",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/nazca-xcr-12v",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-nazca-xcr-shimano-deore-12v-aro-29-susp-ar/up/MLBU4083249483",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4220534867-bicicleta-nazca-xcr-cmbio-shimano-deore-12v-aro-29-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-nazca-xcr-shimano-deore-12v-aro-29-susp-ar/up/MLBU4083249483"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4220534867-bicicleta-nazca-xcr-cmbio-shimano-deore-12v-aro-29-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/nazca-xcr-12v.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/nazca-xcr-12v"
+  }
+}
