@@ -15,7 +15,7 @@
       "L"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.6",
     "suspensao": "full",
     "curso_mm": 150
   },
@@ -35,7 +35,7 @@
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "largura_cm": 76,
     "entre_eixos_cm": null
@@ -55,6 +55,11 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-UK/products/components/pdp.P-DU-EP801.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
