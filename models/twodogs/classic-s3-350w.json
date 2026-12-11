@@ -33,8 +33,8 @@
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
-    "largura_cm": 66,
-    "entre_eixos_cm": null
+    "largura_cm": 68,
+    "entre_eixos_cm": 112
   },
   "fontes": [
     {
@@ -46,6 +46,11 @@
       "url": "https://www.casasbahia.com.br/bicicleta-eletrica-29-quot-classic-s3-350w-36v-two-dogs-branco/p/1577541223",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://twodogs.com/wp-content/uploads/2024/10/Bicicleta-Eletrica-Classic-S3-3-Web.jpg",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

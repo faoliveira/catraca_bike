@@ -61,5 +61,9 @@
     {
       "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-29-bw-82-10v-prata-9083799-oggi/p"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "oggi/e-bike-big-wheel-8-2.webp",
+    "fonte_url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-2/"
+  }
 }

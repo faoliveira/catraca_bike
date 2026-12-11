@@ -61,5 +61,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "oggi/e-bike-big-wheel-8-3-2026.webp",
+    "fonte_url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-3-2026/"
+  }
 }
