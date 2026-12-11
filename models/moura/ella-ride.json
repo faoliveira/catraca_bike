@@ -11,7 +11,7 @@
     "material": "Alumínio",
     "tamanhos": null,
     "aro": "20",
-    "pneu_largura": null,
+    "pneu_largura": "4",
     "suspensao": "full",
     "curso_mm": null
   },
@@ -20,14 +20,14 @@
     "velocidades": 8,
     "tipo_freio": "Disco hidráulico 180mm Tektro HD-E3120",
     "peso_kg": 41,
-    "carga_max_kg": null
+    "carga_max_kg": 150
   },
   "ebike": {
     "motor_tipo": "Bafang H550 traseiro (cubo)",
     "potencia_w": 500,
     "torque_nm": 70,
     "bateria_wh": 960,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 80,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -46,6 +46,11 @@
       "url": "https://www.ebikeella.com.br/pages/ella-ride",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.moura.com.br/blog/modelos-ella-moura",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
