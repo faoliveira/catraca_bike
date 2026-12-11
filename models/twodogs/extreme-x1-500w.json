@@ -13,7 +13,7 @@
       "18"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.10",
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -22,14 +22,14 @@
     "velocidades": 7,
     "tipo_freio": "Disco mecânico",
     "peso_kg": 26,
-    "carga_max_kg": null
+    "carga_max_kg": 150
   },
   "ebike": {
     "motor_tipo": "Hub 500W 48V Brushless",
     "potencia_w": 500,
     "torque_nm": null,
     "bateria_wh": 480,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 40,
     "acelerador": true,
     "assistencia_so_com_pedal": false,

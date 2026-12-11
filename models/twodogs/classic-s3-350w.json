@@ -11,7 +11,7 @@
     "material": "Aço carbono",
     "tamanhos": null,
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.10",
     "suspensao": "hardtail",
     "curso_mm": null
   },
@@ -20,14 +20,14 @@
     "velocidades": 7,
     "tipo_freio": "Disco mecânico",
     "peso_kg": 28,
-    "carga_max_kg": null
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Hub 350W 36V Brushless",
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 360,
-    "bateria_removivel": null,
+    "bateria_removivel": false,
     "autonomia_declarada_km": 35,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
