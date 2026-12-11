@@ -13,7 +13,7 @@
       "M"
     ],
     "aro": "20",
-    "pneu_largura": null,
+    "pneu_largura": "4.00",
     "suspensao": "rigida",
     "curso_mm": null
   },
@@ -22,7 +22,7 @@
     "velocidades": 7,
     "tipo_freio": "Hidráulico a disco com sensor no manete, rotores 160 mm",
     "peso_kg": 29.7,
-    "carga_max_kg": null
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Cubo traseiro DGW25",

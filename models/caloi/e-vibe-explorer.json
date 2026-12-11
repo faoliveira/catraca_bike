@@ -16,7 +16,7 @@
       "GG"
     ],
     "aro": "29",
-    "pneu_largura": null,
+    "pneu_largura": "2.25",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -25,7 +25,7 @@
     "velocidades": 8,
     "tipo_freio": "Disco hidráulico Logan M500",
     "peso_kg": 22.95,
-    "carga_max_kg": null
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Caloi C75 (central/mid-drive), 36V",
@@ -46,6 +46,11 @@
       "url": "https://caloi.com/produto/e-vibe-explorer/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://caloi.com/wp-content/uploads/2025/12/CA_2025_MANUAL_E_EXPLORER.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {

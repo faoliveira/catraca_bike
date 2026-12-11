@@ -16,7 +16,7 @@
       "XG"
     ],
     "aro": "700c",
-    "pneu_largura": null,
+    "pneu_largura": "40mm",
     "suspensao": "hardtail",
     "curso_mm": 25
   },
@@ -25,18 +25,18 @@
     "velocidades": 7,
     "tipo_freio": "Disco hidráulico Logan M500, rotores 160/180 mm",
     "peso_kg": 18.59,
-    "carga_max_kg": null
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Caloi C40 (motor de cubo), 36V, com sensor de cadência",
     "potencia_w": 250,
     "torque_nm": 40,
     "bateria_wh": 176.4,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 25,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "cadencia",
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null

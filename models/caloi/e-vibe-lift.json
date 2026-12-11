@@ -25,14 +25,14 @@
     "velocidades": 11,
     "tipo_freio": "Disco hidráulico Shimano M4100, rotores 203 mm",
     "peso_kg": 29.75,
-    "carga_max_kg": null
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Caloi MidSystem C130 (central/mid-drive), 48V",
     "potencia_w": 500,
     "torque_nm": 130,
     "bateria_wh": 940,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 100,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -46,6 +46,11 @@
       "url": "https://caloi.com/produto/e-vibe-lift/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://caloi.com/wp-content/uploads/2026/07/CA_2025_LIFT_2026-1.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
