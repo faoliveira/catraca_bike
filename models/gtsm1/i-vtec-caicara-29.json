@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec Caiçara Sem Marchas",
+  "ano": null,
+  "slug": "i-vtec-caicara-29",
+  "categoria": "urbana",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-i-vtec-beach-caicara-aro-29-freio-a-disco",
+  "preco_sugerido_brl": 1600,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 1,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 13.7,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-i-vtec-beach-caicara-aro-29-freio-a-disco",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-1932402491-bicicleta-gts-aro-29-freio-disco-i-vtec-beach-caicara-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-i-vtec-beach-caicara-aro-29-freio-a-disco"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-1932402491-bicicleta-gts-aro-29-freio-disco-i-vtec-beach-caicara-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-caicara-29.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-i-vtec-beach-caicara-aro-29-freio-a-disco"
+  }
+}

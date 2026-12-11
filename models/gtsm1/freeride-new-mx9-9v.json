@@ -1,0 +1,52 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Freeride New MX9 9v Hidráulico",
+  "ano": null,
+  "slug": "freeride-new-mx9-9v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-26-freeride-new",
+  "preco_sugerido_brl": 2900,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "13.5"
+    ],
+    "aro": "26",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "GTSM1 MX9 1x9",
+    "velocidades": 9,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15.2,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-26-freeride-new",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5081471008-bicicleta-aro-26-gts-freeride-suspenso-freio-hidraulico-9v-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-26-freeride-new"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5081471008-bicicleta-aro-26-gts-freeride-suspenso-freio-hidraulico-9v-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/freeride-new-mx9-9v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-26-freeride-new"
+  }
+}

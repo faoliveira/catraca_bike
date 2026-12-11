@@ -1,0 +1,50 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec MX9 27v Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-mx9-29",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-27-marchas-e-amortecedor-gts-m1-i-vtec-gts-mx-9",
+  "preco_sugerido_brl": 2400,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "GTSM1 MX9 3x9",
+    "velocidades": 27,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 14.8,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-27-marchas-e-amortecedor-gts-m1-i-vtec-gts-mx-9",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-1094345744-bicicleta-aro-29-gtsm1-i-vtec-mx9-freio-hidraulico-27v-cl-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-27-marchas-e-amortecedor-gts-m1-i-vtec-gts-mx-9"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-1094345744-bicicleta-aro-29-gtsm1-i-vtec-mx9-freio-hidraulico-27v-cl-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-mx9-29.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-27-marchas-e-amortecedor-gts-m1-i-vtec-gts-mx-9"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec FAT 7v TSI Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-fat-26-7v-tsi",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-fat-bike-tsi-7-aro-26-com-freio-a-disco-hidraulico-cambio-gtsm1-tsi-7-marchas-e-quadro-de-aluminio-gts-m1-i-vtec-fat",
+  "preco_sugerido_brl": 2920,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 19.8,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-fat-bike-tsi-7-aro-26-com-freio-a-disco-hidraulico-cambio-gtsm1-tsi-7-marchas-e-quadro-de-aluminio-gts-m1-i-vtec-fat",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-fat-bike-tsi-7-aro-26-com-freio-a-disco-hidraulico-cambio-gtsm1-tsi-7-marchas-e-quadro-de-aluminio-gts-m1-i-vtec-fat"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-fat-26-7v-tsi.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-fat-bike-tsi-7-aro-26-com-freio-a-disco-hidraulico-cambio-gtsm1-tsi-7-marchas-e-quadro-de-aluminio-gts-m1-i-vtec-fat"
+  }
+}

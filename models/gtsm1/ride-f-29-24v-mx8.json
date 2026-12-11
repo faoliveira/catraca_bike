@@ -1,0 +1,42 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Ride F 24v MX8",
+  "ano": null,
+  "slug": "ride-f-29-24v-mx8",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-feminina-gts-aro-29-freio-a-disco-cambio-mx8-24-marchas-e-amortecedor-gts-m1-ride",
+  "preco_sugerido_brl": 1600,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 24,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-feminina-gts-aro-29-freio-a-disco-cambio-mx8-24-marchas-e-amortecedor-gts-m1-ride",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-feminina-gts-aro-29-freio-a-disco-cambio-mx8-24-marchas-e-amortecedor-gts-m1-ride"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/ride-f-29-24v-mx8.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-feminina-gts-aro-29-freio-a-disco-cambio-mx8-24-marchas-e-amortecedor-gts-m1-ride"
+  }
+}

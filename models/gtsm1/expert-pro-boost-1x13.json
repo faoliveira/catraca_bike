@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Expert Pro Boost 1x13 L-Twoo Hidráulico",
+  "ano": null,
+  "slug": "expert-pro-boost-1x13",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13",
+  "preco_sugerido_brl": 3310,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.00",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "L-Twoo RD-AX 1x13",
+    "velocidades": 13,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15.3,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/mountain-bike-gtsm1-expert-boost-1x13-aro-29-c-13-velocidades-e-freio-hidraulico/p/MLB69255106",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/mountain-bike-gtsm1-expert-boost-1x13-aro-29-c-13-velocidades-e-freio-hidraulico/p/MLB69255106"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/expert-pro-boost-1x13.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "marca": "GTS M1",
+  "modelo": "São Paulo 21v Shimano",
+  "ano": null,
+  "slug": "sao-paulo-29-21v-shimano",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicletas-dos-clubes-freio-a-disco-cambio-gtsm1-tsi-21-marchas-e-amortecedor-gts-m1-sao-paulo",
+  "preco_sugerido_brl": 2500,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicletas-dos-clubes-freio-a-disco-cambio-gtsm1-tsi-21-marchas-e-amortecedor-gts-m1-sao-paulo",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicletas-dos-clubes-freio-a-disco-cambio-gtsm1-tsi-21-marchas-e-amortecedor-gts-m1-sao-paulo"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/sao-paulo-29-21v-shimano.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicletas-dos-clubes-freio-a-disco-cambio-gtsm1-tsi-21-marchas-e-amortecedor-gts-m1-sao-paulo"
+  }
+}

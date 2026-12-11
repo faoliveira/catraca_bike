@@ -1,0 +1,42 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Kids São Paulo",
+  "ano": null,
+  "slug": "kids-sao-paulo-16",
+  "categoria": "infantil",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-16/bicicleta-infantil-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-kids-sao-paulo",
+  "preco_sugerido_brl": 1390,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "16",
+    "pneu_largura": "1.75",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 1,
+    "tipo_freio": "V-Brake",
+    "peso_kg": 9.8,
+    "carga_max_kg": 60
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-16/bicicleta-infantil-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-kids-sao-paulo",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-16/bicicleta-infantil-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-kids-sao-paulo"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/kids-sao-paulo-16.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-16/bicicleta-infantil-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-kids-sao-paulo"
+  }
+}

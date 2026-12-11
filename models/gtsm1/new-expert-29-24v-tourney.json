@@ -1,0 +1,54 @@
+{
+  "marca": "GTS M1",
+  "modelo": "New Expert 24v Shimano Tourney",
+  "ano": null,
+  "slug": "new-expert-29-24v-tourney",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambios-shimano-tourney-24-marchas-e-suspensao-gts-m1-new-expert-2023",
+  "preco_sugerido_brl": 1870,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x8",
+    "velocidades": 24,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15.3,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambios-shimano-tourney-24-marchas-e-suspensao-gts-m1-new-expert-2023",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3089028088-bicicleta-aro-29-gts-cmbios-shimano-e-suspenso-24v-expert-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambios-shimano-tourney-24-marchas-e-suspensao-gts-m1-new-expert-2023"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3089028088-bicicleta-aro-29-gts-cmbios-shimano-e-suspenso-24v-expert-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/new-expert-29-24v-tourney.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambios-shimano-tourney-24-marchas-e-suspensao-gts-m1-new-expert-2023"
+  }
+}

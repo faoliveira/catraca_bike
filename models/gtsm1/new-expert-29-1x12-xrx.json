@@ -1,0 +1,46 @@
+{
+  "marca": "GTS M1",
+  "modelo": "New Expert 1x12 XRX Hidráulico",
+  "ano": null,
+  "slug": "new-expert-29-1x12-xrx",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023",
+  "preco_sugerido_brl": 3700,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "GTSM1 XRX 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 14.4,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/new-expert-29-1x12-xrx.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023"
+  }
+}

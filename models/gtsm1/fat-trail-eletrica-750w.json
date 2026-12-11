@@ -1,0 +1,58 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Fat Trail Elétrica 750W 48V 15Ah",
+  "ano": null,
+  "slug": "fat-trail-eletrica-750w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/eletrica/fat-eletrica-aro-26-tsi7-7m-marchas-litio15ah-48v-750wats",
+  "preco_sugerido_brl": 11930,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "GTSM1 7v",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 27,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": 65,
+    "bateria_wh": 720,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 40,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/eletrica/fat-eletrica-aro-26-tsi7-7m-marchas-litio15ah-48v-750wats",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/eletrica/fat-eletrica-aro-26-tsi7-7m-marchas-litio15ah-48v-750wats"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/fat-trail-eletrica-750w.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/eletrica/fat-eletrica-aro-26-tsi7-7m-marchas-litio15ah-48v-750wats"
+  }
+}

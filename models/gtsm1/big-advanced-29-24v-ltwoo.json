@@ -1,0 +1,47 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Big Advanced 24v LTWOO Hidráulico",
+  "ano": null,
+  "slug": "big-advanced-29-24v-ltwoo",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-ltwoo-a3-24-marchas-cubo-k7-amortecedor-suporta-ate-140-kg-gts-m1-big-advanced-new",
+  "preco_sugerido_brl": 3100,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "LTWOO A3 3x8",
+    "velocidades": 24,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15.8,
+    "carga_max_kg": 140
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-ltwoo-a3-24-marchas-cubo-k7-amortecedor-suporta-ate-140-kg-gts-m1-big-advanced-new",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-ltwoo-a3-24-marchas-cubo-k7-amortecedor-suporta-ate-140-kg-gts-m1-big-advanced-new"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/big-advanced-29-24v-ltwoo.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-ltwoo-a3-24-marchas-cubo-k7-amortecedor-suporta-ate-140-kg-gts-m1-big-advanced-new"
+  }
+}

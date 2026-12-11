@@ -1,0 +1,47 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Advanced 24v MX8",
+  "ano": null,
+  "slug": "advanced-29-24v-mx8",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-24-marchas-e-amortecedor-gts-m1-advanced-2021",
+  "preco_sugerido_brl": 1740,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 24,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 115
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-24-marchas-e-amortecedor-gts-m1-advanced-2021",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-24-marchas-e-amortecedor-gts-m1-advanced-2021"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/advanced-29-24v-mx8.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-24-marchas-e-amortecedor-gts-m1-advanced-2021"
+  }
+}

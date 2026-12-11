@@ -1,0 +1,47 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Advanced 1x11 CRX Hidráulico",
+  "ano": null,
+  "slug": "advanced-29-1x11-crx",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-crx-1x11-marchas-e-amortecedor-com-trava-no-ombro-gts-m1-advanced-1x11",
+  "preco_sugerido_brl": 3000,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "GTSM1 CRX Pro 1x11",
+    "velocidades": 11,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-crx-1x11-marchas-e-amortecedor-com-trava-no-ombro-gts-m1-advanced-1x11",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-crx-1x11-marchas-e-amortecedor-com-trava-no-ombro-gts-m1-advanced-1x11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/advanced-29-1x11-crx.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-hidraulico-cambio-crx-1x11-marchas-e-amortecedor-com-trava-no-ombro-gts-m1-advanced-1x11"
+  }
+}

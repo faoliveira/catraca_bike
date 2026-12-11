@@ -1,0 +1,63 @@
+{
+  "marca": "GTS M1",
+  "modelo": "E-Bike Q8 750W 15Ah",
+  "ano": null,
+  "slug": "e-bike-q8-750w-15ah",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/eletrica/kit-montagem-750w-e-bike-q8-2-0-litio-aro-20-bateria-de-48v20ah-freio-hidraulico-com-suporte-dianteiro",
+  "preco_sugerido_brl": 12400,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7v",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 38,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": 65,
+    "bateria_wh": 720,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 40,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/eletrica/kit-montagem-750w-e-bike-q8-2-0-litio-aro-20-bateria-de-48v20ah-freio-hidraulico-com-suporte-dianteiro",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-750w-20-suspensoes-7-v-gtsm1-q8-cor-branco/p/MLB42803928",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/eletrica/kit-montagem-750w-e-bike-q8-2-0-litio-aro-20-bateria-de-48v20ah-freio-hidraulico-com-suporte-dianteiro"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-750w-20-suspensoes-7-v-gtsm1-q8-cor-branco/p/MLB42803928"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/e-bike-q8-750w-15ah.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/eletrica/kit-montagem-750w-e-bike-q8-2-0-litio-aro-20-bateria-de-48v20ah-freio-hidraulico-com-suporte-dianteiro"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec BIG FAT 8v Shimano Altus",
+  "ano": null,
+  "slug": "i-vtec-big-fat-26-8v-altus",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-26/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-cambio-shimano-altus-8-marchas-gts-m1-i-vtec-big-fat",
+  "preco_sugerido_brl": 3070,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Altus 1x8",
+    "velocidades": 8,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 19.9,
+    "carga_max_kg": 140
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-26/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-cambio-shimano-altus-8-marchas-gts-m1-i-vtec-big-fat",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-26-gts-m1-fat-bike-freio-hidraulico-8v-shimano-altus-suporta-ate-140-kg-i-vtec-big-fat-gtsm1/p/bgf987keb7/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-26/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-cambio-shimano-altus-8-marchas-gts-m1-i-vtec-big-fat"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-26-gts-m1-fat-bike-freio-hidraulico-8v-shimano-altus-suporta-ate-140-kg-i-vtec-big-fat-gtsm1/p/bgf987keb7/es/bclt/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-big-fat-26-8v-altus.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-26/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-cambio-shimano-altus-8-marchas-gts-m1-i-vtec-big-fat"
+  }
+}

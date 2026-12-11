@@ -1,0 +1,59 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Advanced Elétrica 500W 10Ah",
+  "ano": null,
+  "slug": "advanced-eletrica-29-500w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah",
+  "preco_sugerido_brl": 6100,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano TZ 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 22.2,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 360,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 30,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/advanced-eletrica-29-500w.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah"
+  }
+}

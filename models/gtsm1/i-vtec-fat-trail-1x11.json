@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec Fat Trail 1x11 Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-fat-trail-1x11",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-26-fat-i-vtec-crx-pro-1x11-freio-a-disco-hidraulico",
+  "preco_sugerido_brl": 4860,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "L-Twoo RD-AX 1x11",
+    "velocidades": 11,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 16.8,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-26-fat-i-vtec-crx-pro-1x11-freio-a-disco-hidraulico",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4512824148-bicicleta-26-gts-m1-fat-bike-freio-hidraulico-1x11-fat-trail-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-26-fat-i-vtec-crx-pro-1x11-freio-a-disco-hidraulico"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4512824148-bicicleta-26-gts-m1-fat-bike-freio-hidraulico-1x11-fat-trail-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-fat-trail-1x11.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-26-fat-i-vtec-crx-pro-1x11-freio-a-disco-hidraulico"
+  }
+}
