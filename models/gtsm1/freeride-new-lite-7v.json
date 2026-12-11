@@ -1,0 +1,52 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Freeride New Lite 7 Marchas Hidráulico",
+  "ano": null,
+  "slug": "freeride-new-lite-7v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-26-freeride-new-lite-2024-7v-shimano-freio-hidraulico",
+  "preco_sugerido_brl": 2170,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "13.5"
+    ],
+    "aro": "26",
+    "pneu_largura": "2.35",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney RD-TY300 1x7",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15.2,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-26-freeride-new-lite-2024-7v-shimano-freio-hidraulico",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4064754055-bicicleta-gts-m1-freeride-new-lite-aro-26-cmbio-shimano-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-26-freeride-new-lite-2024-7v-shimano-freio-hidraulico"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4064754055-bicicleta-gts-m1-freeride-new-lite-aro-26-cmbio-shimano-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/freeride-new-lite-7v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-26-freeride-new-lite-2024-7v-shimano-freio-hidraulico"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Fat Boy Force Elétrica 20",
+  "ano": null,
+  "slug": "fat-boy-force-eletrica-20",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-20-fat-boy-7v-shimano-force-eletrica-500w10ah",
+  "preco_sugerido_brl": 11920,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "17"
+    ],
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano RD-TZ31 7v",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 23.9,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 30,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 30,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-20-fat-boy-7v-shimano-force-eletrica-500w10ah",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-20-fat-boy-7v-shimano-force-eletrica-500w10ah"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/fat-boy-force-eletrica-20.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-20-fat-boy-7v-shimano-force-eletrica-500w10ah"
+  }
+}

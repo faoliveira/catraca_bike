@@ -1,0 +1,68 @@
+{
+  "marca": "StreetGo",
+  "modelo": "S27",
+  "ano": null,
+  "slug": "s27",
+  "categoria": "ebike",
+  "url_fabricante": "https://streetgo.com.br/e-bike-s27/",
+  "preco_sugerido_brl": 12670,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "24",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": 70
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney TY500 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Tektro HD-M535 4 pistões, rotores 180 mm",
+    "peso_kg": 38,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": 80,
+    "bateria_wh": 960,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 70,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://streetgo.com.br/e-bike-s27/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.elevenbikes.com.br/bicicletas/e-bikes/bicicleta-eletrica-street-go-s27-preta-750wh",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-24-streetgo-s27-eletrica-tourney-7v-preto/p/MLB69002277",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.elevenbikes.com.br/bicicletas/e-bikes/bicicleta-eletrica-street-go-s27-preta-750wh"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-24-streetgo-s27-eletrica-tourney-7v-preto/p/MLB69002277"
+    }
+  ],
+  "imagem": {
+    "arquivo": "streetgo/s27.webp",
+    "fonte_url": "https://streetgo.com.br/e-bike-s27/"
+  }
+}

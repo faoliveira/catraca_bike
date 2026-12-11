@@ -1,0 +1,60 @@
+{
+  "marca": "INOW",
+  "modelo": "X30",
+  "ano": null,
+  "slug": "x30",
+  "categoria": "ebike",
+  "url_fabricante": "https://inowbrasil.com.br/modelos/x30",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Duplo hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 811.2,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 50,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://inowbrasil.com.br/modelos/x30",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-inow-x30-1000w-60km-aut-freio-hidraulico-nfc-fat-tire-20x4",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.neonmobilidade.com.br/bicicleta-eletrica-inow-x30-1000w-60km-aut-freio-hidraulico-nfc-fat-tire-20x4"
+    }
+  ],
+  "imagem": {
+    "arquivo": "inow/x30.webp",
+    "fonte_url": "https://inowbrasil.com.br/modelos/x30"
+  }
+}

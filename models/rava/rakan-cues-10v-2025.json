@@ -1,0 +1,52 @@
+{
+  "marca": "Rava",
+  "modelo": "Rakan Cues 10V",
+  "ano": 2025,
+  "slug": "rakan-cues-10v-2025",
+  "categoria": "mtb",
+  "url_fabricante": "https://ravacycle.com.br/produtos/rakan-cues-10v-2025",
+  "preco_sugerido_brl": 6110,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.1",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Cues 1x10",
+    "velocidades": 10,
+    "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/rakan-cues-10v-2025",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-rakan-shimano-cues-10v-cinza-tamanho-do-quadro-s-155/p/MLB42129289",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-rakan-shimano-cues-10v-cinza-tamanho-do-quadro-s-155/p/MLB42129289"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/rakan-cues-10v-2025.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/rakan-cues-10v-2025"
+  }
+}

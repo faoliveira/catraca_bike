@@ -1,0 +1,39 @@
+{
+  "marca": "GTS M1",
+  "modelo": "KS Retrô 7v V-Brake",
+  "ano": null,
+  "slug": "ks-retro-26",
+  "categoria": "urbana",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-feminina-gts-retro-aro-26-7-marchas-freio-v-brake-gts-m1-ks-retrobicicleta-feminina-gts-retro-aro-26-7-marchas-freio-v-brake-gts-m1-ks-retro",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "18"
+    ],
+    "aro": "26",
+    "pneu_largura": "1.5",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "V-Brake",
+    "peso_kg": 15.4,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-feminina-gts-retro-aro-26-7-marchas-freio-v-brake-gts-m1-ks-retrobicicleta-feminina-gts-retro-aro-26-7-marchas-freio-v-brake-gts-m1-ks-retro",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/ks-retro-26.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicleta-feminina-gts-retro-aro-26-7-marchas-freio-v-brake-gts-m1-ks-retrobicicleta-feminina-gts-retro-aro-26-7-marchas-freio-v-brake-gts-m1-ks-retro"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "marca": "ENGWE",
+  "modelo": "M20 Dual Battery",
+  "ano": null,
+  "slug": "m20-dual-battery",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.engwebikesbrasil.com.br/produtos/engwe-m20-dual-battery-e-bike-fat-750w-com-2-baterias-e-autonomia-ate-120-km-cor-verde-lancamento-pre-venda1/",
+  "preco_sugerido_brl": 11750,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Liga de alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 velocidades",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico, rotores 160 mm",
+    "peso_kg": 39.3,
+    "carga_max_kg": 80.7
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 750,
+    "torque_nm": 55,
+    "bateria_wh": 1248,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 75,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 45,
+    "largura_cm": 68,
+    "entre_eixos_cm": 115.2
+  },
+  "fontes": [
+    {
+      "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-m20-dual-battery-e-bike-fat-750w-com-2-baterias-e-autonomia-ate-120-km-cor-verde-lancamento-pre-venda1/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-m20-dual-battery-e-bike-fat-750w-com-2-baterias-e-autonomia-ate-120-km-cor-verde-lancamento-pre-venda1/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "engwe/m20-dual-battery.webp",
+    "fonte_url": "https://www.engwebikesbrasil.com.br/produtos/engwe-m20-dual-battery-e-bike-fat-750w-com-2-baterias-e-autonomia-ate-120-km-cor-verde-lancamento-pre-venda1/"
+  }
+}

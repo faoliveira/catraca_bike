@@ -1,0 +1,55 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Advanced 21v Shimano",
+  "ano": null,
+  "slug": "advanced-29-21v-shimano",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-21-marchas-e-amortecedor-gts-m1-advanced-2021",
+  "preco_sugerido_brl": 1550,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-21-marchas-e-amortecedor-gts-m1-advanced-2021",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-cambio-shimano-21v-advanced-gtsm1/p/dcj5bda1cg/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-21-marchas-e-amortecedor-gts-m1-advanced-2021"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-cambio-shimano-21v-advanced-gtsm1/p/dcj5bda1cg/es/bclt/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/advanced-29-21v-shimano.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-shimano-21-marchas-e-amortecedor-gts-m1-advanced-2021"
+  }
+}

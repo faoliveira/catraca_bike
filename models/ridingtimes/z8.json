@@ -1,0 +1,71 @@
+{
+  "marca": "Riding'times",
+  "modelo": "Z8",
+  "ano": null,
+  "slug": "z8",
+  "categoria": "ebike",
+  "url_fabricante": "https://br.ridingtimes.com/products/z8pro-moped-style-electric-bike",
+  "preco_sugerido_brl": 14700,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": 170
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Freios a disco dianteiro e traseiro + freio eletrônico",
+    "peso_kg": 35.5,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 748.8,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 90,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 50,
+    "largura_cm": 66,
+    "entre_eixos_cm": 104.9
+  },
+  "fontes": [
+    {
+      "url": "https://br.ridingtimes.com/products/z8pro-moped-style-electric-bike",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-z8-1500w-fat-bike-bateria-removivel/up/MLBU5614143956",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-para-adultos-riding-times-z8-1500w-45kmh/up/MLBU5615274380",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://br.ridingtimes.com/products/z8pro-moped-style-electric-bike"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-z8-1500w-fat-bike-bateria-removivel/up/MLBU5614143956"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-para-adultos-riding-times-z8-1500w-45kmh/up/MLBU5615274380"
+    }
+  ],
+  "imagem": {
+    "arquivo": "ridingtimes/z8.webp",
+    "fonte_url": "https://br.ridingtimes.com/products/z8pro-moped-style-electric-bike"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Ride New G Series 21 Marchas Shimano",
+  "ano": null,
+  "slug": "ride-new-g-series-21v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-29-shimano-21-marchas-ride-2024-g-series",
+  "preco_sugerido_brl": 1700,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-29-shimano-21-marchas-ride-2024-g-series",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-29-shimano-21-marchas-ride-2024-g-series"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/ride-new-g-series-21v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/bicicleta-gts-29-shimano-21-marchas-ride-2024-g-series"
+  }
+}

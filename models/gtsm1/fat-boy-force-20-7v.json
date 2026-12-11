@@ -1,0 +1,52 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec Fat Boy Force 20 7v Shimano Hidráulico",
+  "ano": null,
+  "slug": "fat-boy-force-20-7v",
+  "categoria": "infantil",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force",
+  "preco_sugerido_brl": 3230,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "20"
+    ],
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano RD-TZ31 7v",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-fat-bike-aro-20-hidraulico-cambio-shimano-7v-gts-cor-bege-tamanho-do-quadro-20/p/MLB29129403",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-fat-bike-aro-20-hidraulico-cambio-shimano-7v-gts-cor-bege-tamanho-do-quadro-20/p/MLB29129403"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/fat-boy-force-20-7v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force"
+  }
+}

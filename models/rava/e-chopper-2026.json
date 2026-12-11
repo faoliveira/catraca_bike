@@ -1,0 +1,68 @@
+{
+  "marca": "Rava",
+  "modelo": "e-Chopper 2026",
+  "ano": 2026,
+  "slug": "e-chopper-2026",
+  "categoria": "ebike",
+  "url_fabricante": "https://ravacycle.com.br/produtos/e-chopper-steel",
+  "preco_sugerido_brl": 9000,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico, rotores 180 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 800,
+    "torque_nm": 85,
+    "bateria_wh": 748.8,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/e-chopper-steel",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-e-chopper-steel-800w-48v-aro-20-preto/up/MLBU6181948341",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-e-chopper-steel-800w-48v-aro-20-preto/up/MLBU5122763837",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-e-chopper-steel-800w-48v-aro-20-preto/up/MLBU6181948341"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-e-chopper-steel-800w-48v-aro-20-preto/up/MLBU5122763837"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/e-chopper-2026.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/e-chopper-steel"
+  }
+}

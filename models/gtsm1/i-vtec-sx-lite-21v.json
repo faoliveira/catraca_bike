@@ -1,0 +1,55 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec SX Lite 21v Shimano Tourney",
+  "ano": null,
+  "slug": "i-vtec-sx-lite-21v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/kit-montagem-i-vtec-sx-lite-cambio-shimano-21marchas",
+  "preco_sugerido_brl": 1910,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 85
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 14.4,
+    "carga_max_kg": 110
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/kit-montagem-i-vtec-sx-lite-cambio-shimano-21marchas",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3906374057-bicicleta-aro-29-gts-cmbios-shimano-freio-disco-21v-sx-lt-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/kit-montagem-i-vtec-sx-lite-cambio-shimano-21marchas"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3906374057-bicicleta-aro-29-gts-cmbios-shimano-freio-disco-21v-sx-lt-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-sx-lite-21v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/kit-montagem-i-vtec-sx-lite-cambio-shimano-21marchas"
+  }
+}

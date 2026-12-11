@@ -1,0 +1,50 @@
+{
+  "marca": "INOW",
+  "modelo": "V30",
+  "ano": null,
+  "slug": "v30",
+  "categoria": "ebike",
+  "url_fabricante": "https://inowbrasil.com.br/modelos/v30",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Duplo hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 1497.6,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 120,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://inowbrasil.com.br/modelos/v30",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "inow/v30.webp",
+    "fonte_url": "https://inowbrasil.com.br/modelos/v30"
+  }
+}

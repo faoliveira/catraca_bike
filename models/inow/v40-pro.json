@@ -1,0 +1,60 @@
+{
+  "marca": "INOW",
+  "modelo": "V40 Pro",
+  "ano": null,
+  "slug": "v40-pro",
+  "categoria": "ebike",
+  "url_fabricante": "https://inowbrasil.com.br/modelos/v40-pro",
+  "preco_sugerido_brl": 8060,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Duplo hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 864,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://inowbrasil.com.br/modelos/v40-pro",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://lista.mercadolivre.com.br/bicicleta-eletrica-inow-v40-pro",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.goletric.com.br/produtos/bicicleta-eletrica-v40-pro-inow-1000w/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "inow/v40-pro.webp",
+    "fonte_url": "https://inowbrasil.com.br/modelos/v40-pro"
+  }
+}

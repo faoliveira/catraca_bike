@@ -1,0 +1,55 @@
+{
+  "marca": "LikeBike",
+  "modelo": "MY2",
+  "ano": null,
+  "slug": "my2",
+  "categoria": "ebike",
+  "url_fabricante": "https://likebikebr.com/products/bicicleta-eletrica-likebike-my2-modelo-passante-26-polegadas-para-adultos-e-bike-de-deslocamento-diario-certificada-ul-2849",
+  "preco_sugerido_brl": 7000,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco mecânico, rotores 180 mm",
+    "peso_kg": 31.3,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 60,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-my2-modelo-passante-26-polegadas-para-adultos-e-bike-de-deslocamento-diario-certificada-ul-2849",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-my2-modelo-passante-26-polegadas-para-adultos-e-bike-de-deslocamento-diario-certificada-ul-2849"
+    }
+  ],
+  "imagem": {
+    "arquivo": "likebike/my2.webp",
+    "fonte_url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-my2-modelo-passante-26-polegadas-para-adultos-e-bike-de-deslocamento-diario-certificada-ul-2849"
+  }
+}

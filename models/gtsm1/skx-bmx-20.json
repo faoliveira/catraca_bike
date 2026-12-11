@@ -1,0 +1,42 @@
+{
+  "marca": "GTS M1",
+  "modelo": "SKX BMX",
+  "ano": null,
+  "slug": "skx-bmx-20",
+  "categoria": "infantil",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx",
+  "preco_sugerido_brl": 1400,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "1.75",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 1,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 11.3,
+    "carga_max_kg": 80
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/skx-bmx-20.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx"
+  }
+}

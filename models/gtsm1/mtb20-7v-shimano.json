@@ -1,0 +1,50 @@
+{
+  "marca": "GTS M1",
+  "modelo": "MTB20 7v Shimano Freio a Disco",
+  "ano": null,
+  "slug": "mtb20-7v-shimano",
+  "categoria": "infantil",
+  "url_fabricante": "https://www.lojagtsm1.com.br/componentes/kit-montagem-gtsm1-mtb20-7v-cambio-shimano-freio-disco",
+  "preco_sugerido_brl": 1680,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": null,
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano RD-TZ31 7v",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 11,
+    "carga_max_kg": 80
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/componentes/kit-montagem-gtsm1-mtb20-7v-cambio-shimano-freio-disco",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3264896318-bicicleta-infantil-aro-20-cmbio-shimano-disco-7v-gts-mtb20-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/componentes/kit-montagem-gtsm1-mtb20-7v-cambio-shimano-freio-disco"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3264896318-bicicleta-infantil-aro-20-cmbio-shimano-disco-7v-gts-mtb20-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/mtb20-7v-shimano.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/componentes/kit-montagem-gtsm1-mtb20-7v-cambio-shimano-freio-disco"
+  }
+}

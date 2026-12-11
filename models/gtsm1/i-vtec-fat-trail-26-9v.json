@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec FAT TRAIL 9v Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-fat-trail-26-9v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-9-marchas-e-garfo-rigido-gts-m1-i-vtec-fat-force",
+  "preco_sugerido_brl": 3350,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "GTSM1 MX9 1x9",
+    "velocidades": 9,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 16.8,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-9-marchas-e-garfo-rigido-gts-m1-i-vtec-fat-force",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.amazon.com.br/dp/B0H4ZZZV3K",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-9-marchas-e-garfo-rigido-gts-m1-i-vtec-fat-force"
+    },
+    {
+      "url": "https://www.amazon.com.br/dp/B0H4ZZZV3K"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-fat-trail-26-9v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-9-marchas-e-garfo-rigido-gts-m1-i-vtec-fat-force"
+  }
+}

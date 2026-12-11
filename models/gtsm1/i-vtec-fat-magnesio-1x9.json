@@ -1,0 +1,45 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec Fat Magnésio 1x9 Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-fat-magnesio-1x9",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/kit-montagem-26-fat-i-vtec-tsi9-roda-magnesio-freio-a-disco-hidraulico-militar-force",
+  "preco_sugerido_brl": 6920,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "GTSM1 TSI9 1x9",
+    "velocidades": 9,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 16,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/kit-montagem-26-fat-i-vtec-tsi9-roda-magnesio-freio-a-disco-hidraulico-militar-force",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/kit-montagem-26-fat-i-vtec-tsi9-roda-magnesio-freio-a-disco-hidraulico-militar-force"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-fat-magnesio-1x9.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/kit-montagem-26-fat-i-vtec-tsi9-roda-magnesio-freio-a-disco-hidraulico-militar-force"
+  }
+}

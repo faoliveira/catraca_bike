@@ -1,0 +1,58 @@
+{
+  "marca": "Rava",
+  "modelo": "Land 29\" 21v. Mecânico",
+  "ano": null,
+  "slug": "land-29-21v-mecanico",
+  "categoria": "urbana",
+  "url_fabricante": "https://ravacycle.com.br/produtos/land-29-21v-mecanico",
+  "preco_sugerido_brl": 2590,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "15.5",
+      "17"
+    ],
+    "aro": "29",
+    "pneu_largura": null,
+    "suspensao": null,
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/land-29-21v-mecanico",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-mtb-aro-29-rava-land-21v-aluminio-freio-a-disco/up/MLBU5862535872",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-tsw-rava-land-aro-29-mtb-aluminio-shimano-cores-cor-pretocinza-tamanho-do-quadro-175/p/MLB25059272",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-mtb-aro-29-rava-land-21v-aluminio-freio-a-disco/up/MLBU5862535872"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-tsw-rava-land-aro-29-mtb-aluminio-shimano-cores-cor-pretocinza-tamanho-do-quadro-175/p/MLB25059272"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/land-29-21v-mecanico.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/land-29-21v-mecanico"
+  }
+}

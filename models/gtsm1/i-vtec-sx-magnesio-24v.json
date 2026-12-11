@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec SX Magnésio 24 Marchas Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-sx-magnesio-24v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas-29-i-vtec-new-sx-tsi8-magnesio",
+  "preco_sugerido_brl": 3870,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "19"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "TSI9/L-Twoo 3x8",
+    "velocidades": 24,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 15,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas-29-i-vtec-new-sx-tsi8-magnesio",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-gts-aro-29-freio-hidraulico-sx-magnesio-24v-preto-laranja-19/p/MLB67400035",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas-29-i-vtec-new-sx-tsi8-magnesio"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-gts-aro-29-freio-hidraulico-sx-magnesio-24v-preto-laranja-19/p/MLB67400035"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-sx-magnesio-24v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas-29-i-vtec-new-sx-tsi8-magnesio"
+  }
+}

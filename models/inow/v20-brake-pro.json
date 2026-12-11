@@ -1,0 +1,60 @@
+{
+  "marca": "INOW",
+  "modelo": "V20 Brake Pro",
+  "ano": null,
+  "slug": "v20-brake-pro",
+  "categoria": "ebike",
+  "url_fabricante": "https://inowbrasil.com.br/modelos/v20-brake-pro",
+  "preco_sugerido_brl": 7740,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Duplo hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 748.8,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 50,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://inowbrasil.com.br/modelos/v20-brake-pro",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-inow-v20-brake-pro-com-aro-20-48v-e-15-ah/p/MLB39369910",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.goletric.com.br/produtos/v20-brake-pro/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "inow/v20-brake-pro.webp",
+    "fonte_url": "https://inowbrasil.com.br/modelos/v20-brake-pro"
+  }
+}

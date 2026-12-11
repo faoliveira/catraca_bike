@@ -1,0 +1,42 @@
+{
+  "marca": "GTS M1",
+  "modelo": "SK BMX São Paulo",
+  "ano": null,
+  "slug": "sk-bmx-sao-paulo-20",
+  "categoria": "infantil",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo",
+  "preco_sugerido_brl": 1630,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "1.75",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 1,
+    "tipo_freio": "V-Brake",
+    "peso_kg": 11.3,
+    "carga_max_kg": 80
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/sk-bmx-sao-paulo-20.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo"
+  }
+}

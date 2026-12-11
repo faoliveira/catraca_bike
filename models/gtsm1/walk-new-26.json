@@ -1,0 +1,50 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Walk New 21v Freio a Disco",
+  "ano": null,
+  "slug": "walk-new-26",
+  "categoria": "urbana",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-26-freio-a-disco-cambio-mx8-21-marchas-amortecedor-walk-1-0",
+  "preco_sugerido_brl": 1520,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": "1.95",
+    "suspensao": "hardtail",
+    "curso_mm": 60
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15.2,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-26-freio-a-disco-cambio-mx8-21-marchas-amortecedor-walk-1-0",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-1075751422-bicicleta-aro-26-gts-m1-walk-new-freio-a-disco-21v-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-26-freio-a-disco-cambio-mx8-21-marchas-amortecedor-walk-1-0"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-1075751422-bicicleta-aro-26-gts-m1-walk-new-freio-a-disco-21v-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/walk-new-26.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-26-freio-a-disco-cambio-mx8-21-marchas-amortecedor-walk-1-0"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "marca": "StreetGo",
+  "modelo": "S40",
+  "ano": null,
+  "slug": "s40",
+  "categoria": "ebike",
+  "url_fabricante": "https://streetgo.com.br/e-bike-s40/",
+  "preco_sugerido_brl": 11670,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "Único"
+    ],
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Tektro HD-M535 4 pistões, rotores 180 mm",
+    "peso_kg": 38,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": 80,
+    "bateria_wh": 960,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 60,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://streetgo.com.br/e-bike-s40/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.amazonasbike.com.br/bicicleta-eletrica-oggi-streetgo-s40-7v-aro-20-2026/p/ss40001",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-streetgo-s40-750w-bat-lithium-960w-48v-prateado/p/MLB68658724",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.amazonasbike.com.br/bicicleta-eletrica-oggi-streetgo-s40-7v-aro-20-2026/p/ss40001"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-streetgo-s40-750w-bat-lithium-960w-48v-prateado/p/MLB68658724"
+    }
+  ],
+  "imagem": {
+    "arquivo": "streetgo/s40.webp",
+    "fonte_url": "https://www.amazonasbike.com.br/bicicleta-eletrica-oggi-streetgo-s40-7v-aro-20-2026/p/ss40001"
+  }
+}

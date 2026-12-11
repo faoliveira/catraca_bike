@@ -1,0 +1,60 @@
+{
+  "marca": "LAF",
+  "modelo": "L40 Plus",
+  "ano": null,
+  "slug": "l40-plus",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lafbrasil.com.br/bikes/l40-plus",
+  "preco_sugerido_brl": 7080,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Zoom",
+    "peso_kg": 44.6,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 864,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": 66,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lafbrasil.com.br/bikes/l40-plus",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-l40-plus-1000w-48km-autopropelido/up/MLBU4323947049",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-l40-plus-1000w-48km-autopropelido/up/MLBU4323947049"
+    }
+  ],
+  "imagem": {
+    "arquivo": "laf/l40-plus.webp",
+    "fonte_url": "https://www.lafbrasil.com.br/bikes/l40-plus"
+  }
+}

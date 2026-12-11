@@ -1,0 +1,60 @@
+{
+  "marca": "LAF",
+  "modelo": "Street S",
+  "ano": null,
+  "slug": "street-s",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.lafbrasil.com.br/bikes/street-s",
+  "preco_sugerido_brl": 8150,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico Zoom",
+    "peso_kg": 40,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 1728,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 120,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": 66,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.lafbrasil.com.br/bikes/street-s",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-1000w-street-s-48km-2-baterias/up/MLBU5884069904",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-1000w-street-s-48km-2-baterias/up/MLBU5884069904"
+    }
+  ],
+  "imagem": {
+    "arquivo": "laf/street-s.webp",
+    "fonte_url": "https://www.lafbrasil.com.br/bikes/street-s"
+  }
+}

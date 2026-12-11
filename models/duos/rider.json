@@ -1,0 +1,65 @@
+{
+  "marca": "Duos",
+  "modelo": "Rider",
+  "ano": null,
+  "slug": "rider",
+  "categoria": "ebike",
+  "url_fabricante": "https://duosbikes.com.br/about.html",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico dianteiro e traseiro",
+    "peso_kg": null,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 374.4,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://duosbikes.com.br/about.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.maobike.com.br/bike-eletrica-mtb-bateria-de-litio-aro-26-350w",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.rihappy.com.br/bicicleta-eletrica---aro-29---duos-rider---350w-lithium---duos-bikes-1002655715/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.maobike.com.br/bike-eletrica-mtb-bateria-de-litio-aro-26-350w"
+    }
+  ],
+  "imagem": {
+    "arquivo": "duos/rider.webp",
+    "fonte_url": "https://duosbikes.com.br/about.html"
+  }
+}

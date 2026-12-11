@@ -1,0 +1,46 @@
+{
+  "marca": "GTS M1",
+  "modelo": "Ride New 21 Marchas TSI",
+  "ano": null,
+  "slug": "ride-new-29-21v-tsi",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi",
+  "preco_sugerido_brl": 1500,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "GTSM1 TSI 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/ride-new-29-21v-tsi.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi"
+  }
+}

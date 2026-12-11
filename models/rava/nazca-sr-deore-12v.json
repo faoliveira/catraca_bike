@@ -1,0 +1,60 @@
+{
+  "marca": "Rava",
+  "modelo": "Nazca SR Deore 12V",
+  "ano": null,
+  "slug": "nazca-sr-deore-12v",
+  "categoria": "mtb",
+  "url_fabricante": "https://ravacycle.com.br/produtos/nazca-sr-deore-12v",
+  "preco_sugerido_brl": 5240,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.35",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Deore 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/nazca-sr-deore-12v",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bike-tsw-rava-nazca-cambio-deore-12v-al-sus-suntour-vermelho-17/p/MLB65926487",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-nazca-cambio-deore-12v-suspensao-suntour-29-cor-cinza-tamanho-do-quadro-m-17/p/MLB70022870",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bike-tsw-rava-nazca-cambio-deore-12v-al-sus-suntour-vermelho-17/p/MLB65926487"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-rava-nazca-cambio-deore-12v-suspensao-suntour-29-cor-cinza-tamanho-do-quadro-m-17/p/MLB70022870"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/nazca-sr-deore-12v.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/nazca-sr-deore-12v"
+  }
+}

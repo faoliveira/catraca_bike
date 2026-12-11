@@ -1,0 +1,55 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec GX 1x12 XRX Hidráulico",
+  "ano": null,
+  "slug": "i-vtec-gx-1x12-xrx",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-i-vtec-gx-1x12-xrx-freio-hidraulico",
+  "preco_sugerido_brl": 4570,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "GTSM1 XRX 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 14.4,
+    "carga_max_kg": 120
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-i-vtec-gx-1x12-xrx-freio-hidraulico",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3353657131-bicicleta-aro-29-gts-freio-hidraulico-e-suspenso-1x12-gx-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-i-vtec-gx-1x12-xrx-freio-hidraulico"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-3353657131-bicicleta-aro-29-gts-freio-hidraulico-e-suspenso-1x12-gx-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-gx-1x12-xrx.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/kit-montagem-i-vtec-gx-1x12-xrx-freio-hidraulico"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "marca": "LikeBike",
+  "modelo": "Lander S",
+  "ano": null,
+  "slug": "lander-s",
+  "categoria": "ebike",
+  "url_fabricante": "https://likebikebr.com/products/bicicleta-eletrica-likebike-lander-s-com-pneus-largos-motor-de-500w-e-bateria-de-48v-13ah",
+  "preco_sugerido_brl": 9200,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco mecânico, rotores 180 mm",
+    "peso_kg": 36,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": 65,
+    "bateria_wh": 624,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 59,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-lander-s-com-pneus-largos-motor-de-500w-e-bateria-de-48v-13ah",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-lander-s-com-pneus-largos-motor-de-500w-e-bateria-de-48v-13ah"
+    }
+  ],
+  "imagem": {
+    "arquivo": "likebike/lander-s.webp",
+    "fonte_url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-lander-s-com-pneus-largos-motor-de-500w-e-bateria-de-48v-13ah"
+  }
+}

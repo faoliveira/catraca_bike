@@ -1,0 +1,60 @@
+{
+  "marca": "Rava",
+  "modelo": "Rakan Essa 8V",
+  "ano": 2025,
+  "slug": "rakan-essa-8v-2025",
+  "categoria": "mtb",
+  "url_fabricante": "https://ravacycle.com.br/produtos/rakan-essa-8v-2025",
+  "preco_sugerido_brl": 3770,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.1",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Essa 1x8",
+    "velocidades": 8,
+    "tipo_freio": "Disco hidráulico Shimano MT200, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://ravacycle.com.br/produtos/rakan-essa-8v-2025",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4218629825-bicicleta-rava-rakan-aro-29-cmbio-essa-8v-cinza-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5914263572-bicicleta-mtb-aro-29-tsw-rava-rakan-shimano-essa-8v-2026-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-4218629825-bicicleta-rava-rakan-aro-29-cmbio-essa-8v-cinza-_JM"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5914263572-bicicleta-mtb-aro-29-tsw-rava-rakan-shimano-essa-8v-2026-_JM"
+    }
+  ],
+  "imagem": {
+    "arquivo": "rava/rakan-essa-8v-2025.webp",
+    "fonte_url": "https://ravacycle.com.br/produtos/rakan-essa-8v-2025"
+  }
+}

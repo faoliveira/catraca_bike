@@ -1,0 +1,53 @@
+{
+  "marca": "GTS M1",
+  "modelo": "I-Vtec Lite 21v Shimano",
+  "ano": null,
+  "slug": "i-vtec-lite-21v",
+  "categoria": "mtb",
+  "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/-i-vtec-aro-29-shimano-tz-lite-21-velocidades",
+  "preco_sugerido_brl": 1600,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "17",
+      "20"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano RD-TZ31 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 110
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/-i-vtec-aro-29-shimano-tz-lite-21-velocidades",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-gts-aro-29-i-vtec-lite-shimano-21v-freio-a-disco/up/MLBU4942083651",
+      "tipo": "loja",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.lojagtsm1.com.br/bicicletas/-i-vtec-aro-29-shimano-tz-lite-21-velocidades"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-gts-aro-29-i-vtec-lite-shimano-21v-freio-a-disco/up/MLBU4942083651"
+    }
+  ],
+  "imagem": {
+    "arquivo": "gtsm1/i-vtec-lite-21v.webp",
+    "fonte_url": "https://www.lojagtsm1.com.br/bicicletas/-i-vtec-aro-29-shimano-tz-lite-21-velocidades"
+  }
+}
