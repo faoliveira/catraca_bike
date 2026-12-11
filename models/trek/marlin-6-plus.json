@@ -16,7 +16,7 @@
       "GG"
     ],
     "aro": "27.5/29",
-    "pneu_largura": null,
+    "pneu_largura": "2.40",
     "suspensao": "hardtail",
     "curso_mm": 120
   },
@@ -32,11 +32,11 @@
     "potencia_w": 250,
     "torque_nm": 50,
     "bateria_wh": 400,
-    "bateria_removivel": null,
+    "bateria_removivel": false,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 32,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -56,6 +56,11 @@
       "url": "https://cdn.css-help-center.prod.connected-biking.cloud/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2026/BES3/DriveUnit_BDU33x/BDU33XX_DriveUnit_MY26_WEU_oReg_v1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.trekbikes.com/us/en_US/FAQ/marlin-plus",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
