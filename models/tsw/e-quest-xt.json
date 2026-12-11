@@ -25,7 +25,7 @@
     "velocidades": 12,
     "tipo_freio": "Hidráulico Shimano SLX M7100 rotores 203/180 mm",
     "peso_kg": null,
-    "carga_max_kg": null
+    "carga_max_kg": 120
   },
   "ebike": {
     "motor_tipo": "Shimano EP8 (central)",
@@ -36,7 +36,7 @@
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "torque",
     "vel_max_kmh": 25,
     "largura_cm": 80,
     "entre_eixos_cm": null
@@ -56,6 +56,16 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://cdn.sanity.io/files/0m21kron/production/26811c29f96dc80696102282bc8a4046af04454a.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/sm/2026_E-BIKE_CAT_GB/SM-2026_E-BIKE_CAT-000-ENG-GB.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
