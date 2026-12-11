@@ -59,5 +59,9 @@
       "tipo": "loja",
       "acessado_em": "2026-12-11"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "streetgo/s17.webp",
+    "fonte_url": "https://streetgo.com.br/e-bike-s17/"
+  }
 }
