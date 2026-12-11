@@ -1,0 +1,55 @@
+{
+  "marca": "ENGWE",
+  "modelo": "T14",
+  "ano": null,
+  "slug": "t14",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/",
+  "preco_sugerido_brl": 6080,
+  "atualizado_em": "2026-12-11",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "14",
+    "pneu_largura": null,
+    "suspensao": "full",
+    "curso_mm": 30
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 22.7,
+    "carga_max_kg": 97.3
+  },
+  "ebike": {
+    "motor_tipo": "Brushless DC",
+    "potencia_w": 350,
+    "torque_nm": 30,
+    "bateria_wh": 480,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 42,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "largura_cm": 52,
+    "entre_eixos_cm": 88.3
+  },
+  "fontes": [
+    {
+      "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "engwe/t14.webp",
+    "fonte_url": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/"
+  }
+}
