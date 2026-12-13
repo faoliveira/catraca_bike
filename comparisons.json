@@ -6,5 +6,37 @@
   {
     "a": "caloi/mobylette-my21",
     "b": "groove/e-urban"
+  },
+  {
+    "a": "caloi/e-vibe-explorer",
+    "b": "oggi/e-bike-big-wheel-8-0"
+  },
+  {
+    "a": "oggi/e-bike-big-wheel-8-0",
+    "b": "oggi/e-bike-big-wheel-8-2"
+  },
+  {
+    "a": "oggi/e-bike-big-wheel-8-2-2026",
+    "b": "oggi/e-bike-big-wheel-8-3-2026"
+  },
+  {
+    "a": "oggi/e-bike-razzo-pro-2027",
+    "b": "oggi/nova-forza"
+  },
+  {
+    "a": "oggi/e-bike-razzo-pro-2027",
+    "b": "oggi/nova-potenza-sport"
+  },
+  {
+    "a": "specialized/turbo-levo-4-comp",
+    "b": "trek/rail-9-7"
+  },
+  {
+    "a": "cannondale/moterra-2",
+    "b": "trek/rail-9-7"
+  },
+  {
+    "a": "specialized/turbo-vado-2-3-0-igh",
+    "b": "specialized/turbo-tero-3-0"
   }
 ]
