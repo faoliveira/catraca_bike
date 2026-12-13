@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/kit-montagem-i-vtec-sx-lite-cambio-shimano-21marchas",
   "preco_sugerido_brl": 1910,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -38,6 +38,11 @@
       "url": "https://produto.mercadolivre.com.br/MLB-3906374057-bicicleta-aro-29-gts-cmbios-shimano-freio-disco-21v-sx-lt-_JM",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gts-m1-freio-disco-21v-shimano-tourney-suspensao-i-vtec-sx-lite-gtsm1/p/bf4hba8b1c/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -46,6 +51,9 @@
     },
     {
       "url": "https://produto.mercadolivre.com.br/MLB-3906374057-bicicleta-aro-29-gts-cmbios-shimano-freio-disco-21v-sx-lt-_JM"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gts-m1-freio-disco-21v-shimano-tourney-suspensao-i-vtec-sx-lite-gtsm1/p/bf4hba8b1c/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

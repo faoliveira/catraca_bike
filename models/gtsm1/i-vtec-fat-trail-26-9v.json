@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike/bicicleta-gts-fat-bike-aro-26-com-freio-a-disco-hidraulico-9-marchas-e-garfo-rigido-gts-m1-i-vtec-fat-force",
   "preco_sugerido_brl": 3350,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -36,6 +36,11 @@
       "url": "https://www.amazon.com.br/dp/B0H4ZZZV3K",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-26-gts-m1-fat-bike-freio-hidraulico-9v-i-vtec-fat-trail-imediato-gtsm1/p/hg72cc6095/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -44,6 +49,9 @@
     },
     {
       "url": "https://www.amazon.com.br/dp/B0H4ZZZV3K"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-26-gts-m1-fat-bike-freio-hidraulico-9v-i-vtec-fat-trail-imediato-gtsm1/p/hg72cc6095/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

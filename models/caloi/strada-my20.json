@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "http://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 tratado e conformado",
     "tamanhos": [
@@ -32,10 +32,20 @@
       "url": "http://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-700-caloi-strada-racing-20v-tamanho-m/p/hk1d9j9c33/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "caloi/strada-my20.webp",
     "fonte_url": "https://www.bikecenterribeirao.com.br/bicicleta-caloi-strada/p/0017836"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-700-caloi-strada-racing-20v-tamanho-m/p/hk1d9j9c33/es/bclt/"
+    }
+  ]
 }

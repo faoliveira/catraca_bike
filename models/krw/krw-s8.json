@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-s8/",
   "preco_sugerido_brl": 2199,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,10 +33,20 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-s8/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-suspensao-dianteira-mountain-bike-s8/p/ka74fba5g8/es/elbk/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "krw/krw-s8.webp",
     "fonte_url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-s8/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-suspensao-dianteira-mountain-bike-s8/p/ka74fba5g8/es/elbk/"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,11 @@
       "url": "https://www.mercadolivre.com.br/bmx-infantil-athor-bikes-atx-aro-20-freios-v-brakes-vermelho-cor-pretovermelho/p/MLB17000461",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-aro-20-top-atx-4039/p/ffa6jjk1j8/es/elbi/?seller_id=lojaszema",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -38,5 +43,10 @@
   "imagem": {
     "arquivo": "athor/atx.webp",
     "fonte_url": "https://athorbikes.com.br/bicicleta/atx/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-aro-20-top-atx-4039/p/ffa6jjk1j8/es/elbi/?seller_id=lojaszema"
+    }
+  ]
 }

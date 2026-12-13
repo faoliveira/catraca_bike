@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-half-freio-disco-24-marchas-freio-a-disco",
   "preco_sugerido_brl": 969,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -32,10 +32,20 @@
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-half-freio-disco-24-marchas-freio-a-disco",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-half-freio-a-disco-bike-24-marchas/p/be3bccdfaa/es/bclt/?seller_id=mmk-ciclo",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "alfameq/half-24.webp",
     "fonte_url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-half-freio-disco-24-marchas-freio-a-disco"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-half-freio-a-disco-bike-24-marchas/p/be3bccdfaa/es/bclt/?seller_id=mmk-ciclo"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://www.monark.com.br/tropical-cp",
   "preco_sugerido_brl": 320,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono (supertubo)",
     "tamanhos": null,
@@ -38,6 +38,11 @@
       "url": "https://www.amazon.com.br/dp/B08HCLPNXN",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-monark-tropical-cp-aro-26-freio-contra-pedal/p/akga2bjegc/es/bclt/?seller_id=lojasbenoit",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B08HCLPNXN"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-monark-tropical-cp-aro-26-freio-contra-pedal/p/akga2bjegc/es/bclt/?seller_id=lojasbenoit"
     }
   ]
 }

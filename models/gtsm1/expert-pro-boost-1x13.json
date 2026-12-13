@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13",
   "preco_sugerido_brl": 3310,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -31,19 +31,11 @@
       "url": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://www.mercadolivre.com.br/mountain-bike-gtsm1-expert-boost-1x13-aro-29-c-13-velocidades-e-freio-hidraulico/p/MLB69255106",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicletas-29-expert-pro-boost-kit-l-twoo-1x13"
-    },
-    {
-      "url": "https://www.mercadolivre.com.br/mountain-bike-gtsm1-expert-boost-1x13-aro-29-c-13-velocidades-e-freio-hidraulico/p/MLB69255106"
     }
   ],
   "imagem": {

@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://athorbikes.com.br/bicicleta/one/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Athor alumínio 6061",
     "tamanhos": [
@@ -30,10 +30,20 @@
       "url": "https://athorbikes.com.br/bicicleta/one/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-speed-estrada-v-one-2025-aro-700-shimano-14v/p/jjahae8g40/es/bclt/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "athor/one.webp",
     "fonte_url": "https://athorbikes.com.br/bicicleta/one/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-speed-estrada-v-one-2025-aro-700-shimano-14v/p/jjahae8g40/es/bclt/?seller_id=ro7parts"
+    }
+  ]
 }

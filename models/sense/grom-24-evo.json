@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.sensebike.com.br/produtos/grom-24-evo/",
   "preco_sugerido_brl": 3490,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio hidroformado 6061 T4-T6",
     "tamanhos": [
@@ -30,10 +30,20 @@
       "url": "https://www.sensebike.com.br/produtos/grom-24-evo/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-sense-grom-2025-aro-24-shimano-9v-2145892666/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "sense/grom-24-evo.webp",
     "fonte_url": "https://www.sensebike.com.br/produtos/grom-24-evo/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-sense-grom-2025-aro-24-shimano-9v-2145892666/p"
+    }
+  ]
 }

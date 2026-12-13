@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,11 @@
       "url": "https://www.amazon.com.br/dp/B0GRBR1WB3",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-20-athor-trick-cross-2146024364/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0GRBR1WB3"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-20-athor-trick-cross-2146024364/p"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx",
   "preco_sugerido_brl": 1400,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": null,
@@ -28,11 +28,19 @@
       "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gts-aro-20-freio-a-disco-aluminio-gts-m1-skx-bmx-gtsm1/p/jj6a1da1ed/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-gts-skx-aro-20-freio-a-disco-gts-m1-skx"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gts-aro-20-freio-a-disco-aluminio-gts-m1-skx-bmx-gtsm1/p/jj6a1da1ed/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

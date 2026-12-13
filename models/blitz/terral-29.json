@@ -35,14 +35,27 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-blitz-terral-aro-29-aluminio-21v-freios-a-disco-preto-18/p/MLB74909192",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-urbana-blitz-terral-beach-cruiser-aro-29-shimano-21v/p/cg7b0j878e/es/bclt/?seller_id=blitzbicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.amazon.com.br/Bicicleta-Aro-29-Cruiser-Alum%C3%ADnio/dp/B0F1VCLLL3/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
-      "url": "https://www.blitz.com.br/produto/bicicleta-blitz-aro-29-beach-cruiser-terral-aluminio-21v-shimano-7"
+      "url": "https://www.mercadolivre.com.br/bicicleta-blitz-terral-aro-29-aluminio-21v-freios-a-disco-preto-18/p/MLB74909192"
     },
     {
-      "url": "https://www.mercadolivre.com.br/bicicleta-blitz-terral-aro-29-aluminio-21v-freios-a-disco-preto-18/p/MLB74909192"
+      "url": "https://www.magazineluiza.com.br/bicicleta-urbana-blitz-terral-beach-cruiser-aro-29-shimano-21v/p/cg7b0j878e/es/bclt/?seller_id=blitzbicicletas"
+    },
+    {
+      "url": "https://www.amazon.com.br/Bicicleta-Aro-29-Cruiser-Alum%C3%ADnio/dp/B0F1VCLLL3/"
     }
   ]
 }

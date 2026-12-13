@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27v-freio-hidraulico-suspensao-trava-ombro-kr6/",
   "preco_sugerido_brl": 1799,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,6 +33,16 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27v-freio-hidraulico-suspensao-trava-ombro-kr6/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-marchas-freio-hidraulico-suspensao-c--trava-ombro-kr6-2145674009/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-marchas-freio-hidraulico-suspensao-c-trava-ombro-kr6/p/bdhaca0h54/es/elbk/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +52,12 @@
   "links_compra": [
     {
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27v-freio-hidraulico-suspensao-trava-ombro-kr6/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-marchas-freio-hidraulico-suspensao-c--trava-ombro-kr6-2145674009/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-marchas-freio-hidraulico-suspensao-c-trava-ombro-kr6/p/bdhaca0h54/es/elbk/?seller_id=krwbikes"
     }
   ]
 }

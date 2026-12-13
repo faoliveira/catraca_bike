@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.monark.com.br/brisa-aro-16",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -33,10 +33,20 @@
       "url": "https://www.monark.com.br/_files/ugd/98c81d_3f17bc537932484698f260b913d04668.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-16-brisa-monark-rosa/p/gha45jfecd/es/elbi/?seller_id=uaiexpress1",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "monark/brisa-aro-16.webp",
     "fonte_url": "https://www.monark.com.br/brisa-aro-16"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-16-brisa-monark-rosa/p/gha45jfecd/es/elbi/?seller_id=uaiexpress1"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -110,6 +110,11 @@
       "url": "https://www.amazon.com.br/dp/B0D8BT63CN",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-de-equilibrio-aro-12-balance-rocket-astro-nathor/p/dbk546d59a/es/bdeq/?seller_id=compretudooficial",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Nathor",
@@ -132,6 +137,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0D8BT63CN"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-de-equilibrio-aro-12-balance-rocket-astro-nathor/p/dbk546d59a/es/bdeq/?seller_id=compretudooficial"
     }
   ]
 }

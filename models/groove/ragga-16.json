@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://groovebikes.com.br/produto/bicicleta-infantil-groove-ragga-16-2/",
   "preco_sugerido_brl": 899.9,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": [
@@ -30,6 +30,11 @@
       "url": "https://groovebikes.com.br/produto/bicicleta-infantil-groove-ragga-16-2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-ragga-16-grafite-groove/p/cj67649f5g/es/elbi/?seller_id=ciadabike",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -39,6 +44,9 @@
   "links_compra": [
     {
       "url": "https://groovebikes.com.br/produto/bicicleta-infantil-groove-ragga-16-2/"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-ragga-16-grafite-groove/p/cj67649f5g/es/elbi/?seller_id=ciadabike"
     }
   ]
 }

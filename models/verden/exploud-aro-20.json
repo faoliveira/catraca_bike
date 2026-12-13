@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-08",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": "Single (roda livre 18D)",
@@ -15,6 +15,11 @@
       "acessado_em": "2026-11-10",
       "tipo": "fabricante",
       "url": "https://verdenbikes.com/bicicleta-exploud-aro-20/"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-20-verden-bikes-exploud-freio-v-brake/p/242566000/es/elbi/?seller_id=magazineluiza",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -33,5 +38,10 @@
   "imagem": {
     "arquivo": "verden/exploud-aro-20.webp",
     "fonte_url": "https://verdenbikes.com/bicicleta-exploud-aro-20/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-20-verden-bikes-exploud-freio-v-brake/p/242566000/es/elbi/?seller_id=magazineluiza"
+    }
+  ]
 }

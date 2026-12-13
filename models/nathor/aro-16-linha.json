@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -55,6 +55,11 @@
       "acessado_em": "2026-11-10",
       "tipo": "fabricante",
       "url": "https://nathor.com/produto/bicicleta-aro-16-extreme/"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-nathor-spider-man-aro-16/p/fg99h49d83/es/bclt/?seller_id=marjahnbikeshop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Nathor",
@@ -73,5 +78,10 @@
   "imagem": {
     "arquivo": "nathor/aro-16-linha.webp",
     "fonte_url": "https://nathor.com/produto/bicicleta-aro-16-pixie-2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-nathor-spider-man-aro-16/p/fg99h49d83/es/bclt/?seller_id=marjahnbikeshop"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://oggibikes.com.br/bike/float-5-0-hds-essa/",
   "preco_sugerido_brl": 2800,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T6",
     "tamanhos": [
@@ -36,10 +36,20 @@
       "url": "https://oggibikes.com.br/modelos-urbana/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-float-5-0-essa-8v-azul-rosa-preto/p/bc86hf2241/es/elbk/?seller_id=bikeon",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/float-5-0-hds-essa.webp",
     "fonte_url": "https://oggibikes.com.br/bike/float-5-0-hds-essa/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-float-5-0-essa-8v-azul-rosa-preto/p/bc86hf2241/es/elbk/?seller_id=bikeon"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi",
   "preco_sugerido_brl": 1500,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -32,11 +32,19 @@
       "url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-21-marchas-tsi-ride-new-gtsm1/p/fc9894h11h/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-21-marchas-ride-new-tsi"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-21-marchas-tsi-ride-new-gtsm1/p/fc9894h11h/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

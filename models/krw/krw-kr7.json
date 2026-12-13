@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-kr7/",
   "preco_sugerido_brl": 1665,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,6 +33,16 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-kr7/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-suspensao-mountain-bike-kr7-2145674064/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-suspensao-mountain-bike-kr7/p/jhcj8da8d7/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +52,12 @@
   "links_compra": [
     {
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-kr7/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-suspensao-mountain-bike-kr7-2145674064/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-21-velocidades-freio-a-disco-suspensao-mountain-bike-kr7/p/jhcj8da8d7/es/bclt/?seller_id=krwbikes"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://caloi.com/produto/balance-cecizinha/",
   "preco_sugerido_brl": 260,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -33,11 +33,6 @@
       "url": "https://www.magazineluiza.com.br/bicicleta-de-equilibrio-aro-12-balance-cecizinha-caloi/p/dfja5da1h3/es/bdeq/",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
-    },
-    {
-      "url": "https://www.amazon.com.br/dp/B083KNDV9Z",
-      "tipo": "loja",
-      "acessado_em": "2026-11-18"
     }
   ],
   "imagem": {
@@ -47,9 +42,6 @@
   "links_compra": [
     {
       "url": "https://www.magazineluiza.com.br/bicicleta-de-equilibrio-aro-12-balance-cecizinha-caloi/p/dfja5da1h3/es/bdeq/"
-    },
-    {
-      "url": "https://www.amazon.com.br/dp/B083KNDV9Z"
     }
   ]
 }

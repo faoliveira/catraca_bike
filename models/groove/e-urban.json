@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-urban",
   "preco_sugerido_brl": 8330,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio Groove Smart Welding",
     "tamanhos": [
@@ -64,10 +64,20 @@
       "url": "https://groovebikes.com.br/wp-content/uploads/2025/09/AP-E-Urban-1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-groove-e-urban-motor-250w-bateria-475wh-dourado-17/p/akk9de3ked/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "groove/e-urban.webp",
     "fonte_url": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-urban"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-groove-e-urban-motor-250w-bateria-475wh-dourado-17/p/akk9de3ked/es/bclt/"
+    }
+  ]
 }

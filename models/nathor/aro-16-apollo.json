@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://nathor.com/produto/bicicleta-aro-16-apollo-4/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -33,10 +33,20 @@
       "url": "https://nathor.com/linha/aro-16/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-apollo-aro-16-nathor/p/fjh8e64ff9/es/bclt/?seller_id=toymaniabrinquedos",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "nathor/aro-16-apollo.webp",
     "fonte_url": "https://nathor.com/produto/bicicleta-aro-16-apollo-4/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-apollo-aro-16-nathor/p/fjh8e64ff9/es/bclt/?seller_id=toymaniabrinquedos"
+    }
+  ]
 }

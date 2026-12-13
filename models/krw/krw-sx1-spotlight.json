@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-spotlight-aluminio-shimano-tz-24v-freio-a-disco-sx1-outlet-92xmb/",
   "preco_sugerido_brl": 1800,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -38,6 +38,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-tz-24-vel-freio-a-disco-sx1-2145462669/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-tz-24-vel-freio-a-disco-sx1/p/gg3b9c311j/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-tz-24-vel-freio-a-disco-sx1-2145462669/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-tz-24-vel-freio-a-disco-sx1/p/gg3b9c311j/es/bclt/?seller_id=krwbikes"
     }
   ]
 }

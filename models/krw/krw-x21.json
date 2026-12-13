@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-21-velocidades-freio-a-disco-x21-outlet/",
   "preco_sugerido_brl": 1310,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -38,6 +38,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-21-velocidades-freio-a-disco-x21-2144953249/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-aro-29-aluminio-21-velocidades-mtb-cambio-importado-freio-a-disco-suspensao-dianteira-x21/p/bkhkj88c47/es/bclt/?seller_id=ativabikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-21-velocidades-freio-a-disco-x21-2144953249/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-aro-29-aluminio-21-velocidades-mtb-cambio-importado-freio-a-disco-suspensao-dianteira-x21/p/bkhkj88c47/es/bclt/?seller_id=ativabikes"
     }
   ]
 }

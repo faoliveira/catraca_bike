@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-1/",
   "preco_sugerido_brl": 13000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -50,10 +50,20 @@
       "url": "https://oggibikes.com.br/modelos-eletricas/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bic-aro-29-oggi-elet-bw-8-1-cues-9v-prata-preto-2027-oggi-bikes/p/dfe9f84fek/es/bclt/?seller_id=bikeon",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/e-bike-big-wheel-8-1.webp",
     "fonte_url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-1/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bic-aro-29-oggi-elet-bw-8-1-cues-9v-prata-preto-2027-oggi-bikes/p/dfe9f84fek/es/bclt/?seller_id=bikeon"
+    }
+  ]
 }

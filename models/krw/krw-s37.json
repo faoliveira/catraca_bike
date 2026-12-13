@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-24v-shimano-altus-freio-hidraulico-cassete-s37-outlet/",
   "preco_sugerido_brl": 2600,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -37,6 +37,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-shimano-altus-24-vel-freio-hidraulico-e-cassete-s37-2145694321/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-24-vel-freio-a-disco-hidraulico-s37/p/ba05akf2kc/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -46,6 +51,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-shimano-altus-24-vel-freio-hidraulico-e-cassete-s37-2145694321/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-24-vel-freio-a-disco-hidraulico-s37/p/ba05akf2kc/es/bclt/?seller_id=krwbikes"
     }
   ]
 }

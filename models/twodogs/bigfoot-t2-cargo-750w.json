@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-bigfoot-t2-cargo-750w-48v/",
   "preco_sugerido_brl": 13990,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Liga 6061 de alumínio dobrável",
     "tamanhos": null,
@@ -41,10 +41,20 @@
       "url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-bigfoot-t2-cargo-750w-48v/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-two-dogs-big-foot-t2-cargo-750w-48v-14ah-dobravel-cinza/p/jej3gc851d/es/bimo/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "twodogs/bigfoot-t2-cargo-750w.webp",
     "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-bigfoot-t2-cargo-750w-48v/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-two-dogs-big-foot-t2-cargo-750w-48v-14ah-dobravel-cinza/p/jej3gc851d/es/bimo/"
+    }
+  ]
 }

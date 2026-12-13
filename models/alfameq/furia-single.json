@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.alfameqoficial.com.br/bicicletas/bicicletas-alfameq/bicicleta-de-grau-aro-26-alfameq-furia-single-freio-a-disco",
   "preco_sugerido_brl": 2699.9,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -30,10 +30,28 @@
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicletas-alfameq/bicicleta-de-grau-aro-26-alfameq-furia-single-freio-a-disco",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-de-grau-aro-26-alfameq-furia-single-freio-a-disco-azul-13/p/MLB73678040",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-alfameq-do-grau-furia-da-vp-single-freio-hidraulico-rodas-vmaxx/p/cfg895k431/es/elbk/?seller_id=pulse",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "alfameq/furia-single.webp",
     "fonte_url": "https://www.alfameqoficial.com.br/bicicletas/bicicletas-alfameq/bicicleta-de-grau-aro-26-alfameq-furia-single-freio-a-disco"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-de-grau-aro-26-alfameq-furia-single-freio-a-disco-azul-13/p/MLB73678040"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-alfameq-do-grau-furia-da-vp-single-freio-hidraulico-rodas-vmaxx/p/cfg895k431/es/elbk/?seller_id=pulse"
+    }
+  ]
 }

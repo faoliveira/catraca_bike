@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B0CXRPXCZB",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-balance-safari-baby-bike-infantil-verden-sem-pedal/p/jfd35ahead/es/bdeq/?seller_id=vgsbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0CXRPXCZB"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-balance-safari-baby-bike-infantil-verden-sem-pedal/p/jfd35ahead/es/bdeq/?seller_id=vgsbikes"
     }
   ]
 }

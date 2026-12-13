@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "urbana",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,16 @@
       "url": "https://www.amazon.com.br/dp/B0DM6PZ1RB",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-26-athor-montadinha-c--bagageiro-2146040526/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-montadinha-aro-26-rebaixada/p/kgcdkbkbd1/es/elbi/?seller_id=bendicasa",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -44,6 +54,12 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DM6PZ1RB"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-26-athor-montadinha-c--bagageiro-2146040526/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-montadinha-aro-26-rebaixada/p/kgcdkbkbd1/es/elbi/?seller_id=bendicasa"
     }
   ]
 }

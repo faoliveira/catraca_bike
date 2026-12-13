@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,11 @@
       "url": "https://www.amazon.com.br/dp/B0DYBHNPZT",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/verden-bicicleta-infantil-casa-magica-da-gabby-aro-16-com-cestinha-e-rodinhas-de-apoio/p/ab31fgd4ae/es/elbi/?seller_id=bagatolishop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DYBHNPZT"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/verden-bicicleta-infantil-casa-magica-da-gabby-aro-16-com-cestinha-e-rodinhas-de-apoio/p/ab31fgd4ae/es/elbi/?seller_id=bagatolishop"
     }
   ]
 }

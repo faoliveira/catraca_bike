@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -35,6 +35,11 @@
       "url": "https://www.amazon.com.br/dp/B08SXRK19Y",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-baby-lux-aro-16-3-a-6-anos-rosa-azul-athor/p/fc1c0ge62h/es/elbi/?seller_id=deck55",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -57,6 +62,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B08SXRK19Y"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-baby-lux-aro-16-3-a-6-anos-rosa-azul-athor/p/fc1c0ge62h/es/elbi/?seller_id=deck55"
     }
   ]
 }

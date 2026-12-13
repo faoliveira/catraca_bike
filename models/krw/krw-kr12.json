@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-24-vel-shimano-altus-hidraulico-cassete-kr12/",
   "preco_sugerido_brl": 2599,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,10 +33,20 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-24-vel-shimano-altus-hidraulico-cassete-kr12/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-24-vel-shimano-altus-hidraulico-suspensao-trava-ombro-e-cassete-kr12/p/ge6j20g1dc/es/elbk/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "krw/krw-kr12.webp",
     "fonte_url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-24-vel-shimano-altus-hidraulico-cassete-kr12/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-24-vel-shimano-altus-hidraulico-suspensao-trava-ombro-e-cassete-kr12/p/ge6j20g1dc/es/elbk/"
+    }
+  ]
 }

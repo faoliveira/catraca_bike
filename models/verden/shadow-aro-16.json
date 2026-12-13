@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,11 @@
       "url": "https://www.amazon.com.br/dp/B0DMXQ1RRF",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-aro-16-sonic-shadow-verden-preta-vermelha-menino-5-a-7-anos-rodinhas-removiveis-freio-v-brake/p/jf44665a4e/es/elbi/?seller_id=warriorimportsbr",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DMXQ1RRF"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-aro-16-sonic-shadow-verden-preta-vermelha-menino-5-a-7-anos-rodinhas-removiveis-freio-v-brake/p/jf44665a4e/es/elbi/?seller_id=warriorimportsbr"
     }
   ]
 }

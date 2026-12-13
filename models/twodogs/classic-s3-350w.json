@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-classic-s3-350w/",
   "preco_sugerido_brl": 6940,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -51,10 +51,20 @@
       "url": "https://twodogs.com/wp-content/uploads/2024/10/Bicicleta-Eletrica-Classic-S3-3-Web.jpg",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-29-classic-s3-350w-36v-two-dogs-branco/p/gdace17k32/es/ktbe/?seller_id=tambosibateriaeacessorios",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "twodogs/classic-s3-350w.webp",
     "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-classic-s3-350w/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-29-classic-s3-350w-36v-two-dogs-branco/p/gdace17k32/es/ktbe/?seller_id=tambosibateriaeacessorios"
+    }
+  ]
 }

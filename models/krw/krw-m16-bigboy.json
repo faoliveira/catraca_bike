@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16/",
   "preco_sugerido_brl": 1099,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": [
@@ -30,6 +30,16 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16-2145674067/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16/p/aa78e5a3ca/es/elbi/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -39,6 +49,12 @@
   "links_compra": [
     {
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16-2145674067/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-infantil-aro-16-bigboy-menino-aco-carbono-freio-v-brake-com-descanco-lateral-m16/p/aa78e5a3ca/es/elbi/?seller_id=krwbikes"
     }
   ]
 }

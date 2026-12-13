@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/nantes/",
   "preco_sugerido_brl": 1150,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono 18''",
     "tamanhos": [
@@ -35,10 +35,20 @@
       "url": "https://web.archive.org/web/20251118042606/https://collibike.com.br/bicicletas/nantes/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-colli-nantes-21-marchas-freio-a-disco/p/dh1jg05hak/es/bclt/?seller_id=gazinshop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "colli/nantes.webp",
     "fonte_url": "https://collibike.com.br/produto/nantes/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-colli-nantes-21-marchas-freio-a-disco/p/dh1jg05hak/es/bclt/?seller_id=gazinshop"
+    }
+  ]
 }

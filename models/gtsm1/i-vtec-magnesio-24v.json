@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29-i-vtec-2026-tsi8-magnesio",
   "preco_sugerido_brl": 3120,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -36,6 +36,11 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-gts-i-vtec-aro-29-roda-magnesio-24v-hidraulico/up/MLBU5952960290",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-hidraulico-24-marchas-i-vtec-sx-magnesio-gtsm1/p/hj635jc23c/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -44,6 +49,9 @@
     },
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-gts-i-vtec-aro-29-roda-magnesio-24v-hidraulico/up/MLBU5952960290"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-hidraulico-24-marchas-i-vtec-sx-magnesio-gtsm1/p/hj635jc23c/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

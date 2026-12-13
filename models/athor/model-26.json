@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "urbana",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,11 @@
       "url": "https://www.amazon.com.br/dp/B07F86F6NH",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-model-aro-26-18-marchas-freios-v-brake/p/cf9868j416/es/elbp/?seller_id=bendicasa",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B07F86F6NH"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-model-aro-26-18-marchas-freios-v-brake/p/cf9868j416/es/elbp/?seller_id=bendicasa"
     }
   ]
 }

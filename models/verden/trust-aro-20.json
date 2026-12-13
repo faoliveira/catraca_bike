@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": "3x6V (18 velocidades)",
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B0DYBDTT5H",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-bmx-infantil-verden-trust-aro-20-com-aros-aero-cor-azul-mistral/p/jbcj7a5510/es/elbi/?seller_id=cicloartesports",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DYBDTT5H"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-bmx-infantil-verden-trust-aro-20-com-aros-aero-cor-azul-mistral/p/jbcj7a5510/es/elbi/?seller_id=cicloartesports"
     }
   ]
 }

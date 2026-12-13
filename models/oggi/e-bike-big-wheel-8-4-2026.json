@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
   "preco_sugerido_brl": 21900,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -55,10 +55,20 @@
       "url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-8-4-t-130-eagle-70-12v-vermelho-preto-2027/p/jge57j4632/es/elbk/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/e-bike-big-wheel-8-4-2026.webp",
     "fonte_url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-8-4-t-130-eagle-70-12v-vermelho-preto-2027/p/jge57j4632/es/elbk/"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "gravel",
   "url_fabricante": "https://www.sensebike.com.br/produtos/enduravox-gr-evo/",
   "preco_sugerido_brl": 11990,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio hidroformado 6069 triple butted",
     "tamanhos": [
@@ -33,6 +33,16 @@
       "url": "https://www.sensebike.com.br/produtos/enduravox-gr-evo/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-gravel-swift-enduravox-gr-evo-2025-shimano-grx-22v-2145893141/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gravel-swift-enduravox-gr-evo-shimano-grx-22v-freios-hidraulicos/p/behdkf414a/es/bclt/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +52,12 @@
   "links_compra": [
     {
       "url": "https://www.sensebike.com.br/produtos/enduravox-gr-evo/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-gravel-swift-enduravox-gr-evo-2025-shimano-grx-22v-2145893141/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gravel-swift-enduravox-gr-evo-shimano-grx-22v-freios-hidraulicos/p/behdkf414a/es/bclt/?seller_id=ro7parts"
     }
   ]
 }

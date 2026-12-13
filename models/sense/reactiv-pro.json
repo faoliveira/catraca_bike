@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://www.sensebike.com.br/produtos/reactiv-pro/",
   "preco_sugerido_brl": 3690,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -33,6 +33,11 @@
       "url": "https://www.sensebike.com.br/produtos/reactiv-pro/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-urbana-sense-reactiv-pro-2027-shimano-18v/p/fc444a7b64/es/bclt/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.sensebike.com.br/produtos/reactiv-pro/"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-urbana-sense-reactiv-pro-2027-shimano-18v/p/fc444a7b64/es/bclt/?seller_id=ro7parts"
     }
   ]
 }

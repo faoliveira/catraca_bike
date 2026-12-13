@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://groovebikes.com.br/produto/bicicleta-mountain-bike-groove-ska-90-1-12-velocidades/",
   "preco_sugerido_brl": 7000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -33,10 +33,20 @@
       "url": "https://groovebikes.com.br/produto/bicicleta-mountain-bike-groove-ska-90-1-12-velocidades/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-groove-ska-90-1/p/bc8dj5h885/es/bclt/?seller_id=ciadabike",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "groove/ska-90-1.webp",
     "fonte_url": "https://groovebikes.com.br/produto/bicicleta-mountain-bike-groove-ska-90-1-12-velocidades/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-groove-ska-90-1/p/bc8dj5h885/es/bclt/?seller_id=ciadabike"
+    }
+  ]
 }

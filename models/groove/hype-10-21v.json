@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://groovebikes.com.br/produto/bicicleta-mountain-bike-aro-29-groove-hype-10-21v/",
   "preco_sugerido_brl": 2100,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -38,10 +38,20 @@
       "url": "https://www.mercadolivre.com.br/loja/groove-297922",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-groove-hype-10-29-21v-md-groove-bikes/p/hg6a11a035/es/elbk/?seller_id=bikeandbeerbr",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "groove/hype-10-21v.webp",
     "fonte_url": "https://groovebikes.com.br/produto/bicicleta-mountain-bike-aro-29-groove-hype-10-21v/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-groove-hype-10-29-21v-md-groove-bikes/p/hg6a11a035/es/elbk/?seller_id=bikeandbeerbr"
+    }
+  ]
 }

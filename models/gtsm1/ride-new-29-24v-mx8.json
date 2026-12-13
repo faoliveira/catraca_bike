@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-29-freio-a-disco-cambio-traseiro-24-marchas-e-amortecedor-gts-m1-ride",
   "preco_sugerido_brl": 1570,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -37,6 +37,11 @@
       "url": "https://produto.mercadolivre.com.br/MLB-1370069159-bicicleta-gts-m1-aro-29-ride-new-freio-a-disco-24-marchas-cl-_JM",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-24-marchas-mx8-ride-new-gtsm1/p/bjehje0h9h/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -45,6 +50,9 @@
     },
     {
       "url": "https://produto.mercadolivre.com.br/MLB-1370069159-bicicleta-gts-m1-aro-29-ride-new-freio-a-disco-24-marchas-cl-_JM"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-24-marchas-mx8-ride-new-gtsm1/p/bjehje0h9h/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

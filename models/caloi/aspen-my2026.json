@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://caloi.com/produto/aspen-my2026/",
   "preco_sugerido_brl": 1640,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": null,
@@ -33,6 +33,11 @@
       "url": "https://www.amazon.com.br/dp/B0DQRBY4PN",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aspen-aro-29-tamanho-m-azul-24v-freio-a-disco-hidraulico-2025-caloi/p/kk49e89a14/es/bclt/?seller_id=arlybikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DQRBY4PN"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aspen-aro-29-tamanho-m-azul-24v-freio-a-disco-hidraulico-2025-caloi/p/kk49e89a14/es/bclt/?seller_id=arlybikes"
     }
   ]
 }

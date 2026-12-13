@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-i-vtec-beach-caicara-aro-29-freio-a-disco",
   "preco_sugerido_brl": 1600,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -36,6 +36,11 @@
       "url": "https://produto.mercadolivre.com.br/MLB-1932402491-bicicleta-gts-aro-29-freio-disco-i-vtec-beach-caicara-_JM",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-sem-marchas-i-vtec-caicara-gtsm1/p/ff2g530c2g/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -44,6 +49,9 @@
     },
     {
       "url": "https://produto.mercadolivre.com.br/MLB-1932402491-bicicleta-gts-aro-29-freio-disco-i-vtec-beach-caicara-_JM"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-a-disco-sem-marchas-i-vtec-caicara-gtsm1/p/ff2g530c2g/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

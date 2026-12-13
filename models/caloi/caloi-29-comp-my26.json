@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://caloi.com/produto/caloi-29-comp-my26/",
   "preco_sugerido_brl": 2090,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -32,10 +32,28 @@
       "url": "https://caloi.com/produto/caloi-29-comp-my26/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-mtb-caloi-29-comp-21v-freio-hidraulico-aro-29-2145993636/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-caloi-29-comp-24v-freio-hidraulico-aro-29/p/dgg7ee1c9e/es/elbk/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "caloi/caloi-29-comp-my26.webp",
     "fonte_url": "https://caloi.com/produto/caloi-29-comp-my26/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-mtb-caloi-29-comp-21v-freio-hidraulico-aro-29-2145993636/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-caloi-29-comp-24v-freio-hidraulico-aro-29/p/dgg7ee1c9e/es/elbk/?seller_id=ro7parts"
+    }
+  ]
 }

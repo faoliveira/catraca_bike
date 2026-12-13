@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-max-boy/",
   "preco_sugerido_brl": 690,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -33,11 +33,19 @@
       "url": "https://www.amazon.com.br/dp/B07NHYKX4B",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-20-max-boy-colli/p/ecdde5db9e/es/elbi/?seller_id=ebomdecomprar",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B07NHYKX4B"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-20-max-boy-colli/p/ecdde5db9e/es/elbi/?seller_id=ebomdecomprar"
     }
   ],
   "imagem": {

@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B07F8D8N6K",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-bike-infantil-crianca-feminina-aro-16-bliss-athor/p/gbgf6gc982/es/elbi/?seller_id=rvbikeevariedades",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B07F8D8N6K"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-bike-infantil-crianca-feminina-aro-16-bliss-athor/p/gbgf6gc982/es/elbi/?seller_id=rvbikeevariedades"
     }
   ]
 }

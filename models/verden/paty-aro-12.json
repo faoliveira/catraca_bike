@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B0B4YDCG6X",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-paty-aro-12-pink-e-turquesa-verden-10475-verden-bikes/p/ca75dhj3ed/es/elbi/?seller_id=trpstore",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0B4YDCG6X"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-paty-aro-12-pink-e-turquesa-verden-10475-verden-bikes/p/ca75dhj3ed/es/elbi/?seller_id=trpstore"
     }
   ]
 }

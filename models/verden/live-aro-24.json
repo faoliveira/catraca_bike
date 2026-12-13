@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "urbana",
   "componentes": {
     "grupo": "3x6V (18 velocidades)",
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B0FB67V3QT",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-24-verden-bikes-live-freio-v-brake-18-marchas/p/242565800/es/elbi/?seller_id=magazineluiza",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0FB67V3QT"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-24-verden-bikes-live-freio-v-brake-18-marchas/p/242565800/es/elbi/?seller_id=magazineluiza"
     }
   ]
 }

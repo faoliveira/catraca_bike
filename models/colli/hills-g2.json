@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/hills-g2/",
   "preco_sugerido_brl": 2700,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T4+T6",
     "tamanhos": [
@@ -38,10 +38,20 @@
       "url": "https://web.archive.org/web/20260213064335/https://collibike.com.br/bicicletas/hills-g2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-mtb-colli-hills-16v-shimano-acera-2026-2146051528/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "colli/hills-g2.webp",
     "fonte_url": "https://collibike.com.br/produto/hills-g2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-mtb-colli-hills-16v-shimano-acera-2026-2146051528/p"
+    }
+  ]
 }

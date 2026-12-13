@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-kr4/",
   "preco_sugerido_brl": 2699,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,6 +33,16 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-kr4/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-suspensao-dianteira-mountain-bike-kr4-2145674008/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-suspensao-dianteira-mountain-bike-kr4/p/bg1j2e9jjd/es/elbk/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +52,12 @@
   "links_compra": [
     {
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-kr4/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-suspensao-dianteira-mountain-bike-kr4-2145674008/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-27-velocidades-freio-hidraulico-suspensao-dianteira-mountain-bike-kr4/p/bg1j2e9jjd/es/elbk/?seller_id=krwbikes"
     }
   ]
 }

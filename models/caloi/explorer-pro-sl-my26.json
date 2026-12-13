@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://caloi.com/produto/explorer-pro-sl-my26/",
   "preco_sugerido_brl": 6260,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6069 hidroformado, tapered, Boost, cabeamento interno",
     "tamanhos": [
@@ -39,10 +39,28 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-explorer-pro-sl-12v-cinza-tamanho-17-2026-caloi-cinza-17/p/MLB70240650",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-mtb-caloi-aro-29-explorer-pro-shimano-deore-12v-2146014158/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-caloi-explorer-pro-sl-aro-29-deore-12v-2026-cor-azultamanho-17/p/eja4f51jde/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "caloi/explorer-pro-sl-my26.webp",
     "fonte_url": "https://caloi.com/produto/explorer-pro-sl-my26/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-mtb-caloi-aro-29-explorer-pro-shimano-deore-12v-2146014158/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-caloi-explorer-pro-sl-aro-29-deore-12v-2026-cor-azultamanho-17/p/eja4f51jde/es/bclt/"
+    }
+  ]
 }

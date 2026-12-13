@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://twodogs.com/produto/bicicleta-eletrica-dobravel-two-dogs-bigfoot2/",
   "preco_sugerido_brl": 12990,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Liga 6061 de alumínio dobrável",
     "tamanhos": null,
@@ -41,10 +41,20 @@
       "url": "https://twodogs.com/produto/bicicleta-eletrica-dobravel-two-dogs-bigfoot2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-dobravel-two-dogs-bigfoot-t2-750w-litio-48v-c-alarme/p/jheb82aehj/es/ebdo/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "twodogs/bigfoot-t2-750w.webp",
     "fonte_url": "https://twodogs.com/produto/bicicleta-eletrica-dobravel-two-dogs-bigfoot2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-dobravel-two-dogs-bigfoot-t2-750w-litio-48v-c-alarme/p/jheb82aehj/es/ebdo/"
+    }
+  ]
 }

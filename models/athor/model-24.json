@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "categoria": "urbana",
   "componentes": {
     "grupo": null,
@@ -15,6 +15,11 @@
       "acessado_em": "2026-11-10",
       "tipo": "fabricante",
       "url": "https://athorbikes.com.br/bicicleta/model-24/"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-model-aro-24-18-marchas-freios-v-brake/p/ja4ch3c8fh/es/elbp/?seller_id=bendicasa",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -33,5 +38,10 @@
   "imagem": {
     "arquivo": "athor/model-24.webp",
     "fonte_url": "https://athorbikes.com.br/bicicleta/model-24/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-athor-model-aro-24-18-marchas-freios-v-brake/p/ja4ch3c8fh/es/elbp/?seller_id=bendicasa"
+    }
+  ]
 }

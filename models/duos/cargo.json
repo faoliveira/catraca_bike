@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://duosbikes.com.br/about.html",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -56,10 +56,20 @@
       "url": "https://www.madeiramadeira.com.br/bicicleta-eletrica-cargo-800w-48v-12ah-aro-26-preta-3740208.html",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-1000w-bateria-de-litio-alarme-cargo-duos-vermelha/p/eafc8jk8jk/es/btbe/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "duos/cargo.webp",
     "fonte_url": "https://duosbikes.com.br/about.html"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-1000w-bateria-de-litio-alarme-cargo-duos-vermelha/p/eafc8jk8jk/es/btbe/"
+    }
+  ]
 }
