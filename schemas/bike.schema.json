@@ -45,16 +45,22 @@
           "type": "string",
           "allOf": [
             {
-              "pattern": "^https?:\\/\\/"
+              "pattern": "^https:\\/\\/"
+            },
+            {
+              "pattern": "^https:\\/\\/[^/?#\\s\\\\@]+(?:[/?#]|$)"
+            },
+            {
+              "pattern": "^https:\\/\\/[^\\s\\\\]+$"
             },
             {
               "pattern": "^(?![^#]*[?&](?:utm_[^=&#]*|tag|ref|matt_[^=&#]*|partner_id)=)"
             },
             {
-              "pattern": "^(?!https?:\\/\\/(?:amzn\\.to|a\\.co|shope\\.ee|s\\.shopee\\.com\\.br)(?:[/?#:]|$))(?!https?:\\/\\/(?:www\\.)?mercadolivre\\.com\\/sec\\/)"
+              "pattern": "^(?!https:\\/\\/(?:[Aa][Mm][Zz][Nn]\\.[Tt][Oo]|[Aa]\\.[Cc][Oo]|[Ss][Hh][Oo][Pp][Ee]\\.[Ee][Ee]|[Ss]\\.[Ss][Hh][Oo][Pp][Ee][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr])\\.?(?:[/?#:]|$))(?!https:\\/\\/(?:[Ww][Ww][Ww]\\.)?[Mm][Ee][Rr][Cc][Aa][Dd][Oo][Ll][Ii][Vv][Rr][Ee]\\.[Cc][Oo][Mm]\\/[Ss][Ee][Cc]\\/)"
             },
             {
-              "pattern": "^(?!https?:\\/\\/(?:[^/?#]*\\.)?magazinevoce\\.com\\.br(?:[/?#:]|$))"
+              "pattern": "^(?!https:\\/\\/(?:[^/?#]*\\.)?[Mm][Aa][Gg][Aa][Zz][Ii][Nn][Ee][Vv][Oo][Cc][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr]\\.?(?:[/?#:]|$))"
             }
           ]
         },
@@ -399,16 +405,22 @@
             "type": "string",
             "allOf": [
               {
-                "pattern": "^https?:\\/\\/"
+                "pattern": "^https:\\/\\/"
+              },
+              {
+                "pattern": "^https:\\/\\/[^/?#\\s\\\\@]+(?:[/?#]|$)"
+              },
+              {
+                "pattern": "^https:\\/\\/[^\\s\\\\]+$"
               },
               {
                 "pattern": "^(?![^#]*[?&](?:utm_[^=&#]*|tag|ref|matt_[^=&#]*|partner_id)=)"
               },
               {
-                "pattern": "^(?!https?:\\/\\/(?:amzn\\.to|a\\.co|shope\\.ee|s\\.shopee\\.com\\.br)(?:[/?#:]|$))(?!https?:\\/\\/(?:www\\.)?mercadolivre\\.com\\/sec\\/)"
+                "pattern": "^(?!https:\\/\\/(?:[Aa][Mm][Zz][Nn]\\.[Tt][Oo]|[Aa]\\.[Cc][Oo]|[Ss][Hh][Oo][Pp][Ee]\\.[Ee][Ee]|[Ss]\\.[Ss][Hh][Oo][Pp][Ee][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr])\\.?(?:[/?#:]|$))(?!https:\\/\\/(?:[Ww][Ww][Ww]\\.)?[Mm][Ee][Rr][Cc][Aa][Dd][Oo][Ll][Ii][Vv][Rr][Ee]\\.[Cc][Oo][Mm]\\/[Ss][Ee][Cc]\\/)"
               },
               {
-                "pattern": "^(?!https?:\\/\\/(?:[^/?#]*\\.)?magazinevoce\\.com\\.br(?:[/?#:]|$))"
+                "pattern": "^(?!https:\\/\\/(?:[^/?#]*\\.)?[Mm][Aa][Gg][Aa][Zz][Ii][Nn][Ee][Vv][Oo][Cc][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr]\\.?(?:[/?#:]|$))"
               }
             ]
           },
@@ -446,16 +458,22 @@
           "type": "string",
           "allOf": [
             {
-              "pattern": "^https?:\\/\\/"
+              "pattern": "^https:\\/\\/"
+            },
+            {
+              "pattern": "^https:\\/\\/[^/?#\\s\\\\@]+(?:[/?#]|$)"
+            },
+            {
+              "pattern": "^https:\\/\\/[^\\s\\\\]+$"
             },
             {
               "pattern": "^(?![^#]*[?&](?:utm_[^=&#]*|tag|ref|matt_[^=&#]*|partner_id)=)"
             },
             {
-              "pattern": "^(?!https?:\\/\\/(?:amzn\\.to|a\\.co|shope\\.ee|s\\.shopee\\.com\\.br)(?:[/?#:]|$))(?!https?:\\/\\/(?:www\\.)?mercadolivre\\.com\\/sec\\/)"
+              "pattern": "^(?!https:\\/\\/(?:[Aa][Mm][Zz][Nn]\\.[Tt][Oo]|[Aa]\\.[Cc][Oo]|[Ss][Hh][Oo][Pp][Ee]\\.[Ee][Ee]|[Ss]\\.[Ss][Hh][Oo][Pp][Ee][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr])\\.?(?:[/?#:]|$))(?!https:\\/\\/(?:[Ww][Ww][Ww]\\.)?[Mm][Ee][Rr][Cc][Aa][Dd][Oo][Ll][Ii][Vv][Rr][Ee]\\.[Cc][Oo][Mm]\\/[Ss][Ee][Cc]\\/)"
             },
             {
-              "pattern": "^(?!https?:\\/\\/(?:[^/?#]*\\.)?magazinevoce\\.com\\.br(?:[/?#:]|$))"
+              "pattern": "^(?!https:\\/\\/(?:[^/?#]*\\.)?[Mm][Aa][Gg][Aa][Zz][Ii][Nn][Ee][Vv][Oo][Cc][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr]\\.?(?:[/?#:]|$))"
             }
           ]
         }
@@ -477,16 +495,22 @@
             "type": "string",
             "allOf": [
               {
-                "pattern": "^https?:\\/\\/"
+                "pattern": "^https:\\/\\/"
+              },
+              {
+                "pattern": "^https:\\/\\/[^/?#\\s\\\\@]+(?:[/?#]|$)"
+              },
+              {
+                "pattern": "^https:\\/\\/[^\\s\\\\]+$"
               },
               {
                 "pattern": "^(?![^#]*[?&](?:utm_[^=&#]*|tag|ref|matt_[^=&#]*|partner_id)=)"
               },
               {
-                "pattern": "^(?!https?:\\/\\/(?:amzn\\.to|a\\.co|shope\\.ee|s\\.shopee\\.com\\.br)(?:[/?#:]|$))(?!https?:\\/\\/(?:www\\.)?mercadolivre\\.com\\/sec\\/)"
+                "pattern": "^(?!https:\\/\\/(?:[Aa][Mm][Zz][Nn]\\.[Tt][Oo]|[Aa]\\.[Cc][Oo]|[Ss][Hh][Oo][Pp][Ee]\\.[Ee][Ee]|[Ss]\\.[Ss][Hh][Oo][Pp][Ee][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr])\\.?(?:[/?#:]|$))(?!https:\\/\\/(?:[Ww][Ww][Ww]\\.)?[Mm][Ee][Rr][Cc][Aa][Dd][Oo][Ll][Ii][Vv][Rr][Ee]\\.[Cc][Oo][Mm]\\/[Ss][Ee][Cc]\\/)"
               },
               {
-                "pattern": "^(?!https?:\\/\\/(?:[^/?#]*\\.)?magazinevoce\\.com\\.br(?:[/?#:]|$))"
+                "pattern": "^(?!https:\\/\\/(?:[^/?#]*\\.)?[Mm][Aa][Gg][Aa][Zz][Ii][Nn][Ee][Vv][Oo][Cc][Ee]\\.[Cc][Oo][Mm]\\.[Bb][Rr]\\.?(?:[/?#:]|$))"
               }
             ]
           }
