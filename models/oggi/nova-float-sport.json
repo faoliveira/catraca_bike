@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://oggibikes.com.br/bike/nova-float-sport/",
   "preco_sugerido_brl": 2200,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T6",
     "tamanhos": [
@@ -36,10 +36,20 @@
       "url": "https://oggibikes.com.br/modelos-urbana/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-oggi-float-sport-tam-17/p/hjg0j684g9/es/elbk/?seller_id=ciclesjahnbikeshop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/nova-float-sport.webp",
     "fonte_url": "https://oggibikes.com.br/bike/nova-float-sport/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-oggi-float-sport-tam-17/p/hjg0j684g9/es/elbk/?seller_id=ciclesjahnbikeshop"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://caloi.com/produto/andes-my2026/",
   "preco_sugerido_brl": 1060,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço",
     "tamanhos": [
@@ -35,6 +35,16 @@
       "url": "https://www.amazon.com.br/dp/B0DQQCM4T3",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-caloi-andes-preto-aro-24-21v---005259-19009-2145827804/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-caloi-andes-preto-aro-26-21v-005259-19009/p/kd2aef2f48/es/bclt/?seller_id=continentalcenter",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -44,6 +54,12 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DQQCM4T3"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-caloi-andes-preto-aro-24-21v---005259-19009-2145827804/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-caloi-andes-preto-aro-26-21v-005259-19009/p/kd2aef2f48/es/bclt/?seller_id=continentalcenter"
     }
   ]
 }

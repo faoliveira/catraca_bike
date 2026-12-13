@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo",
   "preco_sugerido_brl": 1630,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": null,
@@ -28,11 +28,19 @@
       "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-20-sao-paulo-oficial-gts-m1-freio-v-brake-sk-bmx-gtsm1/p/cc8k3djk17/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicletas/aro-20/bicicleta-oficial-gts-m1-do-sao-paulo-futebol-clube-aro-20-freio-v-brake-quadro-aluminio-gts-m1-sk-bmx-sao-paulo"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-20-sao-paulo-oficial-gts-m1-freio-v-brake-sk-bmx-gtsm1/p/cc8k3djk17/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

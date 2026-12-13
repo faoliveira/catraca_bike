@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B0B4YJ4424",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-12-verden-jack-preta-masculina-2026-verden-bike/p/cjebfa2271/es/elbi/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0B4YJ4424"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-12-verden-jack-preta-masculina-2026-verden-bike/p/cjebfa2271/es/elbi/"
     }
   ]
 }

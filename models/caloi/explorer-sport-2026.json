@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://caloi.com/produto/explorer-sport-2026/",
   "preco_sugerido_brl": 3590,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 e 6069, tubos hidroformados",
     "tamanhos": [
@@ -39,6 +39,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-mtb-caloi-explorer-sport-aro-29-shimano-1x9-vel-2145974049/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-caloi-explorer-sport-2024-m-16v-preto/p/fe32c5e00g/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -48,6 +53,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-mtb-caloi-explorer-sport-aro-29-shimano-1x9-vel-2145974049/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-caloi-explorer-sport-2024-m-16v-preto/p/fe32c5e00g/es/bclt/"
     }
   ]
 }

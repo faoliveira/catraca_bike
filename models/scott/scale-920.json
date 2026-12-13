@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.scott-sports.com/br/pt_BR/product/scott-scale-920-bike",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -38,10 +38,20 @@
       "url": "https://www.bike-magazin.de/marken/scott/modell/scale-920-696f79dc9ab328263badc32d/",
       "tipo": "review",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-scott-scale-920-branca-2026/p/cchegdc353/es/elbk/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "scott/scale-920.webp",
     "fonte_url": "https://www.scott-sports.com/be/en/product/scott-scale-920-bike"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-scott-scale-920-branca-2026/p/cchegdc353/es/elbk/"
+    }
+  ]
 }

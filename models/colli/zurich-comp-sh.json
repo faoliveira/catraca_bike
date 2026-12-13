@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://collibike.com.br/bicicletas/zurich-comp-sh/",
   "preco_sugerido_brl": 13000,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "MTB HT CARBONO T700/T800 TAPERED",
     "tamanhos": [
@@ -38,10 +38,20 @@
       "url": "http://web.archive.org/web/20260211175657/https://collibike.com.br/bicicletas/zurich-comp-sh/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-mtb-colli-zurich-comp-carbono-sh-deore-12v-2146053912/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "colli/zurich-comp-sh.webp",
     "fonte_url": "https://collibike.com.br/produto/zurich-comp-sh/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-mtb-colli-zurich-comp-carbono-sh-deore-12v-2146053912/p"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.kswbikes.com.br/bicicletas/mtb/xlt-200/bicicleta-ksw-xlt-200-24v-shimano-roda-livre-29-freio-hidraulico",
   "preco_sugerido_brl": 1960,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio liga 6061 T4 e T6",
     "tamanhos": [
@@ -38,10 +38,20 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-aro-29-ksw-xlt-200-shimano-24v-freio-disco-hidr-cor-azul-pantone-tamanho-do-quadro-21/p/MLB25262850",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-ksw-xlt-200-shimano-24v-freio-disco-hidraulico/p/ae6acjgakg/es/bclt/?seller_id=dustinbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "ksw/ksw-xlt-200-24v-hidraulico.webp",
     "fonte_url": "https://www.kswbikes.com.br/bicicletas/mtb/xlt-200/bicicleta-ksw-xlt-200-24v-shimano-roda-livre-29-freio-hidraulico"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-ksw-xlt-200-shimano-24v-freio-disco-hidraulico/p/ae6acjgakg/es/bclt/?seller_id=dustinbikes"
+    }
+  ]
 }

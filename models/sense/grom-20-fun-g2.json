@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.sensebike.com.br/produtos/grom-20-fun-g2/",
   "preco_sugerido_brl": 3490,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio hidroformado 6061 T4-T6",
     "tamanhos": [
@@ -30,10 +30,20 @@
       "url": "https://www.sensebike.com.br/produtos/grom-20-fun-g2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-sense-grom-fun-g2-aro-20-shimano-8v-2145994845/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "sense/grom-20-fun-g2.webp",
     "fonte_url": "https://www.sensebike.com.br/produtos/grom-20-fun-g2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-sense-grom-fun-g2-aro-20-shimano-8v-2145994845/p"
+    }
+  ]
 }

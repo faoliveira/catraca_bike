@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://oggibikes.com.br/bike/tribale-sport-2027/",
   "preco_sugerido_brl": 5000,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -39,10 +39,20 @@
       "url": "https://oggibikes.com.br/modelos-speed/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bic-aro-700-oggi-tribale-sport-essa-8v-verd-lar-preto/p/fecj54h999/es/elbk/?seller_id=bikeon",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/tribale-sport-2027.webp",
     "fonte_url": "https://oggibikes.com.br/bike/tribale-sport-2027/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bic-aro-700-oggi-tribale-sport-essa-8v-verd-lar-preto/p/fecj54h999/es/elbk/?seller_id=bikeon"
+    }
+  ]
 }

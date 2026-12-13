@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40-outlet-1761j/",
   "preco_sugerido_brl": 1799,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,6 +33,16 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40-outlet-1761j/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40-2145474176/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40/p/hdf8e5b043/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -42,6 +52,12 @@
   "links_compra": [
     {
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40-outlet-1761j/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40-2145474176/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-aluminio-shimano-tz-24-vel-freio-a-disco-ltx-s40/p/hdf8e5b043/es/bclt/?seller_id=krwbikes"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023",
   "preco_sugerido_brl": 3700,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -32,11 +32,19 @@
       "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-hidraulico-1x12-xrx-suspensao-new-expert-gtsm1/p/ckchf97cgj/es/bclt/?seller_id=gtsm1bicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicletas/aro-29/bicicleta-gts-aro-29-freio-hidraulico-cubo-k7-cambios-1x12-marchas-e-suspensao-trava-no-guidao-gts-m1-new-expert-2023"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-gts-m1-freio-hidraulico-1x12-xrx-suspensao-new-expert-gtsm1/p/ckchf97cgj/es/bclt/?seller_id=gtsm1bicicletas"
     }
   ],
   "imagem": {

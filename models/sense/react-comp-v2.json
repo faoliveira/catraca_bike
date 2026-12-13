@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.sensebike.com.br/produtos/react-comp-v2/",
   "preco_sugerido_brl": 5490,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T4/T6 hidroformado, dupla espessura",
     "tamanhos": [
@@ -34,10 +34,20 @@
       "url": "https://www.sensebike.com.br/produtos/react-comp-v2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-aro-29-sense-react-comp-v2-2027-shimano-11-velocidades/p/ej74623h3a/es/bclt/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "sense/react-comp-v2.webp",
     "fonte_url": "https://www.sensebike.com.br/produtos/react-comp-v2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-aro-29-sense-react-comp-v2-2027-shimano-11-velocidades/p/ej74623h3a/es/bclt/?seller_id=ro7parts"
+    }
+  ]
 }

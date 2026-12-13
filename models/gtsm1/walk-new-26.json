@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-gts-aro-26-freio-a-disco-cambio-mx8-21-marchas-amortecedor-walk-1-0",
   "preco_sugerido_brl": 1520,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": null,
@@ -33,6 +33,11 @@
       "url": "https://produto.mercadolivre.com.br/MLB-1075751422-bicicleta-aro-26-gts-m1-walk-new-freio-a-disco-21v-_JM",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-26-gts-m1-freio-a-disco-21v-suspensao-walk-new-gtsm1/p/fd8fa8f1f2/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -41,6 +46,9 @@
     },
     {
       "url": "https://produto.mercadolivre.com.br/MLB-1075751422-bicicleta-aro-26-gts-m1-walk-new-freio-a-disco-21v-_JM"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-26-gts-m1-freio-a-disco-21v-suspensao-walk-new-gtsm1/p/fd8fa8f1f2/es/bclt/"
     }
   ],
   "imagem": {

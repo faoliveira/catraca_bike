@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-vx-12-marchas-freio-a-disco-hidraulico",
   "preco_sugerido_brl": 2149,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -32,6 +32,11 @@
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-vx-12-marchas-freio-a-disco-hidraulico",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-vx-12-marchas-freio-a-disco-hidraulico/p/gb94c0h0j9/es/bclt/?seller_id=alfameqbike",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -41,6 +46,9 @@
   "links_compra": [
     {
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-vx-12-marchas-freio-a-disco-hidraulico"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-vx-12-marchas-freio-a-disco-hidraulico/p/gb94c0h0j9/es/bclt/?seller_id=alfameqbike"
     }
   ]
 }

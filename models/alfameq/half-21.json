@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-half-freio-disco-21-marchas-cambios-shimano",
   "preco_sugerido_brl": 1259,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -32,10 +32,20 @@
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-half-freio-disco-21-marchas-cambios-shimano",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-half-freio-disco-21v-cambios-shimano/p/addjcafkgj/es/bclt/?seller_id=mmk-ciclo",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "alfameq/half-21.webp",
     "fonte_url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-aro-29-alfameq-half-freio-disco-21-marchas-cambios-shimano"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-half-freio-disco-21v-cambios-shimano/p/addjcafkgj/es/bclt/?seller_id=mmk-ciclo"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "gravel",
   "url_fabricante": "https://caloi.com/produto/arenita/",
   "preco_sugerido_brl": 10660,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 7005",
     "tamanhos": [
@@ -38,6 +38,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-gravel-aro-700-caloi-arenita-shimano-grx-12v-2145990295/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gravel-aro-700-caloi-arenita-shimano-grx-12v/p/ea087jc0cc/es/bclt/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-gravel-aro-700-caloi-arenita-shimano-grx-12v-2145990295/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-gravel-aro-700-caloi-arenita-shimano-grx-12v/p/ea087jc0cc/es/bclt/?seller_id=ro7parts"
     }
   ]
 }

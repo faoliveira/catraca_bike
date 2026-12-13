@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://groovebikes.com.br/produto/bicicleta-infantil-groove-t16/",
   "preco_sugerido_brl": 970,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço Carbono",
     "tamanhos": [
@@ -35,10 +35,20 @@
       "url": "https://www.centauro.com.br/bicicleta-infantil-groove-camuflada-aro-16-verde-m0ne62-mktp.html",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-groove-t16-aro-16-tito-bike/p/ack00f38cg/es/elbi/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "groove/t16.webp",
     "fonte_url": "https://groovebikes.com.br/produto/bicicleta-infantil-groove-t16/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-groove-t16-aro-16-tito-bike/p/ack00f38cg/es/elbi/"
+    }
+  ]
 }

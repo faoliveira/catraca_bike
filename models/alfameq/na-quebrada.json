@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-alfameq-freeride-na-quebrada-aro-26-freio-a-disco-21-marchas",
   "preco_sugerido_brl": 1379,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio Freeride",
     "tamanhos": [
@@ -30,6 +30,11 @@
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-alfameq-freeride-na-quebrada-aro-26-freio-a-disco-21-marchas",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-alfameq-freeride-na-quebrada-aro-26-freio-a-disco-21-marchas/p/cddbd90gk5/es/bclt/?seller_id=alfameqbike",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -39,6 +44,9 @@
   "links_compra": [
     {
       "url": "https://www.alfameqoficial.com.br/bicicletas/bicicleta-alfameq-freeride-na-quebrada-aro-26-freio-a-disco-21-marchas"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-alfameq-freeride-na-quebrada-aro-26-freio-a-disco-21-marchas/p/cddbd90gk5/es/bclt/?seller_id=alfameqbike"
     }
   ]
 }

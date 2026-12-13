@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://houston.com.br/bike/30/netuno",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono, rígido tipo diamante, dimensões reforçadas",
     "tamanhos": [
@@ -30,10 +30,20 @@
       "url": "https://houston.com.br/bike/30/netuno",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-houston-netuno-aro-29-freio-v-brake/p/eg4160f521/es/bclt/?seller_id=lojasbenoit",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "houston/netuno.webp",
     "fonte_url": "https://houston.com.br/bike/30/netuno"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-houston-netuno-aro-29-freio-v-brake/p/eg4160f521/es/bclt/?seller_id=lojasbenoit"
+    }
+  ]
 }

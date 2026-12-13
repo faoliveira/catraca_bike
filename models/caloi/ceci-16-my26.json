@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://caloi.com/produto/ceci-16-my26/",
   "preco_sugerido_brl": 550,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço",
     "tamanhos": [
@@ -35,6 +35,11 @@
       "url": "https://www.amazon.com.br/dp/B0DQQSTSD9",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-aro-16-caloi-ceci-c--cestinha-2025-2145994552/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -44,6 +49,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0DQQSTSD9"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-aro-16-caloi-ceci-c--cestinha-2025-2145994552/p"
     }
   ]
 }

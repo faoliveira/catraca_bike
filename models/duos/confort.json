@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://duosemobi.com.br/produto/duos-confort/",
   "preco_sugerido_brl": 4850,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono SAE 1020",
     "tamanhos": null,
@@ -56,6 +56,11 @@
       "url": "https://www.casasbahia.com.br/bicicleta-eletrica-new-confort-800w-48v-15ah-violeta/p/1581979311",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-new-confort-800w-lithium-preta-duos-bikes/p/df5cj26kac/es/bimo/?seller_id=mundoencantadocom2",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -64,6 +69,9 @@
     },
     {
       "url": "https://www.casasbahia.com.br/bicicleta-eletrica-new-confort-800w-48v-15ah-violeta/p/1581979311"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-new-confort-800w-lithium-preta-duos-bikes/p/df5cj26kac/es/bimo/?seller_id=mundoencantadocom2"
     }
   ],
   "imagem": {

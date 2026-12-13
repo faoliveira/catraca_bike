@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.sensebike.com.br/produtos/fun-comp-1sszp/",
   "preco_sugerido_brl": 2650,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio Sense 6061 T4/T6",
     "tamanhos": [
@@ -39,6 +39,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-mtb-sense-fun-comp-2024-16v-freio-hidraulico---cinza-roxo---m-17--171---176cm--2146029045/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-sense-fun-comp-2024-freio-hidraulico-2x8-vel/p/hh6e45fea9/es/bclt/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -48,6 +53,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-mtb-sense-fun-comp-2024-16v-freio-hidraulico---cinza-roxo---m-17--171---176cm--2146029045/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-mtb-sense-fun-comp-2024-freio-hidraulico-2x8-vel/p/hh6e45fea9/es/bclt/?seller_id=ro7parts"
     }
   ]
 }

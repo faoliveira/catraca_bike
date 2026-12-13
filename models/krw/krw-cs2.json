@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-aluminio-shimano-cues-freio-hidraulico-suspensao-trava-de-guidao-18-velocidades-cs2/",
   "preco_sugerido_brl": 4700,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 K 4.0",
     "tamanhos": [
@@ -38,6 +38,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-krw-cs2-aro-29-aluminio-shimano-cues-18v-2145855792/p",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-cs2-aro-29-aluminio-shimano-cues-18v/p/aj38b07j1f/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-krw-cs2-aro-29-aluminio-shimano-cues-18v-2145855792/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-cs2-aro-29-aluminio-shimano-cues-18v/p/aj38b07j1f/es/bclt/?seller_id=krwbikes"
     }
   ]
 }

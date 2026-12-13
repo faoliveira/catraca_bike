@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force",
   "preco_sugerido_brl": 3230,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -30,19 +30,11 @@
       "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://www.mercadolivre.com.br/bicicleta-fat-bike-aro-20-hidraulico-cambio-shimano-7v-gts-cor-bege-tamanho-do-quadro-20/p/MLB29129403",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicletas/fat-bike-20-fat-boy-i-vtec-7v-shimano-freio-a-disco-hidraulico-force"
-    },
-    {
-      "url": "https://www.mercadolivre.com.br/bicicleta-fat-bike-aro-20-hidraulico-cambio-shimano-7v-gts-cor-bege-tamanho-do-quadro-20/p/MLB29129403"
     }
   ],
   "imagem": {

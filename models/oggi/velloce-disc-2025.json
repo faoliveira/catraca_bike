@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://oggibikes.com.br/bike/velloce-disc-2025/",
   "preco_sugerido_brl": 4500,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -39,10 +39,20 @@
       "url": "https://oggibikes.com.br/modelos-speed/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-oggi-velloce-disc-2020/p/ea18h8k71j/es/bclt/?seller_id=lutzshopbike",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/velloce-disc-2025.webp",
     "fonte_url": "https://oggibikes.com.br/bike/velloce-disc-2025/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-oggi-velloce-disc-2020/p/ea18h8k71j/es/bclt/?seller_id=lutzshopbike"
+    }
+  ]
 }

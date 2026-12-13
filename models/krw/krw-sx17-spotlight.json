@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-spotlight-alum-shimano-altus-24v-hidr-trava-sx17-outlet-2bd42/",
   "preco_sugerido_brl": 2799,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -33,10 +33,28 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-spotlight-alum-shimano-altus-24v-hidr-trava-sx17-outlet-2bd42/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-altus-24-vel-hidraulico-suspensao-c--trava-sx17-2145698597/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-altus-24-vel-hidraulico-suspensao-c-trava-sx17/p/df46c1hf33/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "krw/krw-sx17-spotlight.webp",
     "fonte_url": "https://www.krwbikes.com.br/produtos/bicicleta-aro-29-krw-spotlight-alum-shimano-altus-24v-hidr-trava-sx17-outlet-2bd42/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-altus-24-vel-hidraulico-suspensao-c--trava-sx17-2145698597/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-krw-spotlight-aluminio-shimano-altus-24-vel-hidraulico-suspensao-c-trava-sx17/p/df46c1hf33/es/bclt/?seller_id=krwbikes"
+    }
+  ]
 }

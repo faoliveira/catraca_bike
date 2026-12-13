@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://caloi.com/produto/ceci-20-my26/",
   "preco_sugerido_brl": 840,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço",
     "tamanhos": null,
@@ -30,9 +30,9 @@
       "acessado_em": "2026-11-10"
     },
     {
-      "url": "https://www.amazon.com.br/dp/B0DQR6HT12",
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-20-caloi-ceci-freio-v-brake/p/242336100/es/elbi/?seller_id=magazineluiza",
       "tipo": "loja",
-      "acessado_em": "2026-11-18"
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -41,7 +41,7 @@
   },
   "links_compra": [
     {
-      "url": "https://www.amazon.com.br/dp/B0DQR6HT12"
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-20-caloi-ceci-freio-v-brake/p/242336100/es/elbi/?seller_id=magazineluiza"
     }
   ]
 }

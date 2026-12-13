@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.sensebike.com.br/produtos/react-comp-v1/",
   "preco_sugerido_brl": 5490,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T4/T6 hidroformado, dupla espessura",
     "tamanhos": [
@@ -34,10 +34,20 @@
       "url": "https://www.sensebike.com.br/produtos/react-comp-v1/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-sense-react-comp-2025-shimano-cues-1x11-vel-2145917129/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "sense/react-comp-v1.webp",
     "fonte_url": "https://www.sensebike.com.br/produtos/react-comp-v1/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-aro-29-sense-react-comp-2025-shimano-cues-1x11-vel-2145917129/p"
+    }
+  ]
 }

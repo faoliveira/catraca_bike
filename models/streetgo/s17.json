@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://streetgo.com.br/e-bike-s17/",
   "preco_sugerido_brl": 9950,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -58,10 +58,20 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-oggi-street-go-s17-cor-preto-48v/p/MLB68583684",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-oggi-streetgo-20-s17-shimano-tourney-7v-cor-preta-oggi-street-go/p/fbe66923kc/es/bclt/?seller_id=lojawebcontinentalmarketplace",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "streetgo/s17.webp",
     "fonte_url": "https://streetgo.com.br/e-bike-s17/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-oggi-streetgo-20-s17-shimano-tourney-7v-cor-preta-oggi-street-go/p/fbe66923kc/es/bclt/?seller_id=lojawebcontinentalmarketplace"
+    }
+  ]
 }

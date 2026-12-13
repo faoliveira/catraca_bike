@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.alfameqoficial.com.br/bicicletas/mountain-bike/21-marchas/bicicleta-aro-29-alfameq-makan-cambios-shimano-21-marchas-e-freio-a-disco",
   "preco_sugerido_brl": 1259,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -32,10 +32,20 @@
       "url": "https://www.alfameqoficial.com.br/bicicletas/mountain-bike/21-marchas/bicicleta-aro-29-alfameq-makan-cambios-shimano-21-marchas-e-freio-a-disco",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-makan-cambios-shimano-21-marchas-freio-a-disco/p/gghb262hjj/es/bclt/?seller_id=mmk-ciclo",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "alfameq/makan.webp",
     "fonte_url": "https://www.alfameqoficial.com.br/bicicletas/mountain-bike/21-marchas/bicicleta-aro-29-alfameq-makan-cambios-shimano-21-marchas-e-freio-a-disco"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-alfameq-makan-cambios-shimano-21-marchas-freio-a-disco/p/gghb262hjj/es/bclt/?seller_id=mmk-ciclo"
+    }
+  ]
 }

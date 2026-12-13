@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/airon-aro-16/",
   "preco_sugerido_brl": 950,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono 12''",
     "tamanhos": null,
@@ -28,10 +28,20 @@
       "url": "https://collibike.com.br/bicicletas/airon-aro-16/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-airon-aro-16-aros-aero-parede-dupla-tamanho-do-quadro-14-36-raias-7-velocidades-freios-a-disco-quadro-em-aco-carbono-suporte-de-guidao-down-hill-colli/p/kf093g6gdb/es/bclt/?seller_id=reidecasaltda",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "colli/airon-aro-16.webp",
     "fonte_url": "https://collibike.com.br/produto/airon-aro-16/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-airon-aro-16-aros-aero-parede-dupla-tamanho-do-quadro-14-36-raias-7-velocidades-freios-a-disco-quadro-em-aco-carbono-suporte-de-guidao-down-hill-colli/p/kf093g6gdb/es/bclt/?seller_id=reidecasaltda"
+    }
+  ]
 }

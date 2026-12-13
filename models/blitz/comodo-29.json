@@ -1,0 +1,54 @@
+{
+  "marca": "BLITZ",
+  "modelo": "Comodo 29",
+  "ano": null,
+  "slug": "comodo-29",
+  "categoria": "urbana",
+  "url_fabricante": "https://www.blitz.com.br/produto/bicicleta-29-blitz-comodo-urbana-shimano-21v-freio-a-disco-30",
+  "preco_sugerido_brl": 1830,
+  "atualizado_em": "2026-12-13",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "16\"",
+      "18\""
+    ],
+    "aro": "29",
+    "pneu_largura": "38mm",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney TZ 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 16,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.blitz.com.br/produto/bicicleta-29-blitz-comodo-urbana-shimano-21v-freio-a-disco-30",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-blitz-comodo-urbana-full-shimano-21v/p/gajafbg2f4/es/gdbc/?seller_id=blitzbicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-urbana-aro-29-blitz-comodo-shimano-21v-cor-verde-tamanho-do-quadro-18/p/MLB50557237",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-blitz-comodo-urbana-full-shimano-21v/p/gajafbg2f4/es/gdbc/?seller_id=blitzbicicletas"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-urbana-aro-29-blitz-comodo-shimano-21v-cor-verde-tamanho-do-quadro-18/p/MLB50557237"
+    }
+  ]
+}

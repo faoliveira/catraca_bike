@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.sensebike.com.br/produtos/grom-24-race-g2/",
   "preco_sugerido_brl": 5490,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -30,10 +30,20 @@
       "url": "https://www.sensebike.com.br/produtos/grom-24-race-g2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-sense-grom-race-g2-aro-24-shimano-10v-2145995343/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "sense/grom-24-race-g2.webp",
     "fonte_url": "https://www.sensebike.com.br/produtos/grom-24-race-g2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-infantil-sense-grom-race-g2-aro-24-shimano-10v-2145995343/p"
+    }
+  ]
 }

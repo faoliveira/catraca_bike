@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://oggibikes.com.br/bike/big-wheel-7-0-2026/",
   "preco_sugerido_brl": 3340,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T6 tratado",
     "tamanhos": [
@@ -43,10 +43,20 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-mtb-29-oggi-bw-70-cues-9v-ptoverm-155-2026/up/MLBU3567050870",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-bw-7-0-cues-9v-2026-preto-azul/p/dhffjcd45f/es/elbk/?seller_id=bikeon",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/big-wheel-7-0-2026.webp",
     "fonte_url": "https://oggibikes.com.br/bike/big-wheel-7-0-2026/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-bw-7-0-cues-9v-2026-preto-azul/p/dhffjcd45f/es/elbk/?seller_id=bikeon"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.krwbikes.com.br/produtos/bicicleta-krw-cs1-aro-29-aluminio-shimano-cues-9v/",
   "preco_sugerido_brl": 5199,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 K 4.0",
     "tamanhos": [
@@ -33,10 +33,20 @@
       "url": "https://www.krwbikes.com.br/produtos/bicicleta-krw-cs1-aro-29-aluminio-shimano-cues-9v/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-cs1-aro-29-aluminio-shimano-cues-9v/p/dkg3f760cj/es/bclt/?seller_id=krwbikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "krw/krw-cs1.webp",
     "fonte_url": "https://www.krwbikes.com.br/produtos/bicicleta-krw-cs1-aro-29-aluminio-shimano-cues-9v/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-krw-cs1-aro-29-aluminio-shimano-cues-9v/p/dkg3f760cj/es/bclt/?seller_id=krwbikes"
+    }
+  ]
 }

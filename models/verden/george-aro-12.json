@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-08",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -15,6 +15,11 @@
       "acessado_em": "2026-11-08",
       "tipo": "fabricante",
       "url": "https://verdenbikes.com/george-azul-bebe-aro-12/"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-verden-george-peppa-pig-aro-12-azul/p/kgk020kj1g/es/elbi/?seller_id=generalbrinquedos",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -33,5 +38,10 @@
   "imagem": {
     "arquivo": "verden/george-aro-12.webp",
     "fonte_url": "https://verdenbikes.com/george-azul-bebe-aro-12/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-verden-george-peppa-pig-aro-12-azul/p/kgk020kj1g/es/elbi/?seller_id=generalbrinquedos"
+    }
+  ]
 }

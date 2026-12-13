@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/razzo-t130/",
   "preco_sugerido_brl": 30740,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -60,10 +60,20 @@
       "url": "https://oggibikes.com.br/da-para-fazer-enduro-com-uma-bike-eletrica-da-oggi",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-29-130-11v-razzo-prata-9077583-oggi/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/razzo-t130.webp",
     "fonte_url": "https://oggibikes.com.br/bike/razzo-t130/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-29-130-11v-razzo-prata-9077583-oggi/p"
+    }
+  ]
 }

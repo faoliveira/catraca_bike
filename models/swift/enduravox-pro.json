@@ -6,7 +6,7 @@
   "categoria": "speed",
   "url_fabricante": "https://www.sensebike.com.br/produtos/enduravox-pro/",
   "preco_sugerido_brl": 6990,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio hidroformado 6069 triple butted",
     "tamanhos": [
@@ -34,6 +34,16 @@
       "url": "https://www.sensebike.com.br/produtos/enduravox-pro/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-speed-road-swift-enduravox-pro-shimano-sora-2025-2145892658/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-speed-road-swift-enduravox-pro-2025-disc-shimano-sora-swift-carbon/p/bfdbf86f6g/es/bcsp/?seller_id=ro7parts",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -43,6 +53,12 @@
   "links_compra": [
     {
       "url": "https://www.sensebike.com.br/produtos/enduravox-pro/"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-speed-road-swift-enduravox-pro-shimano-sora-2025-2145892658/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-speed-road-swift-enduravox-pro-2025-disc-shimano-sora-swift-carbon/p/bfdbf86f6g/es/bcsp/?seller_id=ro7parts"
     }
   ]
 }

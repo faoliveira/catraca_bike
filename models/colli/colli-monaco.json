@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/colli-monoco/",
   "preco_sugerido_brl": 1100,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -33,11 +33,19 @@
       "url": "https://www.amazon.com.br/dp/B0CZP9SBVG",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-26-colli-monaco-21-marchas-freio-a-disco/p/abcj6g4c59/es/elbp/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0CZP9SBVG"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-26-colli-monaco-21-marchas-freio-a-disco/p/abcj6g4c59/es/elbp/"
     }
   ],
   "imagem": {

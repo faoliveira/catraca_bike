@@ -6,7 +6,7 @@
   "categoria": "urbana",
   "url_fabricante": "https://collibike.com.br/bicicletas/airon-aro-24/",
   "preco_sugerido_brl": 1200,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço carbono 14''",
     "tamanhos": null,
@@ -28,10 +28,20 @@
       "url": "https://collibike.com.br/bicicletas/airon-aro-24/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-08"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-airon-aro-24-freio-a-disco-colli/p/adb8d2279e/es/bclt/?seller_id=gazinshop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "colli/airon-aro-24.webp",
     "fonte_url": "https://collibike.com.br/produto/airon-aro-24/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-airon-aro-24-freio-a-disco-colli/p/adb8d2279e/es/bclt/?seller_id=gazinshop"
+    }
+  ]
 }

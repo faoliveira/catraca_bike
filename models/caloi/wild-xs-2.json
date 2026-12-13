@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://caloi.com/produto/wild-xs-2/",
   "preco_sugerido_brl": 1690,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": null,
@@ -28,10 +28,20 @@
       "url": "https://caloi.com/produto/wild-xs-2/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-wild-xs-7-marchas-aro-20-vermelho-com-suspensao-2025-caloi/p/gfe6bahjje/es/elbk/?seller_id=arlybikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "caloi/wild-xs-2.webp",
     "fonte_url": "https://caloi.com/produto/wild-xs-2/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-wild-xs-7-marchas-aro-20-vermelho-com-suspensao-2025-caloi/p/gfe6bahjje/es/elbk/?seller_id=arlybikes"
+    }
+  ]
 }

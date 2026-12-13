@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://caloi.com/produto/elite-carbon-ht-sport-deore/",
   "preco_sugerido_brl": 11190,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Carbono CALOI",
     "tamanhos": [
@@ -33,10 +33,20 @@
       "url": "https://caloi.com/produto/elite-carbon-ht-sport-deore/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-elite-carbon-ht-sport-2026-shimano-deore-12v-caloi/p/ad7b9g616h/es/bclt/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "caloi/elite-carbon-ht-sport-deore.webp",
     "fonte_url": "https://caloi.com/produto/elite-carbon-ht-sport-deore/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-elite-carbon-ht-sport-2026-shimano-deore-12v-caloi/p/ad7b9g616h/es/bclt/"
+    }
+  ]
 }

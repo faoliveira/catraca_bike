@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://collibike.com.br/bicicletas/pitukinha/",
   "preco_sugerido_brl": 420,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Nylon",
     "tamanhos": null,
@@ -38,11 +38,27 @@
       "url": "https://www.amazon.com.br/dp/B0FXH3TDZY",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-de-equilibrio-colli-pitukinha-balance-2146053907/p",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-equilibrio-aro-12-pitukinha-colli/p/ddga0a2530/es/bdeq/?seller_id=multiloja",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0FXH3TDZY"
+    },
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-de-equilibrio-colli-pitukinha-balance-2146053907/p"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-equilibrio-aro-12-pitukinha-colli/p/ddga0a2530/es/bdeq/?seller_id=multiloja"
     }
   ],
   "imagem": {

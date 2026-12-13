@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://streetgo.com.br/e-bike-s12/",
   "preco_sugerido_brl": 8000,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -53,6 +53,11 @@
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-streetgo-s12-750w-aluminio-48v-32kmh-15ah-freios-hidraulicos/p/MLB37267927",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-streetgo-s12-grafite-750w-48v-15ah-aro-20-de-magnesio-ate-32km-h/p/ba4560829a/es/bimo/?seller_id=arlybikes",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "links_compra": [
@@ -61,6 +66,9 @@
     },
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-streetgo-s12-750w-aluminio-48v-32kmh-15ah-freios-hidraulicos/p/MLB37267927"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-eletrica-streetgo-s12-grafite-750w-48v-15ah-aro-20-de-magnesio-ate-32km-h/p/ba4560829a/es/bimo/?seller_id=arlybikes"
     }
   ],
   "imagem": {

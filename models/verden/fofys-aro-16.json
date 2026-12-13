@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -25,6 +25,11 @@
       "url": "https://www.amazon.com.br/dp/B0B4YV52V7",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-com-rodinhas-aro-16-fofys-rosa-com-fucsia-verden-bikes/p/fkhfj0f8c8/es/elbi/?seller_id=samoabr",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -47,6 +52,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0B4YV52V7"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-com-rodinhas-aro-16-fofys-rosa-com-fucsia-verden-bikes/p/fkhfj0f8c8/es/elbi/?seller_id=samoabr"
     }
   ]
 }

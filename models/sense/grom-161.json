@@ -6,7 +6,7 @@
   "categoria": "infantil",
   "url_fabricante": "https://www.sensebike.com.br/produtos/grom-161/",
   "preco_sugerido_brl": 2590,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio hidroformado 6061 T4-T6",
     "tamanhos": [
@@ -30,10 +30,20 @@
       "url": "https://www.sensebike.com.br/produtos/grom-161/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/sense-grom-16-2023-aqua-preto/p/ef3c13jfb4/es/bclt/?seller_id=bicimak",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "sense/grom-161.webp",
     "fonte_url": "https://www.sensebike.com.br/produtos/grom-161/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/sense-grom-16-2023-aqua-preto/p/ef3c13jfb4/es/bclt/?seller_id=bicimak"
+    }
+  ]
 }

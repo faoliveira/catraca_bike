@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://www.cannondale.com/pt-br/bikes/mountain/cross-country/scalpel/scalpel-3",
   "preco_sugerido_brl": 31990,
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -33,10 +33,20 @@
       "url": "https://www.cannondale.com/pt-br/bikes/mountain/cross-country/scalpel/scalpel-3",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-cross-country-scalpel-carbon-3-aro-29-vermelho-candy-red-cannondale/p/kccbh67bc4/es/bclt/?seller_id=ridersbikeshop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "cannondale/scalpel-3.webp",
     "fonte_url": "https://www.cannondale.com/pt-br/bikes/mountain/cross-country/scalpel/scalpel-3"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-cross-country-scalpel-carbon-3-aro-29-vermelho-candy-red-cannondale/p/kccbh67bc4/es/bclt/?seller_id=ridersbikeshop"
+    }
+  ]
 }

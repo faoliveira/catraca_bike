@@ -1,6 +1,6 @@
 {
   "ano": null,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "categoria": "infantil",
   "componentes": {
     "grupo": null,
@@ -20,6 +20,11 @@
       "url": "https://www.amazon.com.br/dp/B0CXRL9T55",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-princy-aro-12-infantil-menina-com-rodinhas-bike-rosa-infantil-verden/p/fhah54143a/es/elbi/?seller_id=warriorimportsbr",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
@@ -42,6 +47,9 @@
   "links_compra": [
     {
       "url": "https://www.amazon.com.br/dp/B0CXRL9T55"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-princy-aro-12-infantil-menina-com-rodinhas-bike-rosa-infantil-verden/p/fhah54143a/es/elbi/?seller_id=warriorimportsbr"
     }
   ]
 }

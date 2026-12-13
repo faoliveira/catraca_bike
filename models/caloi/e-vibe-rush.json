@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://caloi.com/produto/e-vibe-rush/",
   "preco_sugerido_brl": 5490,
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio hidroformado, liga 6061, tapered",
     "tamanhos": [
@@ -51,6 +51,11 @@
       "url": "https://produto.mercadolivre.com.br/MLB-4298717287-bicicleta-eletrica-aro-700-caloi-e-vibe-rush-7v-2026-_JM",
       "tipo": "loja",
       "acessado_em": "2026-11-18"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-caloi-e-vibe-rush-shimano-7-velocidades-tam-m/p/cjgbd01922/es/bclt/?seller_id=cicloartesports",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
@@ -60,6 +65,9 @@
   "links_compra": [
     {
       "url": "https://produto.mercadolivre.com.br/MLB-4298717287-bicicleta-eletrica-aro-700-caloi-e-vibe-rush-7v-2026-_JM"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-29-caloi-e-vibe-rush-shimano-7-velocidades-tam-m/p/cjgbd01922/es/bclt/?seller_id=cicloartesports"
     }
   ]
 }

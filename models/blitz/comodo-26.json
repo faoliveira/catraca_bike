@@ -1,0 +1,62 @@
+{
+  "marca": "BLITZ",
+  "modelo": "Comodo 26",
+  "ano": null,
+  "slug": "comodo-26",
+  "categoria": "urbana",
+  "url_fabricante": "https://www.blitz.com.br/produto/bicicleta-blitz-comodo-aro-26-aluminio-21v-3",
+  "preco_sugerido_brl": 1700,
+  "atualizado_em": "2026-12-13",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "16\"",
+      "18\""
+    ],
+    "aro": "26",
+    "pneu_largura": "1.95",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.blitz.com.br/produto/bicicleta-blitz-comodo-aro-26-aluminio-21v-3",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.amazon.com.br/Bicicleta-BLITZ-Aro-26-Alum%C3%ADnio/dp/B0H1JC52ZT/",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bike-shimano-blitz-comodo-26-aluminio-21v-freios-disco-cor-vinho-tamanho-do-quadro-18/p/MLB59118855",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-26-blitz-comodo-aluminio-shimano-21v-urbana/p/ea10dda1cc/es/elbp/?seller_id=blitzbicicletas",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.amazon.com.br/Bicicleta-BLITZ-Aro-26-Alum%C3%ADnio/dp/B0H1JC52ZT/"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bike-shimano-blitz-comodo-26-aluminio-21v-freios-disco-cor-vinho-tamanho-do-quadro-18/p/MLB59118855"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-aro-26-blitz-comodo-aluminio-shimano-21v-urbana/p/ea10dda1cc/es/elbp/?seller_id=blitzbicicletas"
+    }
+  ]
+}

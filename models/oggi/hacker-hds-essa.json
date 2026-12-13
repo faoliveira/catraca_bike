@@ -6,7 +6,7 @@
   "categoria": "mtb",
   "url_fabricante": "https://oggibikes.com.br/bike/hacker-hds-essa/",
   "preco_sugerido_brl": 2800,
-  "atualizado_em": "2026-11-18",
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 T6 Tratado",
     "tamanhos": [
@@ -38,10 +38,20 @@
       "url": "https://oggibikes.com.br/modelos-mtb/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-oggi-hacker-hds-shimano-essa-tam-19/p/ae2gghcgc9/es/bclt/?seller_id=ciclesjahnbikeshop",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
     }
   ],
   "imagem": {
     "arquivo": "oggi/hacker-hds-essa.webp",
     "fonte_url": "https://oggibikes.com.br/bike/hacker-hds-essa/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-oggi-hacker-hds-shimano-essa-tam-19/p/ae2gghcgc9/es/bclt/?seller_id=ciclesjahnbikeshop"
+    }
+  ]
 }
