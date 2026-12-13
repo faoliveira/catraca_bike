@@ -30,10 +30,14 @@ export function pastaDaMarca(marca: string): string {
  */
 const MENSAGENS_DE_PADRAO: Array<[(padrao: string) => boolean, string]> = [
   [(p) => p === "^[a-z0-9]+(?:-[a-z0-9]+)*$", "use só letras minúsculas, números e hífens (ex.: strada-my20)"],
-  [(p) => p === "^https?:\\/\\/", "use uma URL completa, começando com https://"],
+  [(p) => p === "^https:\\/\\/", "use uma URL completa, começando com https://"],
+  [
+    (p) => p === "^https:\\/\\/[^/?#\\s\\\\@]+(?:[/?#]|$)" || p === "^https:\\/\\/[^\\s\\\\]+$",
+    "use uma URL completa, começando com https://, sem espaços, credenciais nem barras invertidas na URL",
+  ],
   [(p) => p.includes("utm_"), "tire os parâmetros de rastreio ou de afiliado (utm_*, tag, ref, matt_*, partner_id); o Catraca põe os dele na saída"],
-  [(p) => p.includes("amzn"), "link encurtado: abra o link no navegador e use a URL completa do produto"],
-  [(p) => p.includes("magazinevoce"), "use a URL do mesmo produto em magazineluiza.com.br, não a do Magazine Você"],
+  [(p) => p.includes("[Aa][Mm][Zz][Nn]"), "link encurtado: abra o link no navegador e use a URL completa do produto"],
+  [(p) => p.includes("[Mm][Aa][Gg][Aa][Zz][Ii][Nn][Ee]"), "use a URL do mesmo produto em magazineluiza.com.br, não a do Magazine Você"],
   [(p) => p.includes("-02-29"), "use uma data no formato AAAA-MM-DD"],
   [(p) => p.includes("700c"), "use o aro em polegadas (29, 27.5, 27.5/29) ou 700c, sem aspas"],
   [(p) => p.includes("mm)"), "use a largura do pneu em polegadas (2.4, 4.0) ou em milímetros (38mm), sem aspas"],
@@ -46,6 +50,60 @@ const MENSAGENS_DE_PADRAO: Array<[(padrao: string) => boolean, string]> = [
 
 export function mensagemDoPadrao(padrao: string): string | null {
   return MENSAGENS_DE_PADRAO.find(([casa]) => casa(padrao))?.[1] ?? null;
+}
+
+/**
+ * A mesma regra da URL canônica do site, sobre o host já lido pelo parser: maiúscula e ponto final são o mesmo
+ * host para DNS e navegador, mas o padrão do schema só enxerga o texto. O parser também tira tab e quebra da
+ * URL, então espaço ou barra invertida no texto bruto recusam antes de ler. As mensagens são as dos padrões de
+ * MENSAGENS_DE_PADRAO, para o mesmo campo não ganhar duas anotações iguais (ver `anotar`).
+ */
+const MSG_URL = "use uma URL completa, começando com https://";
+const MSG_URL_SUJA = "use uma URL completa, começando com https://, sem espaços, credenciais nem barras invertidas na URL";
+const MSG_ENCURTADO = "link encurtado: abra o link no navegador e use a URL completa do produto";
+const MSG_MAGAZINE = "use a URL do mesmo produto em magazineluiza.com.br, não a do Magazine Você";
+const HOSTS_ENCURTADOS = new Set(["amzn.to", "a.co", "shope.ee", "s.shopee.com.br"]);
+
+export function mensagemDeUrl(bruta: string): string | null {
+  if (/[\s\\]/.test(bruta)) return MSG_URL_SUJA;
+  let url: URL;
+  try {
+    url = new URL(bruta);
+  } catch {
+    return null;
+  }
+  if (url.protocol !== "https:") return MSG_URL;
+  if (url.username || url.password) return MSG_URL_SUJA;
+  const host = url.hostname.toLowerCase().replace(/\.$/, "");
+  if (host === "magazinevoce.com.br" || host.endsWith(".magazinevoce.com.br")) return MSG_MAGAZINE;
+  if (HOSTS_ENCURTADOS.has(host)) return MSG_ENCURTADO;
+  if ((host === "mercadolivre.com" || host === "www.mercadolivre.com") && url.pathname.startsWith("/sec/")) return MSG_ENCURTADO;
+  return null;
+}
+
+/** Toda URL http(s) do documento, com o campo no formato de `campoDe` (links_compra.0.url). */
+function urlsDoDocumento(dados: unknown, campo = "", achados: Array<{ campo: string; mensagem: string }> = []): Array<{ campo: string; mensagem: string }> {
+  if (typeof dados === "string") {
+    if (/^https?:\/\//i.test(dados)) {
+      const mensagem = mensagemDeUrl(dados);
+      if (mensagem) achados.push({ campo: campo || "(raiz)", mensagem });
+    }
+    return achados;
+  }
+  if (Array.isArray(dados)) dados.forEach((item, i) => urlsDoDocumento(item, campo ? `${campo}.${i}` : String(i), achados));
+  else if (dados && typeof dados === "object")
+    for (const [chave, valor] of Object.entries(dados)) urlsDoDocumento(valor, campo ? `${campo}.${chave}` : chave, achados);
+  return achados;
+}
+
+/**
+ * A linha `::error` do GitHub Actions: `file=` recebe o mesmo escape que `title=` e a mensagem, porque o nome
+ * do arquivo vem do PR e vírgula, dois-pontos, % ou quebra de linha nele forjariam a anotação inteira.
+ */
+export function linhaDeAnotacao({ arquivo, campo, mensagem }: Problema): string {
+  const escapar = (texto: string) => texto.replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A");
+  const propriedade = (texto: string) => escapar(texto).replace(/:/g, "%3A").replace(/,/g, "%2C");
+  return `::error file=${propriedade(arquivo)},title=${propriedade(campo)}::${escapar(mensagem)}`;
 }
 
 const LISTA_VAZIA: Record<string, string> = {
@@ -254,7 +312,10 @@ function regrasDaDica(dica: Dica, arquivo: string): Array<{ campo: string; mensa
 export async function validarCatalogo(raiz = RAIZ_PADRAO, opcoes: { hoje?: string; schemas?: string } = {}) {
   const { hoje = hojeUtc(), schemas = join(RAIZ_PADRAO, "schemas") } = opcoes;
   const problemas: Problema[] = [];
-  const anotar = (arquivo: string, campo: string, mensagem: string) => problemas.push({ arquivo, campo, mensagem });
+  // Sem repetir a mesma anotação: a URL recusada pelo padrão e pelo host lido é um problema só.
+  const anotar = (arquivo: string, campo: string, mensagem: string) => {
+    if (!problemas.some((p) => p.arquivo === arquivo && p.campo === campo && p.mensagem === mensagem)) problemas.push({ arquivo, campo, mensagem });
+  };
 
   const validarBike = await compilar(schemas, "bike.schema.json");
   const validarDica = await compilar(schemas, "dica.schema.json");
@@ -279,6 +340,7 @@ export async function validarCatalogo(raiz = RAIZ_PADRAO, opcoes: { hoje?: strin
       anotar(arquivo, "(arquivo)", lido.erro);
       continue;
     }
+    for (const { campo, mensagem } of urlsDoDocumento(lido.dados)) anotar(arquivo, campo, mensagem);
     if (!validarBike(lido.dados)) {
       for (const { campo, mensagem } of traduzirErros(validarBike.errors ?? [], lido.dados)) anotar(arquivo, campo, mensagem);
       continue;
@@ -316,6 +378,7 @@ export async function validarCatalogo(raiz = RAIZ_PADRAO, opcoes: { hoje?: strin
       anotar(arquivo, "(arquivo)", lido.erro);
       continue;
     }
+    for (const { campo, mensagem } of urlsDoDocumento(lido.dados)) anotar(arquivo, campo, mensagem);
     if (!validarDica(lido.dados)) {
       for (const { campo, mensagem } of traduzirErros(validarDica.errors ?? [], lido.dados)) anotar(arquivo, campo, mensagem);
       continue;
@@ -363,10 +426,10 @@ if (import.meta.main) {
   const raiz = process.argv[2] ?? RAIZ_PADRAO;
   const { problemas, totais } = await validarCatalogo(raiz);
   const noGithub = process.env.GITHUB_ACTIONS === "true";
-  const escapar = (texto: string) => texto.replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A");
-  for (const { arquivo, campo, mensagem } of problemas) {
-    console.error(`${arquivo} → ${campo}: ${mensagem}`);
-    if (noGithub) console.log(`::error file=${arquivo},title=${escapar(campo).replace(/:/g, "%3A").replace(/,/g, "%2C")}::${escapar(mensagem)}`);
+  const umaLinha = (texto: string) => texto.replace(/[\r\n]/g, " ");
+  for (const problema of problemas) {
+    console.error(`${umaLinha(problema.arquivo)} → ${umaLinha(problema.campo)}: ${umaLinha(problema.mensagem)}`);
+    if (noGithub) console.log(linhaDeAnotacao(problema));
   }
   if (problemas.length > 0) {
     console.error(`\n${problemas.length} problema(s) em ${new Set(problemas.map((p) => p.arquivo)).size} arquivo(s).`);

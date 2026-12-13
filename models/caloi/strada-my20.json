@@ -4,7 +4,7 @@
   "ano": 2020,
   "slug": "strada-my20",
   "categoria": "speed",
-  "url_fabricante": "http://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
+  "url_fabricante": "https://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
   "preco_sugerido_brl": null,
   "atualizado_em": "2026-12-13",
   "quadro": {
@@ -29,7 +29,7 @@
   "ebike": null,
   "fontes": [
     {
-      "url": "http://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
+      "url": "https://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     },

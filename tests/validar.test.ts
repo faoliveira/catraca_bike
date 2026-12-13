@@ -3,7 +3,7 @@ import { cp, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { SUBCATEGORIA_MAE, mensagemDoPadrao, pastaDaMarca, validarCatalogo } from "../scripts/validar";
+import { linhaDeAnotacao, mensagemDeUrl, SUBCATEGORIA_MAE, mensagemDoPadrao, pastaDaMarca, validarCatalogo } from "../scripts/validar";
 
 const VALIDO = fileURLToPath(new URL("./fixtures/valido", import.meta.url));
 const SCHEMAS = fileURLToPath(new URL("../schemas", import.meta.url));
@@ -288,5 +288,35 @@ describe("acessórios e comparações", () => {
     expect(problemas).toContainEqual({ arquivo: "comparisons.json", campo: "0.b", mensagem: expect.stringContaining("não existe") });
     expect(problemas).toContainEqual({ arquivo: "comparisons.json", campo: "2", mensagem: "par repetido" });
     expect(problemas).toContainEqual({ arquivo: "comparisons.json", campo: "3", mensagem: "a e b são o mesmo modelo" });
+  });
+});
+
+describe("URL canônica sobre o host lido", () => {
+  test("maiúscula, ponto final e credencial são o host bloqueado, com o texto cru passando", () => {
+    const encurtado = "link encurtado: abra o link no navegador e use a URL completa do produto";
+    expect(mensagemDeUrl("https://AMZN.TO/abc123")).toBe(encurtado);
+    expect(mensagemDeUrl("https://amzn.to./abc123")).toBe(encurtado);
+    expect(mensagemDeUrl("https://www.mercadolivre.com/sec/abc123")).toBe(encurtado);
+    expect(mensagemDeUrl("https://WWW.MAGAZINEVOCE.COM.BR/produto")).toBe(
+      "use a URL do mesmo produto em magazineluiza.com.br, não a do Magazine Você",
+    );
+    expect(mensagemDeUrl("https://user@loja.example/produto")).toContain("sem espaços, credenciais nem barras invertidas");
+    expect(mensagemDeUrl("https://loja.example/produto?cor=azul\t")).toContain("sem espaços, credenciais nem barras invertidas");
+    expect(mensagemDeUrl("http://loja.example/produto")).toBe("use uma URL completa, começando com https://");
+    expect(mensagemDeUrl("https://fabricante.example/bikes/trilha-29")).toBeNull();
+  });
+
+  test("modelo com host encurtado em maiúsculas ganha um problema só, no campo da URL", async () => {
+    const problemas = await problemasCom((p) => editarJson(p, BIKE, (d) => (d.url_fabricante = "https://AMZN.TO/abc123")));
+    const daUrl = problemas.filter((p) => p.campo === "url_fabricante");
+    expect(daUrl).toEqual([
+      { arquivo: BIKE, campo: "url_fabricante", mensagem: "link encurtado: abra o link no navegador e use a URL completa do produto" },
+    ]);
+  });
+
+  test("a anotação do Actions escapa o arquivo como escapa o título", () => {
+    expect(linhaDeAnotacao({ arquivo: "models/x,y:z%0a\n.json", campo: "(raiz)", mensagem: "quebrou, de novo" })).toBe(
+      "::error file=models/x%2Cy%3Az%250a%0A.json,title=(raiz)::quebrou, de novo",
+    );
   });
 });
