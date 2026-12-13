@@ -29,5 +29,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "monark/mtb-24-laranja.webp",
+    "fonte_url": "https://www.monark.com.br/mtb-24-laranja"
+  }
 }

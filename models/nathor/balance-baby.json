@@ -32,6 +32,10 @@
       "url": "https://nathor.com/produto/balance-baby-unicorn/"
     }
   ],
+  "imagem": {
+    "arquivo": "nathor/balance-baby.webp",
+    "fonte_url": "https://nathor.com/produto/balance-baby-green/"
+  },
   "marca": "Nathor",
   "modelo": "Balance Baby",
   "preco_sugerido_brl": null,

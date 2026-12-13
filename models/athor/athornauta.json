@@ -22,6 +22,10 @@
       "acessado_em": "2026-12-13"
     }
   ],
+  "imagem": {
+    "arquivo": "athor/athornauta.webp",
+    "fonte_url": "https://athorbikes.com.br/bicicleta/athornauta/"
+  },
   "marca": "Athor",
   "modelo": "Athornauta",
   "preco_sugerido_brl": null,
