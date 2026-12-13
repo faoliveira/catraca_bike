@@ -29,7 +29,7 @@
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 14",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 990,
   "quadro": {
     "aro": "14",
     "pneu_largura": null,

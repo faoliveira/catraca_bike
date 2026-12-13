@@ -4,8 +4,8 @@
   "ano": 2020,
   "slug": "strada-my20",
   "categoria": "speed",
-  "url_fabricante": "https://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
-  "preco_sugerido_brl": null,
+  "url_fabricante": null,
+  "preco_sugerido_brl": 8500,
   "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio 6061 tratado e conformado",
@@ -29,9 +29,9 @@
   "ebike": null,
   "fontes": [
     {
-      "url": "https://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
+      "url": "https://web.archive.org/web/20261213193845/http://docs.caloi.com/02%20-%20ESTRADA/Strada/Ficha%20t%C3%A9cnica%20-%20Strada_MY20_V1.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-13"
     },
     {
       "url": "https://www.magazineluiza.com.br/bicicleta-700-caloi-strada-racing-20v-tamanho-m/p/hk1d9j9c33/es/bclt/",

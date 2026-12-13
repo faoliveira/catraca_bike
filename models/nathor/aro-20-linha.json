@@ -54,7 +54,7 @@
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 20",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 870,
   "quadro": {
     "aro": "20",
     "pneu_largura": null,

@@ -99,7 +99,7 @@
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 12",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 260,
   "quadro": {
     "aro": "12",
     "pneu_largura": null,

@@ -27,14 +27,14 @@
       "url": "https://nathor.com/produto/bicicleta-aro-26-lis-coral-pink/"
     },
     {
-      "url": "https://www.magazineluiza.com.br/bicicleta-aro-26-nathor-antonella-vintage-para-passeio-old/p/ba1d4cgja4/es/elbp/?seller_id=slimepop",
+      "url": "https://www.amazon.com.br/dp/B083KMYYW3",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 26",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 2230,
   "quadro": {
     "aro": "26",
     "pneu_largura": null,
@@ -51,7 +51,7 @@
   },
   "links_compra": [
     {
-      "url": "https://www.magazineluiza.com.br/bicicleta-aro-26-nathor-antonella-vintage-para-passeio-old/p/ba1d4cgja4/es/elbp/?seller_id=slimepop"
+      "url": "https://www.amazon.com.br/dp/B083KMYYW3"
     }
   ]
 }

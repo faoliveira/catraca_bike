@@ -24,7 +24,7 @@
   ],
   "marca": "Athor",
   "modelo": "Legacy 24",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 960,
   "quadro": {
     "aro": "24",
     "pneu_largura": null,

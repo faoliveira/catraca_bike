@@ -34,7 +34,7 @@
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 26 Antonella",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 3120,
   "quadro": {
     "aro": "26",
     "pneu_largura": null,

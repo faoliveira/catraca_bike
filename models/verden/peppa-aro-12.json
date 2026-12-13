@@ -17,14 +17,19 @@
       "url": "https://verdenbikes.com/peppa-rs-aro-12/"
     },
     {
-      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-verden-george-peppa-pig-aro-12-azul/p/kgk020kj1g/es/elbi/?seller_id=generalbrinquedos",
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-verden-peppa-rosa-aro-12-com-cestinha-tamanho-do-quadro-unico/p/hej3gc4849/es/elbi/?seller_id=brinkantostore",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-peppa-rosa-aro-12-verden-10509/p/gg20bek5b0/es/elbi/?seller_id=upastoreoficial",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Verden",
   "modelo": "Peppa Aro 12",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 300,
   "quadro": {
     "aro": "12",
     "pneu_largura": null,
@@ -41,7 +46,10 @@
   },
   "links_compra": [
     {
-      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-verden-george-peppa-pig-aro-12-azul/p/kgk020kj1g/es/elbi/?seller_id=generalbrinquedos"
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-verden-peppa-rosa-aro-12-com-cestinha-tamanho-do-quadro-unico/p/hej3gc4849/es/elbi/?seller_id=brinkantostore"
+    },
+    {
+      "url": "https://www.magazineluiza.com.br/bicicleta-infantil-peppa-rosa-aro-12-verden-10509/p/gg20bek5b0/es/elbi/?seller_id=upastoreoficial"
     }
   ]
 }

@@ -24,7 +24,7 @@
   ],
   "marca": "Athor",
   "modelo": "Model 24 com Marcha",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 990,
   "quadro": {
     "aro": "24",
     "pneu_largura": null,
