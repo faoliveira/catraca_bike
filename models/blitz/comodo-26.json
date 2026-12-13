@@ -1,0 +1,49 @@
+{
+  "marca": "BLITZ",
+  "modelo": "Comodo 26",
+  "ano": null,
+  "slug": "comodo-26",
+  "categoria": "urbana",
+  "url_fabricante": "https://www.blitz.com.br/produto/bicicleta-blitz-comodo-aro-26-aluminio-21v-3",
+  "preco_sugerido_brl": 1700,
+  "atualizado_em": "2026-12-13",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": [
+      "16\"",
+      "18\""
+    ],
+    "aro": "26",
+    "pneu_largura": "1.95",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 3x7",
+    "velocidades": 21,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": 15,
+    "carga_max_kg": 100
+  },
+  "ebike": null,
+  "fontes": [
+    {
+      "url": "https://www.blitz.com.br/produto/bicicleta-blitz-comodo-aro-26-aluminio-21v-3",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-blitz-comodo-urbana-aro-26-aluminio-21-marchas-cor-preto-fosco-tamanho-do-quadro-16/p/MLB70152880",
+      "tipo": "loja",
+      "acessado_em": "2026-12-13"
+    }
+  ],
+  "links_compra": [
+    {
+      "url": "https://www.blitz.com.br/produto/bicicleta-blitz-comodo-aro-26-aluminio-21v-3"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-blitz-comodo-urbana-aro-26-aluminio-21-marchas-cor-preto-fosco-tamanho-do-quadro-16/p/MLB70152880"
+    }
+  ]
+}
