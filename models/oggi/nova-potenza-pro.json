@@ -5,8 +5,8 @@
   "slug": "nova-potenza-pro",
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/nova-potenza-pro/",
-  "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "preco_sugerido_brl": 60000,
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -70,5 +70,10 @@
   "imagem": {
     "arquivo": "oggi/nova-potenza-pro.webp",
     "fonte_url": "https://oggibikes.com.br/bike/nova-potenza-pro/"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://www.bikerspoint.com.br/bicicleta-oggi-e-bike-potenza-pro-xt-di2-com-suspensao-fox-e-pneus-maxxis-tamanho-l/"
+    }
+  ]
 }

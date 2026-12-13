@@ -29,7 +29,7 @@
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 20 Antonella Teen",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 1300,
   "quadro": {
     "aro": "20",
     "pneu_largura": null,

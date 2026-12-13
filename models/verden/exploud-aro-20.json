@@ -24,7 +24,7 @@
   ],
   "marca": "Verden",
   "modelo": "Exploud Aro 20",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 680,
   "quadro": {
     "aro": "20",
     "pneu_largura": null,

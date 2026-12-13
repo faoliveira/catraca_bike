@@ -28,7 +28,7 @@
   },
   "marca": "Athor",
   "modelo": "Athornauta",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 280,
   "quadro": {
     "aro": "12",
     "pneu_largura": null,

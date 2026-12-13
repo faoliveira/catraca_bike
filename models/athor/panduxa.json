@@ -24,7 +24,7 @@
   ],
   "marca": "Athor",
   "modelo": "Panduxa",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 240,
   "quadro": {
     "aro": "12",
     "pneu_largura": null,

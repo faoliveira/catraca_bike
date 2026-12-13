@@ -5,8 +5,8 @@
   "slug": "city",
   "categoria": "ebike",
   "url_fabricante": "https://duosbikes.com.br/about.html",
-  "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "preco_sugerido_brl": 5500,
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,

@@ -5,8 +5,8 @@
   "slug": "sport",
   "categoria": "ebike",
   "url_fabricante": "https://duosbikes.com.br/portfolio.html",
-  "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "preco_sugerido_brl": 3900,
+  "atualizado_em": "2026-12-13",
   "quadro": {
     "material": "Aço",
     "tamanhos": null,
@@ -56,5 +56,10 @@
   "imagem": {
     "arquivo": "duos/sport.webp",
     "fonte_url": "https://shopsustentavel.com/produto/bicicleta-eletrica-800w-48v-15ah-sport-prata"
-  }
+  },
+  "links_compra": [
+    {
+      "url": "https://shopsustentavel.com/produto/bicicleta-eletrica-800w-48v-15ah-sport-prata"
+    }
+  ]
 }

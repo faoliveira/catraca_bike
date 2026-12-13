@@ -29,7 +29,7 @@
   ],
   "marca": "Athor",
   "modelo": "Bliss 20",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 800,
   "quadro": {
     "aro": "20",
     "pneu_largura": null,

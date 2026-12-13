@@ -24,7 +24,7 @@
   ],
   "marca": "Verden",
   "modelo": "George Aro 12",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 220,
   "quadro": {
     "aro": "12",
     "pneu_largura": null,

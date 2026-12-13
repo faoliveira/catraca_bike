@@ -64,7 +64,7 @@
   ],
   "marca": "Nathor",
   "modelo": "Bicicleta Aro 16",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 1030,
   "quadro": {
     "aro": "16",
     "pneu_largura": null,

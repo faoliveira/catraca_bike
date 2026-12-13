@@ -34,7 +34,7 @@
   ],
   "marca": "Verden",
   "modelo": "Praiana Aro 29",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 1600,
   "quadro": {
     "aro": "29",
     "pneu_largura": null,

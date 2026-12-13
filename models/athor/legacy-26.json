@@ -15,11 +15,6 @@
       "acessado_em": "2026-11-10",
       "tipo": "fabricante",
       "url": "https://athorbikes.com.br/bicicleta/legacy-26/"
-    },
-    {
-      "url": "https://www.magazineluiza.com.br/bicicleta-athor-legacy-aro-26-18-marchas-freios-v-brake/p/fgegah969g/es/elbk/?seller_id=bendicasa",
-      "tipo": "loja",
-      "acessado_em": "2026-12-13"
     }
   ],
   "marca": "Athor",
@@ -40,10 +35,5 @@
   "imagem": {
     "arquivo": "athor/legacy-26.webp",
     "fonte_url": "https://athorbikes.com.br/bicicleta/legacy-26/"
-  },
-  "links_compra": [
-    {
-      "url": "https://www.magazineluiza.com.br/bicicleta-athor-legacy-aro-26-18-marchas-freios-v-brake/p/fgegah969g/es/elbk/?seller_id=bendicasa"
-    }
-  ]
+  }
 }

@@ -29,7 +29,7 @@
   ],
   "marca": "Athor",
   "modelo": "Brave 16",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 1070,
   "quadro": {
     "aro": "16",
     "pneu_largura": null,

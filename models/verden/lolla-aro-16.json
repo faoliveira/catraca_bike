@@ -29,7 +29,7 @@
   ],
   "marca": "Verden",
   "modelo": "Lolla Aro 16",
-  "preco_sugerido_brl": null,
+  "preco_sugerido_brl": 680,
   "quadro": {
     "aro": "16",
     "pneu_largura": null,
