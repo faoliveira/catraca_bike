@@ -38,5 +38,81 @@
   {
     "a": "specialized/turbo-vado-2-3-0-igh",
     "b": "specialized/turbo-tero-3-0"
+  },
+  {
+    "a": "oggi/big-wheel-7-0-2026",
+    "b": "oggi/nova-big-wheel-7-1-2026"
+  },
+  {
+    "a": "oggi/nova-big-wheel-7-1-2026",
+    "b": "oggi/big-wheel-7-2-boost-2026"
+  },
+  {
+    "a": "oggi/big-wheel-7-2-boost-2026",
+    "b": "oggi/nova-big-wheel-7-3-2026"
+  },
+  {
+    "a": "oggi/nova-big-wheel-7-3-2026",
+    "b": "oggi/big-wheel-7-4-2026"
+  },
+  {
+    "a": "oggi/big-wheel-7-4-2026",
+    "b": "oggi/big-wheel-7-6-2024"
+  },
+  {
+    "a": "oggi/big-wheel-7-6-2024",
+    "b": "oggi/agile-sport-2026"
+  },
+  {
+    "a": "oggi/hacker-sport",
+    "b": "oggi/hacker-hds"
+  },
+  {
+    "a": "caloi/elite-carbon-ht-sport-deore",
+    "b": "oggi/nova-big-wheel-7-3-2026"
+  },
+  {
+    "a": "caloi/explorer-pro-sl-my26",
+    "b": "oggi/big-wheel-7-2-boost-2026"
+  },
+  {
+    "a": "caloi/explorer-sport-2026",
+    "b": "oggi/big-wheel-7-0-2026"
+  },
+  {
+    "a": "caloi/explorer-comp-sl-2026",
+    "b": "caloi/explorer-sport-2026"
+  },
+  {
+    "a": "caloi/explorer-pro-sl-my26",
+    "b": "caloi/explorer-expert-sl-2026"
+  },
+  {
+    "a": "caloi/explorer-expert-sl-2026",
+    "b": "caloi/explorer-comp-sl-2026"
+  },
+  {
+    "a": "trek/marlin-5",
+    "b": "specialized/rockhopper-sport"
+  },
+  {
+    "a": "inow/v20-brake-pro",
+    "b": "inow/v40-pro"
+  },
+  {
+    "a": "streetgo/s12",
+    "b": "inow/v20-brake-pro"
+  },
+  {
+    "a": "laf/urban",
+    "b": "inow/v20-brake-pro"
+  },
+  {
+    "a": "rava/e-chopper-2026",
+    "b": "rava/e-chopper-pro"
+  },
+  {
+    "a": "likebike/u13pro",
+    "b": "likebike/u15"
   }
 ]
