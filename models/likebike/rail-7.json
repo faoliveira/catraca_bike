@@ -6,11 +6,11 @@
   "categoria": "ebike",
   "url_fabricante": "https://likebikebr.com/products/likebike-bicicleta-eletrica-urbana-rail-7",
   "preco_sugerido_brl": 11200,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-14",
   "quadro": {
     "material": null,
     "tamanhos": null,
-    "aro": "20",
+    "aro": "26",
     "pneu_largura": "4.0",
     "suspensao": "full",
     "curso_mm": null
@@ -46,7 +46,7 @@
     {
       "url": "https://likebike.bike/products/likebike-rail-7-ebike",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-14"
     }
   ],
   "links_compra": [
