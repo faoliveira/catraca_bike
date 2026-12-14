@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.engwebikesbrasil.com.br/produtos/engwe-e26-high-step-mountain-bike-eletrica-250w-com-suspensao-hidraulica-cor-azul-pre-venda-lancamento1/",
   "preco_sugerido_brl": 11000,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-14",
   "quadro": {
     "material": "Liga de alumínio",
     "tamanhos": null,
@@ -32,7 +32,8 @@
     "acelerador": true,
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": "cadencia",
-    "vel_max_kmh": 45,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": 45,
     "largura_cm": 69,
     "entre_eixos_cm": 120.4
   },
@@ -40,7 +41,7 @@
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-e26-high-step-mountain-bike-eletrica-250w-com-suspensao-hidraulica-cor-azul-pre-venda-lancamento1/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-14"
     }
   ],
   "links_compra": [

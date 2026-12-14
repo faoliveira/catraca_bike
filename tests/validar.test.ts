@@ -132,6 +132,20 @@ describe("modelos", () => {
     expect(problemas).toContainEqual({ arquivo: BIKE, campo: "slug", mensagem: expect.stringContaining("nome do arquivo") });
   });
 
+  test("a velocidade destravada precisa ser maior que a de fábrica", async () => {
+    const arquivo = "models/exemplo/exemplo-e-urbana.json";
+    const comVelocidades = (fabrica: number | null, destravada: number) =>
+      problemasCom((p) => editarJson(p, arquivo, (b) => Object.assign(b.ebike as object, { vel_max_kmh: fabrica, vel_destravada_kmh: destravada })));
+    expect(await comVelocidades(32, 45)).toEqual([]);
+    for (const [fabrica, destravada] of [[32, 32], [32, 25], [null, 45]] as const) {
+      expect(await comVelocidades(fabrica, destravada)).toContainEqual({
+        arquivo,
+        campo: "ebike.vel_destravada_kmh",
+        mensagem: expect.stringContaining("maior que vel_max_kmh"),
+      });
+    }
+  });
+
   test("marca na pasta errada", async () => {
     const problemas = await problemasCom((p) => editarJson(p, BIKE, (b) => (b.marca = "Outra Marca")));
     expect(problemas).toContainEqual({ arquivo: BIKE, campo: "marca", mensagem: expect.stringContaining("models/outramarca/") });

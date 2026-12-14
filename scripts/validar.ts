@@ -241,7 +241,7 @@ interface Bike {
   marca: string;
   slug: string;
   categoria: string;
-  ebike: unknown;
+  ebike: { vel_max_kmh: number | null; vel_destravada_kmh: number | null } | null;
   atualizado_em: string;
   fontes: Array<{ acessado_em: string }>;
   imagem?: { arquivo: string };
@@ -351,6 +351,10 @@ export async function validarCatalogo(raiz = RAIZ_PADRAO, opcoes: { hoje?: strin
     if ((bike.categoria === "ebike") !== (bike.ebike !== null)) {
       if (bike.ebike === null) anotar(arquivo, "ebike", 'categoria "ebike" exige o bloco ebike; use null só nos valores desconhecidos dentro dele');
       else anotar(arquivo, "categoria", 'o bloco ebike só vale para categoria "ebike"; ajuste a categoria ou troque o bloco por null');
+    }
+    const { vel_max_kmh: fabrica = null, vel_destravada_kmh: destravada = null } = bike.ebike ?? {};
+    if (destravada !== null && (fabrica === null || destravada <= fabrica)) {
+      anotar(arquivo, "ebike.vel_destravada_kmh", "precisa ser maior que vel_max_kmh, a velocidade de fábrica; se o fabricante não anuncia modo destravado, use null");
     }
     if (bike.atualizado_em > hoje) anotar(arquivo, "atualizado_em", `data no futuro (hoje é ${hoje})`);
     bike.fontes.forEach((fonte, i) => {

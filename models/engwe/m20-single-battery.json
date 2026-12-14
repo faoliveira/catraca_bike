@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.engwebikesbrasil.com.br/produtos/engwem20-bicicletaeletrica1/",
   "preco_sugerido_brl": 9880,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-14",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -32,7 +32,8 @@
     "acelerador": true,
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
-    "vel_max_kmh": 45,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": 115.2
   },
@@ -40,7 +41,7 @@
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/engwem20-bicicletaeletrica1/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-14"
     }
   ],
   "links_compra": [
