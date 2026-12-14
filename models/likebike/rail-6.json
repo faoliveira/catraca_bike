@@ -6,11 +6,11 @@
   "categoria": "ebike",
   "url_fabricante": "https://likebikebr.com/products/bicicleta-eletrica-commuter-rail-6-da-likebike-potencia-de-pico-2000w-bateria-48v-20ah",
   "preco_sugerido_brl": 11000,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-14",
   "quadro": {
     "material": null,
     "tamanhos": null,
-    "aro": "20",
+    "aro": "26",
     "pneu_largura": "4.0",
     "suspensao": "full",
     "curso_mm": null
@@ -42,6 +42,11 @@
       "url": "https://likebikebr.com/products/bicicleta-eletrica-commuter-rail-6-da-likebike-potencia-de-pico-2000w-bateria-48v-20ah",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://likebike.bike/products/likebike-rail6-ebike",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-14"
     }
   ],
   "links_compra": [
