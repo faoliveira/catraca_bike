@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.engwebikesbrasil.com.br/produtos/bicicleta-eletrica-engwe-ep-2-3-0-boost-500w/",
   "preco_sugerido_brl": 19130,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-14",
   "quadro": {
     "material": "Liga de magnésio",
     "tamanhos": null,
@@ -32,7 +32,8 @@
     "acelerador": true,
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": "torque",
-    "vel_max_kmh": 45,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": 110
   },
@@ -40,7 +41,7 @@
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/bicicleta-eletrica-engwe-ep-2-3-0-boost-500w/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-14"
     }
   ],
   "links_compra": [

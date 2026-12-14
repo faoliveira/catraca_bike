@@ -38,6 +38,7 @@
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "torque",
     "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
     "largura_cm": 74,
     "entre_eixos_cm": null
   },

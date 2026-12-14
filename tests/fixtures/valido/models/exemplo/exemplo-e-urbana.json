@@ -33,6 +33,7 @@
     "assistencia_so_com_pedal": true,
     "sensor_assistencia": "cadencia",
     "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null
   },

@@ -351,6 +351,18 @@
               ],
               "description": "Velocidade máxima com motor declarada pelo fabricante, em km/h: a maior entre acelerador e assistência. É a velocidade máxima de fabricação da Resolução Contran 996/2023. Se a fonte só der a velocidade da assistência numa bike com acelerador, use null."
             },
+            "vel_destravada_kmh": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Velocidade, em km/h, que o fabricante anuncia com o limitador de fábrica desligado, quando vende a bike limitada em vel_max_kmh (\"32 km/h padrão, 45 km/h destravada\"). Maior que vel_max_kmh. null quando o fabricante não anuncia modo destravado."
+            },
             "largura_cm": {
               "anyOf": [
                 {
@@ -385,6 +397,7 @@
             "assistencia_so_com_pedal",
             "sensor_assistencia",
             "vel_max_kmh",
+            "vel_destravada_kmh",
             "largura_cm",
             "entre_eixos_cm"
           ],

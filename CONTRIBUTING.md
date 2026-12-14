@@ -101,6 +101,7 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
   "assistencia_so_com_pedal": true,
   "sensor_assistencia": "cadencia",
   "vel_max_kmh": 25,
+  "vel_destravada_kmh": null,
   "largura_cm": null,
   "entre_eixos_cm": null
 }
@@ -111,7 +112,8 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 - A documentação oficial do fabricante do motor também serve de fonte para `acelerador` e `assistencia_so_com_pedal` quando diz que o sistema só assiste enquanto se pedala, ou que ele não tem acelerador e que a força do motor acompanha a força nos pedais (é o que a Shimano escreve sobre o EP6 e o EP8). Nesse caso, a bike recebe `acelerador: false` e `assistencia_so_com_pedal: true`, com essa página em `fontes` e `tipo` `"fabricante"`, a menos que a página da bike mostre um acelerador. O modo de assistência a pé, que move a bike até 6 km/h sem pedalar, não muda a resposta, porque o § 4º do art. 2º da resolução o permite na bicicleta elétrica. O recurso que segura a assistência por um instante depois da pedalada, como o Extended Boost da Bosch e o assist carry over da Shimano, também não muda. Sem essa documentação, vale o que a página da bike disser.
 - `sensor_assistencia` é `"torque"` quando a fonte diz que o sensor mede a força no pedal, e `"cadencia"` quando diz que ele só percebe o giro do pedal. "Sensor PAS" ou "pedal assistido" sem dizer qual é ficam `null`: os dois tipos se chamam PAS. Quando a página da bike nomeia o motor e não o sensor, vale a documentação do fabricante do motor (a Shimano e a Bosch dizem qual sensor cada sistema usa), com a página dele em `fontes`.
 - `bateria_removivel` é `true` quando a fonte diz que a bateria sai da bike para carregar, e `false` quando diz que ela é fixa. Bateria "integrada ao quadro" não basta para `false`: muitas integradas saem com chave.
-- `vel_max_kmh` é a velocidade máxima com motor declarada pelo fabricante: a maior entre acelerador e assistência, a velocidade máxima de fabricação da Resolução Contran 996/2023. Numa bike com acelerador, se a fonte só informar até onde vai a assistência, use `null`.
+- `vel_max_kmh` é a velocidade máxima com motor declarada pelo fabricante: a maior entre acelerador e assistência, a velocidade máxima de fabricação da Resolução Contran 996/2023. Numa bike com acelerador, se a fonte só informar até onde vai a assistência, use `null`. Se o fabricante vende a bike limitada e anuncia um modo destravado ("32 km/h padrão, 45 km/h destravada"), `vel_max_kmh` é a velocidade de fábrica e a outra vai em `vel_destravada_kmh`.
+- `vel_destravada_kmh` é a velocidade que o próprio fabricante anuncia com o limitador de fábrica desligado, sempre maior que `vel_max_kmh`. Relato de dono, loja ou vídeo ensinando a destravar não conta. Sem anúncio do fabricante, `null`.
 
 ## Regras editoriais
 
