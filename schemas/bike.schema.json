@@ -349,7 +349,7 @@
                   "type": "null"
                 }
               ],
-              "description": "Velocidade máxima com motor declarada pelo fabricante, em km/h: a maior entre acelerador e assistência. É a velocidade máxima de fabricação da Resolução Contran 996/2023. Se a fonte só der a velocidade da assistência numa bike com acelerador, use null."
+              "description": "Velocidade máxima com motor, no ajuste de fábrica, declarada pelo fabricante, em km/h: a maior entre acelerador e assistência. É a velocidade máxima de fabricação da Resolução Contran 996/2023. Se a fonte só der a velocidade da assistência numa bike com acelerador, use null."
             },
             "vel_destravada_kmh": {
               "anyOf": [
