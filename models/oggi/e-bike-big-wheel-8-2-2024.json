@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-2-2024/",
   "preco_sugerido_brl": 15730,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio 6061 T6",
     "tamanhos": [
@@ -31,12 +31,12 @@
     "potencia_w": 250,
     "torque_nm": 110,
     "bateria_wh": 504,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
-    "vel_max_kmh": null,
+    "vel_max_kmh": 32,
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -55,12 +55,17 @@
     {
       "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-29-bw-82-10v-prata-9083799-oggi/p",
       "tipo": "loja",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-15"
     },
     {
       "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-eletrica-bw-8-2-cues-10v-prata-preto/p/ch46k841k5/es/elbk/?seller_id=bikeon",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5085960708-bicicleta-eletrica-oggi-82-e-bike-big-wheel-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

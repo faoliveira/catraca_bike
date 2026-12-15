@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
   "preco_sugerido_brl": 21900,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -33,7 +33,7 @@
     "bateria_wh": 840,
     "bateria_removivel": true,
     "autonomia_declarada_km": null,
-    "acelerador": null,
+    "acelerador": false,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
     "vel_max_kmh": null,
@@ -61,6 +61,11 @@
       "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-8-4-t-130-eagle-70-12v-vermelho-preto-2027/p/jge57j4632/es/elbk/",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://dhbrasil.com.br/oggi-big-wheel/",
+      "tipo": "review",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

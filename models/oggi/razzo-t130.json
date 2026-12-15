@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/razzo-t130/",
   "preco_sugerido_brl": 30740,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -38,7 +38,7 @@
     "sensor_assistencia": null,
     "vel_max_kmh": 45,
     "vel_destravada_kmh": null,
-    "largura_cm": null,
+    "largura_cm": 78,
     "entre_eixos_cm": null
   },
   "fontes": [
@@ -66,6 +66,11 @@
       "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-29-130-11v-razzo-prata-9077583-oggi/p",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.bikepointsc.com.br/bicicleta-eletrica-oggi-razzo-t-130-cues-32-km-h/p/cb-807004",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://duosbikes.com.br/about.html",
   "preco_sugerido_brl": 6490,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -23,7 +23,7 @@
     "carga_max_kg": 100
   },
   "ebike": {
-    "motor_tipo": null,
+    "motor_tipo": "Motor traseiro 350 W com rolamento selado",
     "potencia_w": 350,
     "torque_nm": null,
     "bateria_wh": 374.4,
@@ -52,6 +52,11 @@
       "url": "https://www.rihappy.com.br/bicicleta-eletrica---aro-29---duos-rider---350w-lithium---duos-bikes-1002655715/p",
       "tipo": "loja",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-ebike-duos-rider-aro-29-motor-de-350w/up/MLBU2195419623",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "links_compra": [

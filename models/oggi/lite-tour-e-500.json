@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/lite-tour-e-500/",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio 6061 T6",
     "tamanhos": [
@@ -31,14 +31,14 @@
     "potencia_w": 250,
     "torque_nm": 40,
     "bateria_wh": 280,
-    "bateria_removivel": null,
+    "bateria_removivel": false,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": "torque",
     "vel_max_kmh": null,
     "vel_destravada_kmh": null,
-    "largura_cm": null,
+    "largura_cm": 68,
     "entre_eixos_cm": 102.5
   },
   "fontes": [
@@ -51,6 +51,16 @@
       "url": "https://oggibikes.com.br/modelos-eletricas/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://mtbbrasilia.com.br/2020/08/10/review-e-bike-oggi-lite-tour-e-500/",
+      "tipo": "review",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://www.bikeparavoce.com.br/bicicleta-oggi-eletrica-lite-tour-e-500-verde",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

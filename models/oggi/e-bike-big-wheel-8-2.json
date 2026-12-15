@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-2/",
   "preco_sugerido_brl": 16330,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -33,12 +33,12 @@
     "bateria_wh": 504,
     "bateria_removivel": true,
     "autonomia_declarada_km": null,
-    "acelerador": null,
+    "acelerador": false,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
     "vel_max_kmh": 45,
     "vel_destravada_kmh": null,
-    "largura_cm": null,
+    "largura_cm": 73,
     "entre_eixos_cm": null
   },
   "fontes": [
@@ -66,6 +66,16 @@
       "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-eletrica-bw-8-2-cues-10v-prata-preto/p/ch46k841k5/es/elbk/?seller_id=bikeon",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-oggi-big-wheel-82-aro-29-com-motor-250w/p/MLB79199259",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/MLB-5517848310-bicicleta-eletrica-29-oggi-82-2025-motor-t-110-45kmh-agua-m-17-_JM",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "links_compra": [

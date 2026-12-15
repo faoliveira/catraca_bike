@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://audaxbike.com/bike/254/velora-eletric-2027",
   "preco_sugerido_brl": null,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -30,9 +30,9 @@
     "potencia_w": 250,
     "torque_nm": 70,
     "bateria_wh": 374.4,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 45,
-    "acelerador": null,
+    "acelerador": false,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": "torque",
     "vel_max_kmh": 25,
@@ -45,6 +45,16 @@
       "url": "https://audaxbike.com/bike/254/velora-eletric-2027",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-audax-velora-eletric-azul/up/MLBU6169855816",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-audax-velora-eletric-azul/up/MLBU6169866614",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

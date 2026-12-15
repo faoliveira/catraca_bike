@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-2-2023/",
   "preco_sugerido_brl": 15730,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio 6061 T6",
     "tamanhos": [
@@ -36,7 +36,7 @@
     "acelerador": null,
     "assistencia_so_com_pedal": null,
     "sensor_assistencia": null,
-    "vel_max_kmh": null,
+    "vel_max_kmh": 25,
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null
@@ -56,6 +56,11 @@
       "url": "https://www.magazineluiza.com.br/bicicleta-aro-29-oggi-eletrica-bw-8-2-cues-10v-prata-preto/p/ch46k841k5/es/elbk/?seller_id=bikeon",
       "tipo": "loja",
       "acessado_em": "2026-12-13"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/bicicleta-ebike-oggi-82-2023-mais-forte-da-categoria-tam-m/up/MLBU2365022436",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

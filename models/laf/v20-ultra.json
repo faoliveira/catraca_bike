@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.lafbrasil.com.br/bikes/v20-ultra",
   "preco_sugerido_brl": 6740,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": null,
     "tamanhos": null,
@@ -27,10 +27,10 @@
     "potencia_w": 1000,
     "torque_nm": null,
     "bateria_wh": 720,
-    "bateria_removivel": null,
+    "bateria_removivel": true,
     "autonomia_declarada_km": 60,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "vel_destravada_kmh": null,
@@ -46,7 +46,12 @@
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-bike-eletrica-v20-ultra-1000w-48kmh-autopropelido/up/MLBU6243187632",
       "tipo": "loja",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://meo.bio/gobikepatosdeminas/shop/produto/bicicleta-eletrica-laf-v20-ultra/p/MEO2J5Y8355XA",
+      "tipo": "loja",
+      "acessado_em": "2026-12-15"
     }
   ],
   "links_compra": [
