@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.soulcycles.com.br/e-spry-sport-sram--apex-1x11-11-42t/p",
   "preco_sugerido_brl": 30000,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Carbono",
     "tamanhos": [
@@ -30,13 +30,13 @@
   },
   "ebike": {
     "motor_tipo": "MAHLE (cubo traseiro)",
-    "potencia_w": null,
+    "potencia_w": 250,
     "torque_nm": 40,
     "bateria_wh": 250,
-    "bateria_removivel": null,
+    "bateria_removivel": false,
     "autonomia_declarada_km": 100,
     "acelerador": null,
-    "assistencia_so_com_pedal": null,
+    "assistencia_so_com_pedal": true,
     "sensor_assistencia": null,
     "vel_max_kmh": 25,
     "vel_destravada_kmh": null,
@@ -53,6 +53,21 @@
       "url": "https://prevenda.soulcycles.com.br/e-spry",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://mahle-smartbike.com/x35/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://mahle-smartbike.com/user%20manuals/faqs/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://mahle-smartbike.com/user%20manuals/x35-use-and-operation/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-15"
     }
   ],
   "imagem": {

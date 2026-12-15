@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.ebikeella.com.br/products/ella-ride",
   "preco_sugerido_brl": 12990,
-  "atualizado_em": "2026-11-11",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -31,7 +31,7 @@
     "autonomia_declarada_km": 80,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
-    "sensor_assistencia": null,
+    "sensor_assistencia": "cadencia",
     "vel_max_kmh": null,
     "vel_destravada_kmh": null,
     "largura_cm": 66,
@@ -41,7 +41,7 @@
     {
       "url": "https://www.ebikeella.com.br/products/ella-ride",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-15"
     },
     {
       "url": "https://www.ebikeella.com.br/pages/ella-ride",

@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/",
   "preco_sugerido_brl": 6080,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-15",
   "quadro": {
     "material": null,
     "tamanhos": null,
@@ -29,9 +29,9 @@
     "bateria_wh": 480,
     "bateria_removivel": true,
     "autonomia_declarada_km": 42,
-    "acelerador": null,
-    "assistencia_so_com_pedal": null,
-    "sensor_assistencia": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": "cadencia",
     "vel_max_kmh": 25,
     "vel_destravada_kmh": null,
     "largura_cm": 52,
@@ -42,6 +42,16 @@
       "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://us.engwe.com/products/engwe-t14-350w-miniebike",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-15"
+    },
+    {
+      "url": "https://engwe.eu/which-electric-bike-pedal-assist-sensor-cadence-or-torque/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-15"
     }
   ],
   "links_compra": [
