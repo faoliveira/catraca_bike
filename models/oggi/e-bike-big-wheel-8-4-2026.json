@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
   "preco_sugerido_brl": 21900,
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -43,11 +43,6 @@
   },
   "fontes": [
     {
-      "url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4-2026/",
-      "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
-    },
-    {
       "url": "https://oggibikes.com.br/modelos-eletricas/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
@@ -55,7 +50,7 @@
     {
       "url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     }
   ],
   "imagem": {

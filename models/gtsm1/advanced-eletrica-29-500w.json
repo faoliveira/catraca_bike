@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah",
   "preco_sugerido_brl": 6100,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Alumínio 6061",
     "tamanhos": [
@@ -24,7 +24,7 @@
     "velocidades": 21,
     "tipo_freio": "Disco mecânico",
     "peso_kg": 22.2,
-    "carga_max_kg": null
+    "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Cubo traseiro",
@@ -45,7 +45,7 @@
     {
       "url": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     }
   ],
   "links_compra": [
