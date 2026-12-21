@@ -1,0 +1,51 @@
+{
+  "marca": "Aima",
+  "modelo": "Santa Monica",
+  "ano": null,
+  "slug": "santa-monica",
+  "categoria": "ebike",
+  "url_fabricante": "https://aimabrasil.com.br/modelos/santa-monica/",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "27.5",
+    "pneu_largura": "2.6",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 180
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 750,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 96,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": 68.5,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://aimabrasil.com.br/modelos/santa-monica/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "aima/santa-monica.webp",
+    "fonte_url": "https://aimabrasil.com.br/modelos/santa-monica/"
+  }
+}

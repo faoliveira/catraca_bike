@@ -1,0 +1,51 @@
+{
+  "marca": "Dream Bike",
+  "modelo": "Long Tail 350W",
+  "ano": null,
+  "slug": "long-tail-eletrica-350w-com-bau",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.dreambike.com.br/produtos/carga/bicicleta-de-carga-long-tail",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "Mecânico",
+    "peso_kg": 23.3,
+    "carga_max_kg": 90
+  },
+  "ebike": {
+    "motor_tipo": "Traseiro",
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": null,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": 60,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.dreambike.com.br/produtos/carga/bicicleta-de-carga-long-tail",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "dreambike/long-tail-eletrica-350w-com-bau.webp",
+    "fonte_url": "https://www.dreambike.com.br/produtos/carga/bicicleta-de-carga-long-tail"
+  }
+}

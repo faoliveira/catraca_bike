@@ -1,0 +1,51 @@
+{
+  "marca": "Caloi",
+  "modelo": "E-Vibe Elite FS Pro MY24",
+  "ano": 2024,
+  "slug": "e-vibe-elite-fs-pro-my24",
+  "categoria": "ebike",
+  "url_fabricante": null,
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio liga 6061",
+    "tamanhos": [
+      "P",
+      "M",
+      "G"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.35",
+    "suspensao": "full",
+    "curso_mm": 140
+  },
+  "componentes": {
+    "grupo": "Shimano SLX 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico Shimano M7100, rotor 203 mm",
+    "peso_kg": 25,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Central Shimano Steps EP600",
+    "potencia_w": 250,
+    "torque_nm": 85,
+    "bateria_wh": 504,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 70,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://web.archive.org/web/20240714071628/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/2-%20E-VIBE%20MOUNTAIN%20BIKE/E-vibe%20Elite%20FS%20Pro%202021/Ficha%20t%C3%A9cnica_%20E-vibe%20Elite%20FS%20PRO_MY21%20&%20MY24.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ]
+}

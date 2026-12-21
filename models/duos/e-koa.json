@@ -1,0 +1,56 @@
+{
+  "marca": "Duos",
+  "modelo": "E-KOA",
+  "ano": null,
+  "slug": "e-koa",
+  "categoria": "ebike",
+  "url_fabricante": "https://duosemobi.com.br/produto/e-koa/",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": null,
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco hidráulico dianteiro e traseiro",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 750,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 40,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": 70,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://duosemobi.com.br/produto/e-koa/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://duosemobi.com.br/wp-content/uploads/2026/02/MANUAL-E-KOA3.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "duos/e-koa.webp",
+    "fonte_url": "https://duosemobi.com.br/produto/e-koa/"
+  }
+}

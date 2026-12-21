@@ -1,0 +1,51 @@
+{
+  "marca": "Bikemoto",
+  "modelo": "Chopper 500W",
+  "ano": null,
+  "slug": "chopper-eletrica-500w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.bikemoto.net/bicicleta-chopper-eletrica-500w-bateria-de-lithium-2026/prod-1859524/",
+  "preco_sugerido_brl": 8500,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": null,
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": null,
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 50,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.bikemoto.net/bicicleta-chopper-eletrica-500w-bateria-de-lithium-2026/prod-1859524/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "bikemoto/chopper-eletrica-500w.webp",
+    "fonte_url": "https://www.bikemoto.net/bicicleta-chopper-eletrica-500w-bateria-de-lithium-2026/prod-1859524/"
+  }
+}

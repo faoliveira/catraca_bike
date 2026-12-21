@@ -1,0 +1,61 @@
+{
+  "marca": "Skape",
+  "modelo": "S2 20Ah",
+  "ano": null,
+  "slug": "s2-20ah",
+  "categoria": "ebike",
+  "url_fabricante": "https://skape.com.br/produto/s2s2/bicicleta-eletrica-dobravel-skape-s2-500w-48v-20ah",
+  "preco_sugerido_brl": 12990,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "2.4",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 26,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Traseiro",
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 960,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 120,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": "cadencia",
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://skape.com.br/produto/s2s2/bicicleta-eletrica-dobravel-skape-s2-500w-48v-20ah",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://skape.com.br/produto/s2s2/bicicleta-eletrica-dobravel-skape-s2-20ah-500w-48v",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "skape/s2-20ah.webp",
+    "fonte_url": "https://skape.com.br/produto/s2s2/bicicleta-eletrica-dobravel-skape-s2-500w-48v-20ah"
+  },
+  "links_compra": [
+    {
+      "url": "https://skape.com.br/produto/s2s2/bicicleta-eletrica-dobravel-skape-s2-500w-48v-20ah"
+    }
+  ]
+}

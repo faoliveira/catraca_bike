@@ -1,0 +1,56 @@
+{
+  "marca": "Biobike",
+  "modelo": "Classic",
+  "ano": null,
+  "slug": "classic",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.biobike.com.br/bicicletas-eletricas/bicicleta-eletrica-biobike-classic-aro-26",
+  "preco_sugerido_brl": 9900,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": "1.95",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 6 marchas",
+    "velocidades": 6,
+    "tipo_freio": "Disco dianteiro e tambor traseiro",
+    "peso_kg": 28,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 35,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.biobike.com.br/bicicletas-eletricas/bicicleta-eletrica-biobike-classic-aro-26",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "biobike/classic.webp",
+    "fonte_url": "https://www.biobike.com.br/bicicletas-eletricas/bicicleta-eletrica-biobike-classic-aro-26"
+  },
+  "links_compra": [
+    {
+      "url": "https://www.biobike.com.br/bicicletas-eletricas/bicicleta-eletrica-biobike-classic-aro-26"
+    }
+  ]
+}

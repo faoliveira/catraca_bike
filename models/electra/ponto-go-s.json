@@ -1,0 +1,51 @@
+{
+  "marca": "Electra",
+  "modelo": "Ponto Go! S",
+  "ano": null,
+  "slug": "ponto-go-s",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-electra/e-bikes-electra/e-bikes-para-recrea%C3%A7%C3%A3o/ponto-go/f/EF275/",
+  "preco_sugerido_brl": 20990,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "microSHIFT Mezzo 8 velocidades",
+    "velocidades": 8,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 36.29,
+    "carga_max_kg": 163
+  },
+  "ebike": {
+    "motor_tipo": "Cubo",
+    "potencia_w": 750,
+    "torque_nm": 60,
+    "bateria_wh": 625,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 96,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": 120.2
+  },
+  "fontes": [
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-electra/e-bikes-electra/e-bikes-para-recrea%C3%A7%C3%A3o/ponto-go/f/EF275/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "electra/ponto-go-s.webp",
+    "fonte_url": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-electra/e-bikes-electra/e-bikes-para-recrea%C3%A7%C3%A3o/ponto-go/f/EF275/"
+  }
+}

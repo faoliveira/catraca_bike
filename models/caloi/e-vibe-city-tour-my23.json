@@ -1,0 +1,50 @@
+{
+  "marca": "Caloi",
+  "modelo": "E-Vibe City Tour MY23",
+  "ano": 2023,
+  "slug": "e-vibe-city-tour-my23",
+  "categoria": "ebike",
+  "url_fabricante": null,
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "P",
+      "G"
+    ],
+    "aro": "700c",
+    "pneu_largura": "42mm",
+    "suspensao": "hardtail",
+    "curso_mm": 63
+  },
+  "componentes": {
+    "grupo": "Shimano Altus",
+    "velocidades": null,
+    "tipo_freio": "Disco hidráulico Shimano, rotores 160 mm",
+    "peso_kg": null,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro Bafang",
+    "potencia_w": 250,
+    "torque_nm": 35,
+    "bateria_wh": 417.6,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 50,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://web.archive.org/web/20240330232654/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/1%20-%20SUBCATEGORIA%20E-VIBE%20URBANA/E-vibe%20city%20tour%202023/Ficha%20t%C3%A9cnica_E-Vibe%20City%20Tour_MY23.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ]
+}

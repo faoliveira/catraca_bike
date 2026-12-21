@@ -1,0 +1,51 @@
+{
+  "marca": "dEbike",
+  "modelo": "Dynamo",
+  "ano": null,
+  "slug": "dynamo",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.d-ebike.com/dynamo",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": null,
+    "pneu_largura": null,
+    "suspensao": null,
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Disco",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 921.6,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 100,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 35,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.d-ebike.com/dynamo",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "debike/dynamo.webp",
+    "fonte_url": "https://www.d-ebike.com/dynamo"
+  }
+}

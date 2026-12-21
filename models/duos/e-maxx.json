@@ -1,0 +1,56 @@
+{
+  "marca": "Duos",
+  "modelo": "E-MAXX",
+  "ano": null,
+  "slug": "e-maxx",
+  "categoria": "ebike",
+  "url_fabricante": "https://duosemobi.com.br/produto/duos-e-maxx/",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "24",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Tambor dianteiro e traseiro",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Motor traseiro",
+    "potencia_w": 800,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 35,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://duosemobi.com.br/produto/duos-e-maxx/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://duosemobi.com.br/wp-content/uploads/2026/03/MANUAL-E-MAXX.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "duos/e-maxx.webp",
+    "fonte_url": "https://duosemobi.com.br/produto/duos-e-maxx/"
+  }
+}

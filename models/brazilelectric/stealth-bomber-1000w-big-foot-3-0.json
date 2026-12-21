@@ -1,0 +1,49 @@
+{
+  "marca": "Brazil Electric",
+  "modelo": "Stealth BOMBER 1000W Big Foot 3.0",
+  "ano": null,
+  "slug": "stealth-bomber-1000w-big-foot-3-0",
+  "categoria": "ebike",
+  "url_fabricante": "https://brazilelectric.com.br/bicicleta-eletrica-modelos-stealth-bomber-1",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "19"
+    ],
+    "aro": null,
+    "pneu_largura": "3.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco dianteiro e tambor traseiro",
+    "peso_kg": null,
+    "carga_max_kg": 110
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 30,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 50,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://brazilelectric.com.br/bicicleta-eletrica-modelos-stealth-bomber-1",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ]
+}

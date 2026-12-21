@@ -1,0 +1,51 @@
+{
+  "marca": "Cicloarte",
+  "modelo": "V8 Pro",
+  "ano": null,
+  "slug": "v8-pro-1000w-aro-20",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.cicloarte.com.br/mobilidade/bicicleta-eletrica-cicloarte-1000w-2-lugares-v8-pro",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": null,
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Hidráulico",
+    "peso_kg": 34,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 768,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.cicloarte.com.br/mobilidade/bicicleta-eletrica-cicloarte-1000w-2-lugares-v8-pro",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "cicloarte/v8-pro-1000w-aro-20.webp",
+    "fonte_url": "https://www.cicloarte.com.br/mobilidade/bicicleta-eletrica-cicloarte-1000w-2-lugares-v8-pro"
+  }
+}

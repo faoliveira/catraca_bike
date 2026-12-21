@@ -1,0 +1,55 @@
+{
+  "marca": "TecBike",
+  "modelo": "TecFalcon Alivio 500W",
+  "ano": null,
+  "slug": "tecfalcon-alivio-500w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.tecbike.com.br/bicicleta-eletrica-500-wats-aro-29-al-bat-litio-tec-falcon",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "17",
+      "19",
+      "21"
+    ],
+    "aro": "29",
+    "suspensao": "hardtail",
+    "curso_mm": null,
+    "pneu_largura": "2.0"
+  },
+  "componentes": {
+    "grupo": "Shimano Alivio",
+    "velocidades": 27,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 48,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.tecbike.com.br/bicicleta-eletrica-500-wats-aro-29-al-bat-litio-tec-falcon",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "tecbike/tecfalcon-alivio-500w.webp",
+    "fonte_url": "https://www.tecbike.com.br/bicicleta-eletrica-500-wats-aro-29-al-bat-litio-tec-falcon"
+  }
+}

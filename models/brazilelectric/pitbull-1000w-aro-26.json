@@ -1,0 +1,53 @@
+{
+  "marca": "Brazil Electric",
+  "modelo": "PitBull 1000W Aro 26",
+  "ano": null,
+  "slug": "pitbull-1000w-aro-26",
+  "categoria": "ebike",
+  "url_fabricante": "https://brazilelectric.com.br/bicicletaeletricapitbull1000w",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "19"
+    ],
+    "aro": "26",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 3,
+    "tipo_freio": "Disco",
+    "peso_kg": null,
+    "carga_max_kg": 110
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 30,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 50,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://brazilelectric.com.br/bicicletaeletricapitbull1000w",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "brazilelectric/pitbull-1000w-aro-26.webp",
+    "fonte_url": "https://brazilelectric.com.br/bicicletaeletricapitbull1000w"
+  }
+}

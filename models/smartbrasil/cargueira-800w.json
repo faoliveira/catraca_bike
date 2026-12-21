@@ -1,0 +1,56 @@
+{
+  "marca": "Smart Brasil",
+  "modelo": "Cargueira 800W",
+  "ano": null,
+  "slug": "cargueira-800w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.smartbrasileletricos.com.br/bikes-eletricas/cargueira-eletrica-smart-brasil-800-wats",
+  "preco_sugerido_brl": 6800,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": null,
+    "suspensao": null,
+    "curso_mm": null,
+    "pneu_largura": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco dianteiro e tambor traseiro",
+    "peso_kg": null,
+    "carga_max_kg": 160
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 800,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 30,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.smartbrasileletricos.com.br/bikes-eletricas/cargueira-eletrica-smart-brasil-800-wats",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "smartbrasil/cargueira-800w.webp",
+    "fonte_url": "https://www.smartbrasileletricos.com.br/bikes-eletricas/cargueira-eletrica-smart-brasil-800-wats"
+  },
+  "links_compra": [
+    {
+      "url": "https://www.smartbrasileletricos.com.br/bikes-eletricas/cargueira-eletrica-smart-brasil-800-wats"
+    }
+  ]
+}

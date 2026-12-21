@@ -1,0 +1,58 @@
+{
+  "marca": "Btwin",
+  "modelo": "E-100 Aro 700",
+  "ano": null,
+  "slug": "e-100-aro-700",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.decathlon.com.br/bicicleta-eletrica-aro-700-e-100-preta-8635822-btwin/p",
+  "preco_sugerido_brl": 9000,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "16\""
+    ],
+    "aro": "700c",
+    "pneu_largura": null,
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "microSHIFT 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 21.2,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 350,
+    "torque_nm": 40,
+    "bateria_wh": 374.4,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-700-e-100-preta-8635822-btwin/p",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "btwin/e-100-aro-700.webp",
+    "fonte_url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-700-e-100-preta-8635822-btwin/p"
+  },
+  "links_compra": [
+    {
+      "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-700-e-100-preta-8635822-btwin/p"
+    }
+  ]
+}

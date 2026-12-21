@@ -1,0 +1,56 @@
+{
+  "marca": "Bikelete",
+  "modelo": "V8 1000W",
+  "ano": null,
+  "slug": "v8-1000w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.bikelete.com.br/produtos/bicicleta-eletrica-bikelete-v8-1000w-48v-preto-50km-h-litio/",
+  "preco_sugerido_brl": 9500,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço cromo-molibdênio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 50,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.bikelete.com.br/produtos/bicicleta-eletrica-bikelete-v8-1000w-48v-preto-50km-h-litio/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "bikelete/v8-1000w.webp",
+    "fonte_url": "https://www.bikelete.com.br/produtos/bicicleta-eletrica-bikelete-v8-1000w-48v-preto-50km-h-litio/"
+  },
+  "links_compra": [
+    {
+      "url": "https://www.bikelete.com.br/produtos/bicicleta-eletrica-bikelete-v8-1000w-48v-preto-50km-h-litio/"
+    }
+  ]
+}

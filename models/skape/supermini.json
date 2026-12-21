@@ -1,0 +1,51 @@
+{
+  "marca": "Skape",
+  "modelo": "SuperMini",
+  "ano": null,
+  "slug": "supermini",
+  "categoria": "ebike",
+  "url_fabricante": "https://skape.com.br/produto/supermini/bicicleta-eletrica-supermini-skape-36v-14-ah",
+  "preco_sugerido_brl": 9490,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio 6061",
+    "tamanhos": null,
+    "aro": "18",
+    "pneu_largura": "2.4",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Sensah MX4",
+    "velocidades": 4,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 22.8,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 504,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 70,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://skape.com.br/produto/supermini/bicicleta-eletrica-supermini-skape-36v-14-ah",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "skape/supermini.webp",
+    "fonte_url": "https://skape.com.br/produto/supermini/bicicleta-eletrica-supermini-skape-36v-14-ah"
+  }
+}

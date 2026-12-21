@@ -1,0 +1,73 @@
+{
+  "marca": "Specialized",
+  "modelo": "Turbo Levo 4 Alloy",
+  "ano": null,
+  "slug": "turbo-levo-4-alloy",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.specialized.com/br/pt/turbo-levo-4-alloy/p/4278660",
+  "preco_sugerido_brl": 49990,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio M5",
+    "tamanhos": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "aro": "27.5/29",
+    "pneu_largura": "2.4",
+    "suspensao": "full",
+    "curso_mm": 160
+  },
+  "componentes": {
+    "grupo": "SRAM Eagle 70 Transmission 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico SRAM DB8 Stealth, rotores 220/200 mm",
+    "peso_kg": 26.08,
+    "carga_max_kg": 136
+  },
+  "ebike": {
+    "motor_tipo": "Specialized 3.1 Motor",
+    "potencia_w": 250,
+    "torque_nm": 105,
+    "bateria_wh": 840,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.specialized.com/br/pt/turbo-levo-4-alloy/p/4278660",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://support.specialized.com/kb/sp_en-us/content/ECV3-9757/Turbo-Levo-4-Motors",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://media.specialized.com/support/collateral/LEVO_G4_USER_MANUAL_PORTUGUESE.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.specialized.com/br/pt/electric-bikes",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "specialized/turbo-levo-4-alloy.webp",
+    "fonte_url": "https://www.specialized.com/br/pt/turbo-levo-4-alloy/p/4278660"
+  }
+}

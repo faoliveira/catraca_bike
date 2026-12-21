@@ -1,0 +1,55 @@
+{
+  "marca": "Caloi",
+  "modelo": "E-Vibe Elite MY21",
+  "ano": 2021,
+  "slug": "e-vibe-elite-my21",
+  "categoria": "ebike",
+  "url_fabricante": null,
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio liga 6061",
+    "tamanhos": [
+      "P",
+      "M",
+      "G"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.25",
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": "Shimano Deore 1x10",
+    "velocidades": 10,
+    "tipo_freio": "Hidráulico",
+    "peso_kg": 18,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Central Shimano Steps E6100",
+    "potencia_w": 250,
+    "torque_nm": 60,
+    "bateria_wh": 504,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": null,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://web.archive.org/web/20240717035313/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/2-%20E-VIBE%20MOUNTAIN%20BIKE/E-vibe%20Elite%202021/Ficha%20t%C3%A9cnica%20-%20E-Vibe%20Elite_MY21.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "caloi/e-vibe-elite-my21.webp",
+    "fonte_url": "https://caloi.com/e-vibe-elite-lateral/"
+  }
+}

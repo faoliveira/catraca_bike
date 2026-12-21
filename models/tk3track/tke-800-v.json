@@ -1,0 +1,51 @@
+{
+  "marca": "TK3 Track",
+  "modelo": "TKE-800 V",
+  "ano": null,
+  "slug": "tke-800-v",
+  "categoria": "ebike",
+  "url_fabricante": "https://tk3track.com.br/produtos/tke-800v-m/",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4.0",
+    "suspensao": null,
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "Disco",
+    "peso_kg": 43,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": "Roda integrada",
+    "potencia_w": 800,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 45,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://tk3track.com.br/produtos/tke-800v-m/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "tk3track/tke-800-v.webp",
+    "fonte_url": "https://tk3track.com.br/produtos/tke-800v-m/"
+  }
+}

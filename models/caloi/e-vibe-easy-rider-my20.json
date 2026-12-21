@@ -1,0 +1,53 @@
+{
+  "marca": "Caloi",
+  "modelo": "E-Vibe Easy Rider MY20",
+  "ano": 2020,
+  "slug": "e-vibe-easy-rider-my20",
+  "categoria": "ebike",
+  "url_fabricante": null,
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio liga 6061",
+    "tamanhos": [
+      "M"
+    ],
+    "aro": "27.5",
+    "pneu_largura": "2.25",
+    "suspensao": "rigida",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 velocidades",
+    "velocidades": 7,
+    "tipo_freio": "Hidráulico",
+    "peso_kg": null,
+    "carga_max_kg": 100
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro Etrotek",
+    "potencia_w": 350,
+    "torque_nm": 40,
+    "bateria_wh": 374.4,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 60,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://web.archive.org/web/20240801152452/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/1%20-%20SUBCATEGORIA%20E-VIBE%20URBANA/E-vibe%20Easy%20Rider/Ficha%20t%C3%A9cnica%20-%20E-Vibe%20Easy%20Rider_MY20.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "caloi/e-vibe-easy-rider-my20.webp",
+    "fonte_url": "https://caloi.com/evibe-easy-rider-ls2/"
+  }
+}

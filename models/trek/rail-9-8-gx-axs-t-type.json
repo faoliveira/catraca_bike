@@ -1,0 +1,61 @@
+{
+  "marca": "Trek",
+  "modelo": "Rail+ 9.8 GX AXS T-Type 5ª Geração",
+  "ano": null,
+  "slug": "rail-9-8-gx-axs-t-type",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/rail/f/F344/rail%252b-9-8-gx-axs-t-type-5%25c2%25aa-gera%25c3%25a7%25c3%25a3o/48455/",
+  "preco_sugerido_brl": 71100,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Carbono OCLV Mountain",
+    "tamanhos": null,
+    "aro": "27.5/29",
+    "pneu_largura": "2.50",
+    "suspensao": "full",
+    "curso_mm": 160
+  },
+  "componentes": {
+    "grupo": "SRAM GX Eagle AXS T-Type 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico SRAM Maven Bronze de 4 pistões, rotores 220/200 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": "Bosch Performance Line CX",
+    "potencia_w": 250,
+    "torque_nm": 120,
+    "bateria_wh": 800,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/rail/f/F344/rail%252b-9-8-gx-axs-t-type-5%25c2%25aa-gera%25c3%25a7%25c3%25a3o/48455/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/rail-plus-high-powered-emtb/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "trek/rail-9-8-gx-axs-t-type.webp",
+    "fonte_url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/rail/f/F344/rail%252b-9-8-gx-axs-t-type-5%25c2%25aa-gera%25c3%25a7%25c3%25a3o/48455/"
+  }
+}
