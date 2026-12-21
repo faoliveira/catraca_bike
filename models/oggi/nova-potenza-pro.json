@@ -61,20 +61,10 @@
       "url": "https://si.shimano.com/en/pdfs/um/7K70A/UM-7K70A-002-ENG.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://www.bikerspoint.com.br/bicicleta-oggi-e-bike-potenza-pro-xt-di2-com-suspensao-fox-e-pneus-maxxis-tamanho-l/",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
     "arquivo": "oggi/nova-potenza-pro.webp",
     "fonte_url": "https://oggibikes.com.br/bike/nova-potenza-pro/"
-  },
-  "links_compra": [
-    {
-      "url": "https://www.bikerspoint.com.br/bicicleta-oggi-e-bike-potenza-pro-xt-di2-com-suspensao-fox-e-pneus-maxxis-tamanho-l/"
-    }
-  ]
+  }
 }
