@@ -42,25 +42,10 @@
       "url": "https://duosbikes.com.br/portfolio.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://www.madeiramadeira.com.br/bicicleta-eletrica-800w-lithium-sport-prata-duos-bike-4441710.html",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://shopsustentavel.com/produto/bicicleta-eletrica-800w-48v-15ah-sport-prata",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
     }
   ],
   "imagem": {
     "arquivo": "duos/sport.webp",
     "fonte_url": "https://shopsustentavel.com/produto/bicicleta-eletrica-800w-48v-15ah-sport-prata"
-  },
-  "links_compra": [
-    {
-      "url": "https://shopsustentavel.com/produto/bicicleta-eletrica-800w-48v-15ah-sport-prata"
-    }
-  ]
+  }
 }

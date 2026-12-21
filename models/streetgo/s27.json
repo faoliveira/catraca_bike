@@ -42,22 +42,9 @@
       "url": "https://streetgo.com.br/e-bike-s27/",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://www.elevenbikes.com.br/bicicletas/e-bikes/bicicleta-eletrica-street-go-s27-preta-750wh",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
-    },
-    {
-      "url": "https://www.mercadolivre.com.br/bicicleta-24-streetgo-s27-eletrica-tourney-7v-preto/p/MLB69002277",
-      "tipo": "loja",
-      "acessado_em": "2026-12-11"
     }
   ],
   "links_compra": [
-    {
-      "url": "https://www.elevenbikes.com.br/bicicletas/e-bikes/bicicleta-eletrica-street-go-s27-preta-750wh"
-    },
     {
       "url": "https://www.mercadolivre.com.br/bicicleta-24-streetgo-s27-eletrica-tourney-7v-preto/p/MLB69002277"
     }
