@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-jazz/",
   "preco_sugerido_brl": 9170,
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": [
@@ -21,14 +21,14 @@
     "grupo": "Shimano 1x7",
     "velocidades": 7,
     "tipo_freio": "Disco hidráulico Karasawa HDM-5E",
-    "peso_kg": null,
+    "peso_kg": 35,
     "carga_max_kg": 100
   },
   "ebike": {
     "motor_tipo": "Motor no cubo traseiro 48V",
     "potencia_w": 750,
     "torque_nm": 85,
-    "bateria_wh": null,
+    "bateria_wh": 720,
     "bateria_removivel": true,
     "autonomia_declarada_km": 50,
     "acelerador": true,
@@ -43,17 +43,17 @@
     {
       "url": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-jazz/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://groovebikes.com.br/wp-content/uploads/2025/09/Ficha-Tecnica-Completa_E-Jazz-1.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://groovebikes.com.br/wp-content/uploads/2025/09/Manual-Instrucoes_E-Jazz-1.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     }
   ],
   "imagem": {

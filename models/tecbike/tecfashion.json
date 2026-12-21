@@ -1,0 +1,53 @@
+{
+  "marca": "TecBike",
+  "modelo": "TecFashion",
+  "ano": null,
+  "slug": "tecfashion",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.tecbike.com.br/produtos/bicicletas-eletricas/femininas/bicicleta-eletrica-feminina-tecfashion-aro-26-bateria-de-litio-350-watts",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "16"
+    ],
+    "aro": "26",
+    "suspensao": null,
+    "curso_mm": null,
+    "pneu_largura": "1.5"
+  },
+  "componentes": {
+    "grupo": "Shimano",
+    "velocidades": 21,
+    "tipo_freio": null,
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Motor dianteiro",
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 35,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.tecbike.com.br/produtos/bicicletas-eletricas/femininas/bicicleta-eletrica-feminina-tecfashion-aro-26-bateria-de-litio-350-watts",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "tecbike/tecfashion.webp",
+    "fonte_url": "https://www.tecbike.com.br/produtos/bicicletas-eletricas/femininas/bicicleta-eletrica-feminina-tecfashion-aro-26-bateria-de-litio-350-watts"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "marca": "EZE",
+  "modelo": "Flip Up",
+  "ano": null,
+  "slug": "flip-up",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.ezebikes.com.br/bikes-eletricas/classic/bicicleta-eletrica-autopropelida-eze-flip",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 480,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 40,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.ezebikes.com.br/bikes-eletricas/classic/bicicleta-eletrica-autopropelida-eze-flip",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "eze/flip-up.webp",
+    "fonte_url": "https://www.ezebikes.com.br/bikes-eletricas/classic/bicicleta-eletrica-autopropelida-eze-flip"
+  }
+}

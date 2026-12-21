@@ -1,0 +1,51 @@
+{
+  "marca": "Dream Bike",
+  "modelo": "350W",
+  "ano": null,
+  "slug": "350w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.dreambike.com.br/bicicleta/bicicleta-eletrica-350w",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": null,
+    "aro": "29",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Sun Run 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": "Traseiro",
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 360,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 40,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.dreambike.com.br/bicicleta/bicicleta-eletrica-350w",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "dreambike/350w.webp",
+    "fonte_url": "https://www.dreambike.com.br/bicicleta/bicicleta-eletrica-350w"
+  }
+}

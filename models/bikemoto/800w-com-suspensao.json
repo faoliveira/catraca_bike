@@ -1,0 +1,51 @@
+{
+  "marca": "Bikemoto",
+  "modelo": "800W com Suspensão",
+  "ano": null,
+  "slug": "800w-com-suspensao",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.bikemoto.net/bike-eletrica-800w-com-suspensao-bikemoto-2026-vermelho/prod-9332657/",
+  "preco_sugerido_brl": 7500,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço carbono",
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": null,
+    "suspensao": null,
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": null,
+    "peso_kg": null,
+    "carga_max_kg": 90
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 800,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 30,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 35,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.bikemoto.net/bike-eletrica-800w-com-suspensao-bikemoto-2026-vermelho/prod-9332657/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "bikemoto/800w-com-suspensao.webp",
+    "fonte_url": "https://www.bikemoto.net/bike-eletrica-800w-com-suspensao-bikemoto-2026-vermelho/prod-9332657/"
+  }
+}

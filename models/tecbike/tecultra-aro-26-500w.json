@@ -1,0 +1,54 @@
+{
+  "marca": "TecBike",
+  "modelo": "TecUltra Aro 26 500W",
+  "ano": null,
+  "slug": "tecultra-aro-26-500w",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.tecbike.com.br/bicicletas-eletricas/masculinas/bicicleta-eletrica-aro-26-aluminio-bateria-de-litio-tecultra-500-watts",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "17",
+      "19"
+    ],
+    "aro": "26",
+    "suspensao": "hardtail",
+    "curso_mm": null,
+    "pneu_largura": "1.95"
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney",
+    "velocidades": 21,
+    "tipo_freio": "V-brake",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 48,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.tecbike.com.br/bicicletas-eletricas/masculinas/bicicleta-eletrica-aro-26-aluminio-bateria-de-litio-tecultra-500-watts",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "tecbike/tecultra-aro-26-500w.webp",
+    "fonte_url": "https://www.tecbike.com.br/bicicletas-eletricas/masculinas/bicicleta-eletrica-aro-26-aluminio-bateria-de-litio-tecultra-500-watts"
+  }
+}

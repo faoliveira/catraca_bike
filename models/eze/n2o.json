@@ -1,0 +1,58 @@
+{
+  "marca": "EZE",
+  "modelo": "N2O",
+  "ano": null,
+  "slug": "n2o",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.ezebikes.com.br/bikes-eletricas/speed/bicicleta-eletrica-autopropelida-eze-n2o",
+  "preco_sugerido_brl": 10500,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "21"
+    ],
+    "aro": "27.5",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco",
+    "peso_kg": 22,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 30,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.ezebikes.com.br/bikes-eletricas/speed/bicicleta-eletrica-autopropelida-eze-n2o",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "eze/n2o.webp",
+    "fonte_url": "https://www.ezebikes.com.br/bikes-eletricas/speed/bicicleta-eletrica-autopropelida-eze-n2o"
+  },
+  "links_compra": [
+    {
+      "url": "https://www.ezebikes.com.br/bikes-eletricas/speed/bicicleta-eletrica-autopropelida-eze-n2o"
+    }
+  ]
+}

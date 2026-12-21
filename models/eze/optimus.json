@@ -1,0 +1,51 @@
+{
+  "marca": "EZE",
+  "modelo": "Optimus",
+  "ano": null,
+  "slug": "optimus",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.ezebikes.com.br/ebike-trip/eze-optimus",
+  "preco_sugerido_brl": 14500,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço carbono",
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": "Shimano 7 marchas",
+    "velocidades": 7,
+    "tipo_freio": "Hidráulico",
+    "peso_kg": 44,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 1000,
+    "torque_nm": null,
+    "bateria_wh": 1320,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 100,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.ezebikes.com.br/ebike-trip/eze-optimus",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "eze/optimus.webp",
+    "fonte_url": "https://www.ezebikes.com.br/ebike-trip/eze-optimus"
+  }
+}

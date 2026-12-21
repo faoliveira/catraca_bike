@@ -1,0 +1,53 @@
+{
+  "marca": "Brazil Electric",
+  "modelo": "EcoMOBI 500W",
+  "ano": null,
+  "slug": "ecomobi-500w",
+  "categoria": "ebike",
+  "url_fabricante": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "Único"
+    ],
+    "aro": "24",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "Disco",
+    "peso_kg": null,
+    "carga_max_kg": 110
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 500,
+    "torque_nm": null,
+    "bateria_wh": 360,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 40,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 30,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "brazilelectric/ecomobi-500w.webp",
+    "fonte_url": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027"
+  }
+}

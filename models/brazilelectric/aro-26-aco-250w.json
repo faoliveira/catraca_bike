@@ -1,0 +1,53 @@
+{
+  "marca": "Brazil Electric",
+  "modelo": "Aro 26 Aço 250W",
+  "ano": null,
+  "slug": "aro-26-aco-250w",
+  "categoria": "ebike",
+  "url_fabricante": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço carbono",
+    "tamanhos": [
+      "17"
+    ],
+    "aro": "26",
+    "pneu_largura": null,
+    "suspensao": null,
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "V-brake",
+    "peso_kg": null,
+    "carga_max_kg": 110
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 250,
+    "torque_nm": null,
+    "bateria_wh": 288,
+    "bateria_removivel": false,
+    "autonomia_declarada_km": 40,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "brazilelectric/aro-26-aco-250w.webp",
+    "fonte_url": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "marca": "Specialized",
+  "modelo": "S-Works Turbo Levo 4",
+  "ano": null,
+  "slug": "s-works-turbo-levo-4",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.specialized.com/br/pt/s-works-turbo-levo-4/p/4291509",
+  "preco_sugerido_brl": 124990,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Carbono FACT 11m",
+    "tamanhos": [
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "aro": "27.5/29",
+    "pneu_largura": null,
+    "suspensao": "full",
+    "curso_mm": 160
+  },
+  "componentes": {
+    "grupo": "SRAM XX Eagle Transmission 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico SRAM Maven Ultimate, rotores 220/200 mm",
+    "peso_kg": 23.68,
+    "carga_max_kg": 125
+  },
+  "ebike": {
+    "motor_tipo": "Specialized 3.1 S-Works Motor",
+    "potencia_w": 250,
+    "torque_nm": 111,
+    "bateria_wh": 840,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.specialized.com/br/pt/s-works-turbo-levo-4/p/4291509",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://support.specialized.com/kb/sp_en-us/content/ECV3-9757/Turbo-Levo-4-Motors",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://media.specialized.com/support/collateral/LEVO_G4_USER_MANUAL_PORTUGUESE.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.specialized.com/br/pt/electric-bikes",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "specialized/s-works-turbo-levo-4.webp",
+    "fonte_url": "https://www.specialized.com/br/pt/s-works-turbo-levo-4/p/4291509"
+  }
+}

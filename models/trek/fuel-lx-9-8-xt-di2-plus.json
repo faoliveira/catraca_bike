@@ -1,0 +1,62 @@
+{
+  "marca": "Trek",
+  "modelo": "Fuel+ LX 9.8 XT Di2 2ª Geração",
+  "ano": null,
+  "slug": "fuel-lx-9-8-xt-di2-plus",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/fuel/f/F370/fuel-lx-9-8-xt-di2-2%25c2%25aa-gera%25c3%25a7%25c3%25a3o/81580/",
+  "preco_sugerido_brl": 97000,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Carbono OCLV Mountain",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "XG",
+      "XXG"
+    ],
+    "aro": "29",
+    "pneu_largura": "2.5",
+    "suspensao": "full",
+    "curso_mm": 170
+  },
+  "componentes": {
+    "grupo": "Shimano XT Di2 M8250 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico Shimano XT M8200 de 4 pistões, rotores 200 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": "TQ-HPR60",
+    "potencia_w": 250,
+    "torque_nm": 60,
+    "bateria_wh": 580,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/fuel/f/F370/fuel-lx-9-8-xt-di2-2%25c2%25aa-gera%25c3%25a7%25c3%25a3o/81580/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Drive_Unit/HPR60_Drive_Unit_BHEN_Rev0100_Web.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "trek/fuel-lx-9-8-xt-di2-plus.webp",
+    "fonte_url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/fuel/f/F370/fuel-lx-9-8-xt-di2-2%25c2%25aa-gera%25c3%25a7%25c3%25a3o/81580/"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "marca": "Cannondale",
+  "modelo": "Moterra SL LAB71",
+  "ano": null,
+  "slug": "moterra-sl-lab71",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.cannondale.com/pt-br/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71-c65165u",
+  "preco_sugerido_brl": 134990,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Carbono",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "XG"
+    ],
+    "aro": "27.5/29",
+    "pneu_largura": null,
+    "suspensao": "full",
+    "curso_mm": 160
+  },
+  "componentes": {
+    "grupo": "Shimano XTR Di2 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico Shimano XTR M9220 4 pistões, rotores 203 mm",
+    "peso_kg": null,
+    "carga_max_kg": 138
+  },
+  "ebike": {
+    "motor_tipo": "Shimano EP801",
+    "potencia_w": 250,
+    "torque_nm": 85,
+    "bateria_wh": 601,
+    "bateria_removivel": false,
+    "autonomia_declarada_km": null,
+    "acelerador": false,
+    "assistencia_so_com_pedal": true,
+    "sensor_assistencia": "torque",
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.cannondale.com/pt-br/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71-c65165u",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://bike.shimano.com/en-UK/products/components/pdp.P-DU-EP801.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "cannondale/moterra-sl-lab71.webp",
+    "fonte_url": "https://www.cannondale.com/pt-br/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71-c65165u"
+  }
+}

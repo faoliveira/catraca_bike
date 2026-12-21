@@ -1,0 +1,66 @@
+{
+  "marca": "Trek",
+  "modelo": "Rail+ 8 5ª Geração",
+  "ano": null,
+  "slug": "rail-8",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/rail/f/F344/rail%252b-8-5%25c2%25aa-gera%25c3%25a7%25c3%25a3o/48474/",
+  "preco_sugerido_brl": 53550,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio Alpha Platinum",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "XG"
+    ],
+    "aro": "27.5/29",
+    "pneu_largura": "2.50",
+    "suspensao": "full",
+    "curso_mm": 160
+  },
+  "componentes": {
+    "grupo": "Shimano XT M8100 1x12",
+    "velocidades": 12,
+    "tipo_freio": "Disco hidráulico SRAM DB 8 de 4 pistões, rotores 200 mm",
+    "peso_kg": null,
+    "carga_max_kg": null
+  },
+  "ebike": {
+    "motor_tipo": "Bosch Performance Line CX",
+    "potencia_w": 250,
+    "torque_nm": 120,
+    "bateria_wh": 800,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/rail/f/F344/rail%252b-8-5%25c2%25aa-gera%25c3%25a7%25c3%25a3o/48474/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/rail-plus-high-powered-emtb/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-11"
+    }
+  ],
+  "imagem": {
+    "arquivo": "trek/rail-8.webp",
+    "fonte_url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/rail/f/F344/rail%252b-8-5%25c2%25aa-gera%25c3%25a7%25c3%25a3o/48474/"
+  }
+}

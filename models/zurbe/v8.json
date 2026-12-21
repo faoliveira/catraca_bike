@@ -1,0 +1,56 @@
+{
+  "marca": "Zurbe",
+  "modelo": "V8",
+  "ano": null,
+  "slug": "v8",
+  "categoria": "ebike",
+  "url_fabricante": "https://loja.zurbe.com.br/product/bike-eletrica-zurbe-v8-750w/",
+  "preco_sugerido_brl": 6490,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "suspensao": null,
+    "curso_mm": null,
+    "pneu_largura": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 7,
+    "tipo_freio": "Hidráulico",
+    "peso_kg": 38,
+    "carga_max_kg": 200
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 750,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 50,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 25,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://loja.zurbe.com.br/product/bike-eletrica-zurbe-v8-750w/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "zurbe/v8.webp",
+    "fonte_url": "https://loja.zurbe.com.br/product/bike-eletrica-zurbe-v8-750w/"
+  },
+  "links_compra": [
+    {
+      "url": "https://loja.zurbe.com.br/product/bike-eletrica-zurbe-v8-750w/"
+    }
+  ]
+}

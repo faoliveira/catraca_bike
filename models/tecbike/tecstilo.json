@@ -1,0 +1,53 @@
+{
+  "marca": "TecBike",
+  "modelo": "TecStilo",
+  "ano": null,
+  "slug": "tecstilo",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.tecbike.com.br/bicicleta-eletrica-aro-26-tec-feminina-c-bateria-de-litio",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Aço carbono",
+    "tamanhos": [
+      "15"
+    ],
+    "aro": "26",
+    "suspensao": null,
+    "curso_mm": null,
+    "pneu_largura": "1.95"
+  },
+  "componentes": {
+    "grupo": "Yamada",
+    "velocidades": 18,
+    "tipo_freio": "V-brake",
+    "peso_kg": null,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": null,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": null,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 35,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.tecbike.com.br/bicicleta-eletrica-aro-26-tec-feminina-c-bateria-de-litio",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "tecbike/tecstilo.webp",
+    "fonte_url": "https://www.tecbike.com.br/bicicleta-eletrica-aro-26-tec-feminina-c-bateria-de-litio"
+  }
+}

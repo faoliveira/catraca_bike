@@ -1,0 +1,56 @@
+{
+  "marca": "EZE",
+  "modelo": "Mantis",
+  "ano": null,
+  "slug": "mantis",
+  "categoria": "ebike",
+  "url_fabricante": "https://www.ezebikes.com.br/bikes-eletricas/style/bicicleta-eletrica-autopropelida-eze-mantis",
+  "preco_sugerido_brl": 12900,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "20",
+    "pneu_largura": "4",
+    "suspensao": "full",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "Disco hidráulico",
+    "peso_kg": 30,
+    "carga_max_kg": 150
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 750,
+    "torque_nm": null,
+    "bateria_wh": 624,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 50,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": null,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://www.ezebikes.com.br/bikes-eletricas/style/bicicleta-eletrica-autopropelida-eze-mantis",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "eze/mantis.webp",
+    "fonte_url": "https://www.ezebikes.com.br/bikes-eletricas/style/bicicleta-eletrica-autopropelida-eze-mantis"
+  },
+  "links_compra": [
+    {
+      "url": "https://www.ezebikes.com.br/bikes-eletricas/style/bicicleta-eletrica-autopropelida-eze-mantis"
+    }
+  ]
+}

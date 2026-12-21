@@ -1,0 +1,53 @@
+{
+  "marca": "Brazil Electric",
+  "modelo": "Aro 29 350W",
+  "ano": null,
+  "slug": "aro-29-350w",
+  "categoria": "ebike",
+  "url_fabricante": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027",
+  "preco_sugerido_brl": null,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "19"
+    ],
+    "aro": "29",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 100
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": 21,
+    "tipo_freio": "Disco",
+    "peso_kg": null,
+    "carga_max_kg": 110
+  },
+  "ebike": {
+    "motor_tipo": null,
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 360,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 40,
+    "acelerador": null,
+    "assistencia_so_com_pedal": null,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 30,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "brazilelectric/aro-29-350w.webp",
+    "fonte_url": "https://brazilelectric.com.br/bicicletaseletricasmodelos2027"
+  }
+}
