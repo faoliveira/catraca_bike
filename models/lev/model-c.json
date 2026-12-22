@@ -5,8 +5,8 @@
   "slug": "model-c",
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/products/model-c",
-  "preco_sugerido_brl": 7980,
-  "atualizado_em": "2026-12-11",
+  "preco_sugerido_brl": 8580,
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Aço carbono",
     "tamanhos": null,
@@ -41,12 +41,12 @@
     {
       "url": "https://golev.com.br/products/model-c",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/pages/modelc",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-21"
     }
   ],
   "imagem": {
