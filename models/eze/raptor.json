@@ -43,5 +43,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "eze/raptor.webp",
+    "fonte_url": "https://www.eletricz.com.br/veiculos/bicicleta-eletrica/bicicleta-eletrica-autopropelida-eze-raptor"
+  }
 }

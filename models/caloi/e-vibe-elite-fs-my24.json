@@ -47,5 +47,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "caloi/e-vibe-elite-fs-my24.webp",
+    "fonte_url": "https://cicliville.com.br/produtos/bicicleta-mtb-e-vibe-caloi-full/"
+  }
 }
