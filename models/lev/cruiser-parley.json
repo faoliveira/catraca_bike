@@ -18,7 +18,7 @@
   "componentes": {
     "grupo": "Shimano",
     "velocidades": 7,
-    "tipo_freio": "Disco mecânico",
+    "tipo_freio": null,
     "peso_kg": 29,
     "carga_max_kg": 120
   },
