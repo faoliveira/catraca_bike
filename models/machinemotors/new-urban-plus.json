@@ -1,0 +1,53 @@
+{
+  "marca": "Machine Motors",
+  "modelo": "New Urban+",
+  "ano": null,
+  "slug": "new-urban-plus",
+  "categoria": "ebike",
+  "url_fabricante": "https://machinemotors.com.br/products/urban-plus-803025230",
+  "preco_sugerido_brl": 6890,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": "Alumínio",
+    "tamanhos": [
+      "17"
+    ],
+    "aro": "26",
+    "pneu_largura": null,
+    "suspensao": "hardtail",
+    "curso_mm": 80
+  },
+  "componentes": {
+    "grupo": "Shimano Tourney 7V",
+    "velocidades": 7,
+    "tipo_freio": "Disco mecânico, rotores 160 mm",
+    "peso_kg": 24,
+    "carga_max_kg": 120
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 350,
+    "torque_nm": null,
+    "bateria_wh": 360,
+    "bateria_removivel": true,
+    "autonomia_declarada_km": 40,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 32,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://machinemotors.com.br/products/urban-plus-803025230",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "machinemotors/new-urban-plus.webp",
+    "fonte_url": "https://machinemotors.com.br/products/urban-plus-803025230"
+  }
+}
