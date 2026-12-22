@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/pages/cruiser",
   "preco_sugerido_brl": 9980,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -41,12 +41,12 @@
     {
       "url": "https://golev.com.br/pages/cruiser",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-CRUISER.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/products/farm-cruiser-mini-rosas-pintadas",

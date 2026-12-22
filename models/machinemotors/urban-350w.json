@@ -45,5 +45,9 @@
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "machinemotors/urban-350w.webp",
+    "fonte_url": "https://machinemotors.com.br/products/new-urban"
+  }
 }

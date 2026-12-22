@@ -1,0 +1,51 @@
+{
+  "marca": "Machine Motors",
+  "modelo": "Basic 800W",
+  "ano": null,
+  "slug": "basic-800w",
+  "categoria": "ebike",
+  "url_fabricante": "https://machinemotors.com.br/products/basic-800w",
+  "preco_sugerido_brl": 4990,
+  "atualizado_em": "2026-12-21",
+  "quadro": {
+    "material": null,
+    "tamanhos": null,
+    "aro": "26",
+    "pneu_largura": "2.10",
+    "suspensao": "hardtail",
+    "curso_mm": null
+  },
+  "componentes": {
+    "grupo": null,
+    "velocidades": null,
+    "tipo_freio": "V-brake dianteiro e tambor traseiro",
+    "peso_kg": 53,
+    "carga_max_kg": 130
+  },
+  "ebike": {
+    "motor_tipo": "Cubo traseiro",
+    "potencia_w": 800,
+    "torque_nm": null,
+    "bateria_wh": 720,
+    "bateria_removivel": null,
+    "autonomia_declarada_km": 25,
+    "acelerador": true,
+    "assistencia_so_com_pedal": false,
+    "sensor_assistencia": null,
+    "vel_max_kmh": 45,
+    "vel_destravada_kmh": null,
+    "largura_cm": null,
+    "entre_eixos_cm": null
+  },
+  "fontes": [
+    {
+      "url": "https://machinemotors.com.br/products/basic-800w",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-21"
+    }
+  ],
+  "imagem": {
+    "arquivo": "machinemotors/basic-800w.webp",
+    "fonte_url": "https://machinemotors.com.br/products/basic-800w"
+  }
+}

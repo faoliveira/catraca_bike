@@ -5,8 +5,8 @@
   "slug": "e-bike-l-plus",
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/products/ebikelplus",
-  "preco_sugerido_brl": 8980,
-  "atualizado_em": "2026-12-11",
+  "preco_sugerido_brl": 9880,
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -18,7 +18,7 @@
   "componentes": {
     "grupo": "Shimano 7 velocidades",
     "velocidades": 7,
-    "tipo_freio": "Freios a disco",
+    "tipo_freio": "Disco mecânico",
     "peso_kg": 28,
     "carga_max_kg": 120
   },
@@ -41,12 +41,12 @@
     {
       "url": "https://golev.com.br/products/ebikelplus",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-EBIKE_L_Plus.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     }
   ],
   "imagem": {

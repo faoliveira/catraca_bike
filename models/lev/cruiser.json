@@ -5,8 +5,8 @@
   "slug": "cruiser",
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/pages/cruiser",
-  "preco_sugerido_brl": 9980,
-  "atualizado_em": "2026-12-11",
+  "preco_sugerido_brl": 10580,
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": "Alumínio",
     "tamanhos": null,
@@ -18,7 +18,7 @@
   "componentes": {
     "grupo": "Shimano",
     "velocidades": 7,
-    "tipo_freio": "Disco",
+    "tipo_freio": "Disco mecânico",
     "peso_kg": 29,
     "carga_max_kg": 120
   },
@@ -34,19 +34,19 @@
     "sensor_assistencia": null,
     "vel_max_kmh": 32,
     "vel_destravada_kmh": null,
-    "largura_cm": null,
+    "largura_cm": 60,
     "entre_eixos_cm": null
   },
   "fontes": [
     {
       "url": "https://golev.com.br/pages/cruiser",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-CRUISER.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     }
   ],
   "imagem": {

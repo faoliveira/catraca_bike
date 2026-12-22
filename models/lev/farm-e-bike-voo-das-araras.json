@@ -6,7 +6,7 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/products/farm-ebike-voo-das-araras",
   "preco_sugerido_brl": 6990,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-21",
   "quadro": {
     "material": null,
     "tamanhos": null,
@@ -28,7 +28,7 @@
     "torque_nm": null,
     "bateria_wh": null,
     "bateria_removivel": true,
-    "autonomia_declarada_km": null,
+    "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
@@ -41,12 +41,12 @@
     {
       "url": "https://golev.com.br/products/farm-ebike-voo-das-araras",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/pages/farm",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-EBIKE.pdf",

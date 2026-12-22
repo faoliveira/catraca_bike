@@ -48,5 +48,9 @@
     {
       "url": "https://www.wehawk.com.br/produto/bicicleta-eletrica-wx-19-wehawk-750w-bat-litio-48v-15ah-preta-c-banco-marrom-422402"
     }
-  ]
+  ],
+  "imagem": {
+    "arquivo": "wehawk/wx-19.webp",
+    "fonte_url": "https://www.shopcoopera.com.br/scooter-bicicleta-eletrica-wehawk-wx-19-750w-bateria-litio-48v-15ah-1608221/p"
+  }
 }

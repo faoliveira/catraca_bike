@@ -6,19 +6,19 @@
   "categoria": "ebike",
   "url_fabricante": "https://golev.com.br/products/baer-mate",
   "preco_sugerido_brl": 11580,
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-21",
   "quadro": {
-    "material": null,
+    "material": "Alumínio",
     "tamanhos": null,
     "aro": null,
     "pneu_largura": null,
-    "suspensao": null,
+    "suspensao": "hardtail",
     "curso_mm": null
   },
   "componentes": {
     "grupo": null,
     "velocidades": null,
-    "tipo_freio": null,
+    "tipo_freio": "Disco",
     "peso_kg": null,
     "carga_max_kg": null
   },
@@ -28,7 +28,7 @@
     "torque_nm": null,
     "bateria_wh": 480,
     "bateria_removivel": true,
-    "autonomia_declarada_km": null,
+    "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
     "sensor_assistencia": null,
@@ -41,12 +41,12 @@
     {
       "url": "https://golev.com.br/products/baer-mate",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/pages/baer",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-21"
     },
     {
       "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-CRUISER.pdf",
