@@ -237,11 +237,20 @@ async function compilar(pastaSchemas: string, arquivo: string): Promise<Validate
   return ajv.compile(JSON.parse(await readFile(join(pastaSchemas, arquivo), "utf8")) as object);
 }
 
+/** Quanto tensão × carga pode fugir do Wh declarado: cobre o arredondamento do fabricante, não a troca de bateria. */
+const BATTERY_WH_TOLERANCE = 0.05;
+
 interface Bike {
   marca: string;
   slug: string;
   categoria: string;
-  ebike: { vel_max_kmh: number | null; vel_destravada_kmh: number | null } | null;
+  ebike: {
+    bateria_wh: number | null;
+    tensao_v: number | null;
+    bateria_ah: number | null;
+    vel_max_kmh: number | null;
+    vel_destravada_kmh: number | null;
+  } | null;
   atualizado_em: string;
   fontes: Array<{ acessado_em: string }>;
   imagem?: { arquivo: string };
@@ -355,6 +364,13 @@ export async function validarCatalogo(raiz = RAIZ_PADRAO, opcoes: { hoje?: strin
     const { vel_max_kmh: fabrica = null, vel_destravada_kmh: destravada = null } = bike.ebike ?? {};
     if (destravada !== null && (fabrica === null || destravada <= fabrica)) {
       anotar(arquivo, "ebike.vel_destravada_kmh", "precisa ser maior que vel_max_kmh, a velocidade de fábrica; se o fabricante não anuncia modo destravado, use null");
+    }
+    const { tensao_v = null, bateria_ah = null, bateria_wh = null } = bike.ebike ?? {};
+    if (tensao_v !== null && bateria_ah !== null && bateria_wh !== null) {
+      const batteryWh = tensao_v * bateria_ah;
+      if (Math.abs(batteryWh - bateria_wh) > bateria_wh * BATTERY_WH_TOLERANCE) {
+        anotar(arquivo, "ebike.bateria_ah", `${tensao_v} V × ${bateria_ah} Ah = ${Number(batteryWh.toFixed(1))} Wh, e a diferença para bateria_wh (${bateria_wh} Wh) passa de 5%; confira os três na página do fabricante e use null no que não fechar`);
+      }
     }
     if (bike.atualizado_em > hoje) anotar(arquivo, "atualizado_em", `data no futuro (hoje é ${hoje})`);
     bike.fontes.forEach((fonte, i) => {

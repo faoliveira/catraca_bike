@@ -25,9 +25,13 @@
   "ebike": {
     "motor_tipo": "Hub 350W 36V Brushless",
     "potencia_w": 350,
+    "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 360,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": false,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 35,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -35,7 +39,9 @@
     "vel_max_kmh": 32,
     "vel_destravada_kmh": null,
     "largura_cm": 68,
-    "entre_eixos_cm": 112
+    "entre_eixos_cm": 112,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

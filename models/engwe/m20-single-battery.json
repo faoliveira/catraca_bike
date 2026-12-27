@@ -25,9 +25,13 @@
   "ebike": {
     "motor_tipo": "Cubo traseiro",
     "potencia_w": 750,
+    "potencia_pico_w": null,
     "torque_nm": 55,
     "bateria_wh": 624,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": true,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 75,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -35,7 +39,9 @@
     "vel_max_kmh": 32,
     "vel_destravada_kmh": 45,
     "largura_cm": null,
-    "entre_eixos_cm": 115.2
+    "entre_eixos_cm": 115.2,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

@@ -30,9 +30,13 @@
   "ebike": {
     "motor_tipo": "TQ-HPR60",
     "potencia_w": 250,
+    "potencia_pico_w": null,
     "torque_nm": 60,
     "bateria_wh": 360,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": false,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 96,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -40,7 +44,9 @@
     "vel_max_kmh": 45,
     "vel_destravada_kmh": null,
     "largura_cm": null,
-    "entre_eixos_cm": null
+    "entre_eixos_cm": null,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

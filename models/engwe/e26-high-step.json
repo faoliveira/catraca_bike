@@ -25,9 +25,13 @@
   "ebike": {
     "motor_tipo": "Brushless DC",
     "potencia_w": 250,
+    "potencia_pico_w": null,
     "torque_nm": 70,
     "bateria_wh": 768,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": true,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 140,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -35,7 +39,9 @@
     "vel_max_kmh": 32,
     "vel_destravada_kmh": 45,
     "largura_cm": 69,
-    "entre_eixos_cm": 120.4
+    "entre_eixos_cm": 120.4,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {
