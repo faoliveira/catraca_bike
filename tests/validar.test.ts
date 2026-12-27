@@ -146,6 +146,35 @@ describe("modelos", () => {
     }
   });
 
+  test("tensão × carga foge no máximo 5% do Wh, e só é conferida quando os três existem", async () => {
+    const arquivo = "models/exemplo/exemplo-e-urbana.json";
+    const withBattery = (tensao_v: number | null, bateria_ah: number | null, bateria_wh: number | null) =>
+      problemasCom((p) => editarJson(p, arquivo, (b) => Object.assign(b.ebike as object, { tensao_v, bateria_ah, bateria_wh })));
+    // 36 V × 17,5 Ah é a Shimano BT-E8036, de 630 Wh; os dois últimos estão exatamente no limite, para cima e para baixo.
+    for (const [v, ah, wh] of [[36, 17.5, 630], [48, 15, null], [36, 8.4, 288], [36, 7.6, 288]] as const) {
+      expect(await withBattery(v, ah, wh)).toEqual([]);
+    }
+    for (const [v, ah, wh] of [[36, 16.2, 630], [10, 10.6, 100], [10, 9.4, 100]] as const) {
+      expect(await withBattery(v, ah, wh)).toEqual([
+        { arquivo, campo: "ebike.bateria_ah", mensagem: expect.stringContaining(`bateria_wh (${wh} Wh) passa de 5%`) },
+      ]);
+    }
+  });
+
+  test("garantia vai em meses inteiros", async () => {
+    const arquivo = "models/exemplo/exemplo-e-urbana.json";
+    const withWarranty = (months: number) => problemasCom((p) => editarJson(p, arquivo, (b) => Object.assign(b.ebike as object, { garantia_bateria_meses: months })));
+    expect(await withWarranty(12)).toEqual([]);
+    expect(await withWarranty(1.5)).toEqual([{ arquivo, campo: "ebike.garantia_bateria_meses", mensagem: "use número inteiro ou null" }]);
+    expect(await withWarranty(0)).toEqual([{ arquivo, campo: "ebike.garantia_bateria_meses", mensagem: expect.stringContaining("maior que zero") }]);
+  });
+
+  test("e-bike sem um dos campos do bloco pede null", async () => {
+    const arquivo = "models/exemplo/exemplo-e-urbana.json";
+    const problems = await problemasCom((p) => editarJson(p, arquivo, (b) => delete (b.ebike as Record<string, unknown>).potencia_pico_w));
+    expect(problems).toEqual([{ arquivo, campo: "ebike.potencia_pico_w", mensagem: expect.stringContaining("use null") }]);
+  });
+
   test("marca na pasta errada", async () => {
     const problemas = await problemasCom((p) => editarJson(p, BIKE, (b) => (b.marca = "Outra Marca")));
     expect(problemas).toContainEqual({ arquivo: BIKE, campo: "marca", mensagem: expect.stringContaining("models/outramarca/") });

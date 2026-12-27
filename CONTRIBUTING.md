@@ -93,9 +93,13 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 "ebike": {
   "motor_tipo": "Cubo traseiro",
   "potencia_w": 350,
+  "potencia_pico_w": 750,
   "torque_nm": null,
   "bateria_wh": 748.8,
+  "tensao_v": 48,
+  "bateria_ah": 15.6,
   "bateria_removivel": true,
+  "tempo_recarga_h": 6,
   "autonomia_declarada_km": 60,
   "acelerador": false,
   "assistencia_so_com_pedal": true,
@@ -103,11 +107,18 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
   "vel_max_kmh": 25,
   "vel_destravada_kmh": null,
   "largura_cm": null,
-  "entre_eixos_cm": null
+  "entre_eixos_cm": null,
+  "garantia_bateria_meses": 12,
+  "garantia_motor_meses": 24
 }
 ```
 
-- `potencia_w` é a potência nominal do motor, a que a Resolução Contran 996/2023 limita. Se a página da bike nomeia o motor, mas só dá a potência de pico (como os 600 W do Shimano EP8) ou não dá potência nenhuma, use a nominal que o fabricante do motor publica, com a página dele em `fontes`. Se ele não publicar, use `null`.
+- `potencia_w` é a potência nominal do motor, a que a Resolução Contran 996/2023 limita. Se a página da bike nomeia o motor, mas só dá a potência de pico (como os 600 W do Shimano EP8) ou não dá potência nenhuma, use a nominal que o fabricante do motor publica, com a página dele em `fontes`. Se ele não publicar, use `null`: a potência de pico vai em `potencia_pico_w`, nunca aqui.
+- `potencia_pico_w` só entra quando o fabricante chama o número de pico ou de potência máxima. Se a página diz só "1.000 W", sem dizer qual é, o campo fica `null`. O pico não muda a classe Contran, que olha a potência nominal.
+- `tensao_v` e `bateria_ah` são a tensão e a carga nominais da bateria. Quando a ficha da bateria traz também a capacidade "rated", fique com a nominal, que é a que fecha com o Wh do nome: na Shimano BT-E8036, de 630 Wh, são 36 V × 17,5 Ah. Se a bike sai de fábrica com duas baterias da mesma tensão, some a carga das duas e confira com o Wh total. Com tensões diferentes, use `null` nos dois campos.
+- Com `tensao_v`, `bateria_ah` e `bateria_wh` preenchidos, a validação multiplica tensão por carga e recusa a ficha quando o resultado foge mais de 5% do Wh. Nesse caso, confira os três números na página do fabricante e use `null` no que não fechar.
+- `tempo_recarga_h` é o tempo da carga completa, em horas (`2.5` para 2 h 30 min). Se o fabricante der uma faixa, como "4 a 6 horas", vale o maior valor.
+- `garantia_bateria_meses` e `garantia_motor_meses` são os prazos que o fabricante declara, em meses inteiros: 2 anos são `24`. Garantia única para a bike inteira vale nos dois campos. A garantia do quadro não entra.
 - `assistencia_so_com_pedal` só é `true` quando uma fonte diz que o motor assiste exclusivamente durante a pedalada. A falta de acelerador na página da bike não prova isso.
 - A documentação oficial do fabricante do motor também serve de fonte para `acelerador` e `assistencia_so_com_pedal` quando diz que o sistema só assiste enquanto se pedala, ou que ele não tem acelerador e que a força do motor acompanha a força nos pedais (é o que a Shimano escreve sobre o EP6 e o EP8). Nesse caso, a bike recebe `acelerador: false` e `assistencia_so_com_pedal: true`, com essa página em `fontes` e `tipo` `"fabricante"`, a menos que a página da bike mostre um acelerador. O modo de assistência a pé, que move a bike até 6 km/h sem pedalar, não muda a resposta, porque o § 4º do art. 2º da resolução o permite na bicicleta elétrica. O recurso que segura a assistência por um instante depois da pedalada, como o Extended Boost da Bosch e o assist carry over da Shimano, também não muda. Sem essa documentação, vale o que a página da bike disser.
 - `sensor_assistencia` é `"torque"` quando a fonte diz que o sensor mede a força no pedal, e `"cadencia"` quando diz que ele só percebe o giro do pedal. "Sensor PAS" ou "pedal assistido" sem dizer qual é ficam `null`: os dois tipos se chamam PAS. Quando a página da bike nomeia o motor e não o sensor, vale a documentação do fabricante do motor (a Shimano e a Bosch dizem qual sensor cada sistema usa), com a página dele em `fontes`.
@@ -123,7 +134,7 @@ Numa e-bike, `categoria` é `"ebike"` e o bloco `ebike` traz todos os campos aba
 - Não use `0`, texto vazio ou lista vazia para dado desconhecido: use `null`.
 - Quando duas fontes do fabricante dão valores diferentes, vale a mais específica do modelo: a página ou a ficha técnica dele vence o manual genérico da linha e o bloco de texto que se repete igual nas páginas de vários modelos. Entre duas fontes do próprio modelo, vale a que bate com o resto dela (a bateria cujo Wh confere com a tensão e a carga que ela mesma declara, o torque que aparece igual em todas as seções da página). Sem desempate, use `null` e conte a divergência no Pull Request.
 - Em `fontes`, `tipo` diz quem publicou: `fabricante` só para o site, o manual ou a ficha da marca (ou do fabricante do motor), `loja` para página de venda e `review` para teste publicado. Reclamação, fórum e rede social não entram como fonte.
-- `ebike.bateria_wh` pode ser calculado quando a fonte dá tensão e carga (48 V × 15,6 Ah = 748,8 Wh). Nenhum outro valor é calculado ou estimado, exceto `preco_sugerido_brl` (média ponderada, veja acima).
+- `ebike.bateria_wh` pode ser calculado quando a fonte dá tensão e carga (48 V × 15,6 Ah = 748,8 Wh). Nenhum outro valor é calculado ou estimado, exceto `preco_sugerido_brl` (média ponderada, veja acima) e `ebike.bateria_ah` de bike com duas baterias de fábrica (a soma das duas).
 - O catálogo aceita só bicicletas completas: quadro avulso, scooter e triciclo ficam de fora.
 - `categoria` é `infantil` para bikes sem motor de aro até 20 ou balance, exceto as dobráveis. E-bike continua `ebike`, mesmo com aro pequeno.
 - `quadro.pneu_largura` vai como o fabricante escreve: em polegadas sem aspas (`"2.4"`, `"4.0"`) ou em milímetros (`"38mm"`), e com a barra quando muda com o tamanho (`"2.25/2.4"`). Não converta uma unidade na outra. Num pneu `700x38c`, a largura é `"38mm"`. Se o pneu da frente e o de trás tiverem larguras diferentes, use `null`: a barra é só para a largura que muda com o tamanho do quadro.

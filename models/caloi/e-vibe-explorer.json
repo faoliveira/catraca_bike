@@ -30,9 +30,13 @@
   "ebike": {
     "motor_tipo": "Caloi C75 (central/mid-drive), 36V",
     "potencia_w": 250,
+    "potencia_pico_w": null,
     "torque_nm": 75,
     "bateria_wh": 504,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": null,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,7 +44,9 @@
     "vel_max_kmh": 32,
     "vel_destravada_kmh": null,
     "largura_cm": null,
-    "entre_eixos_cm": null
+    "entre_eixos_cm": null,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

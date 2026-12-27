@@ -28,9 +28,13 @@
   "ebike": {
     "motor_tipo": "Cubo traseiro Bafang",
     "potencia_w": 250,
+    "potencia_pico_w": null,
     "torque_nm": 35,
     "bateria_wh": 417.6,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": true,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 50,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -38,7 +42,9 @@
     "vel_max_kmh": 25,
     "vel_destravada_kmh": null,
     "largura_cm": null,
-    "entre_eixos_cm": null
+    "entre_eixos_cm": null,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

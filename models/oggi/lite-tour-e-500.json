@@ -29,9 +29,13 @@
   "ebike": {
     "motor_tipo": "AKM",
     "potencia_w": 250,
+    "potencia_pico_w": null,
     "torque_nm": 40,
     "bateria_wh": 280,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": false,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -39,7 +43,9 @@
     "vel_max_kmh": null,
     "vel_destravada_kmh": null,
     "largura_cm": 68,
-    "entre_eixos_cm": 102.5
+    "entre_eixos_cm": 102.5,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

@@ -29,9 +29,13 @@
   "ebike": {
     "motor_tipo": "Motor central Bafang M430",
     "potencia_w": 500,
+    "potencia_pico_w": null,
     "torque_nm": 140,
     "bateria_wh": 840,
+    "tensao_v": null,
+    "bateria_ah": null,
     "bateria_removivel": true,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 140,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -39,7 +43,9 @@
     "vel_max_kmh": 45,
     "vel_destravada_kmh": null,
     "largura_cm": 80,
-    "entre_eixos_cm": null
+    "entre_eixos_cm": null,
+    "garantia_bateria_meses": null,
+    "garantia_motor_meses": null
   },
   "fontes": [
     {

@@ -270,7 +270,20 @@
                 {
                   "type": "null"
                 }
-              ]
+              ],
+              "description": "Potência nominal do motor, em W, a que a Resolução Contran 996/2023 limita. Se só houver a de pico, use null aqui e preencha potencia_pico_w."
+            },
+            "potencia_pico_w": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Potência de pico, em W, só quando o fabricante a chama de pico ou máxima. Não entra na conta da classe Contran."
             },
             "torque_nm": {
               "anyOf": [
@@ -294,12 +307,48 @@
                 }
               ]
             },
+            "tensao_v": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Tensão nominal da bateria, em V."
+            },
+            "bateria_ah": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Carga nominal da bateria, em Ah. Com duas baterias de fábrica da mesma tensão, a soma das duas. Quando os três existem, tensao_v × bateria_ah fica a no máximo 5% de bateria_wh."
+            },
             "bateria_removivel": {
               "description": "true quando a fonte diz que a bateria sai da bike para carregar; false quando ela é fixa ou integrada sem remoção.",
               "type": [
                 "boolean",
                 "null"
               ]
+            },
+            "tempo_recarga_h": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Tempo da carga completa declarado pelo fabricante, em horas. Se ele der uma faixa (4 a 6 h), o maior valor."
             },
             "autonomia_declarada_km": {
               "anyOf": [
@@ -384,14 +433,44 @@
                   "type": "null"
                 }
               ]
+            },
+            "garantia_bateria_meses": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Garantia da bateria declarada pelo fabricante, em meses. Garantia única para a bike inteira vale também aqui."
+            },
+            "garantia_motor_meses": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Garantia do motor declarada pelo fabricante, em meses. Garantia única para a bike inteira vale também aqui."
             }
           },
           "required": [
             "motor_tipo",
             "potencia_w",
+            "potencia_pico_w",
             "torque_nm",
             "bateria_wh",
+            "tensao_v",
+            "bateria_ah",
             "bateria_removivel",
+            "tempo_recarga_h",
             "autonomia_declarada_km",
             "acelerador",
             "assistencia_so_com_pedal",
@@ -399,7 +478,9 @@
             "vel_max_kmh",
             "vel_destravada_kmh",
             "largura_cm",
-            "entre_eixos_cm"
+            "entre_eixos_cm",
+            "garantia_bateria_meses",
+            "garantia_motor_meses"
           ],
           "additionalProperties": false
         },
