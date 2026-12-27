@@ -237,8 +237,11 @@ async function compilar(pastaSchemas: string, arquivo: string): Promise<Validate
   return ajv.compile(JSON.parse(await readFile(join(pastaSchemas, arquivo), "utf8")) as object);
 }
 
-/** Quanto tensão × carga pode fugir do Wh declarado: cobre o arredondamento do fabricante, não a troca de bateria. */
-const BATTERY_WH_TOLERANCE = 0.05;
+/**
+ * Quanto tensão × carga pode fugir do Wh declarado: cobre o arredondamento do fabricante, não a troca de bateria. A sobra
+ * ínfima aceita os 5% exatos, que a conta em ponto flutuante passa por um fio (36 V × 7,6 Ah contra 288 Wh).
+ */
+const BATTERY_WH_TOLERANCE = 0.05 + 1e-9;
 
 interface Bike {
   marca: string;
