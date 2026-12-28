@@ -25,7 +25,7 @@
   "ebike": {
     "motor_tipo": "Bafang M430 Central 350 W",
     "potencia_w": 350,
-    "potencia_pico_w": 1000,
+    "potencia_pico_w": null,
     "torque_nm": 120,
     "bateria_wh": 720,
     "tensao_v": 36,

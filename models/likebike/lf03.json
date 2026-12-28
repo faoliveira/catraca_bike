@@ -25,7 +25,7 @@
   "ebike": {
     "motor_tipo": "Cubo",
     "potencia_w": 1000,
-    "potencia_pico_w": 1000,
+    "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 1104,
     "tensao_v": 48,

@@ -25,7 +25,7 @@
   "ebike": {
     "motor_tipo": null,
     "potencia_w": 1000,
-    "potencia_pico_w": 1000,
+    "potencia_pico_w": null,
     "torque_nm": 85,
     "bateria_wh": 960,
     "tensao_v": 48,

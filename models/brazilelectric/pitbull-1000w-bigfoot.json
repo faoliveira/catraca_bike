@@ -33,7 +33,7 @@
     "tensao_v": 48,
     "bateria_ah": 15,
     "bateria_removivel": null,
-    "tempo_recarga_h": 12,
+    "tempo_recarga_h": null,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,

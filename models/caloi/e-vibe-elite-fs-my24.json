@@ -29,7 +29,7 @@
   "ebike": {
     "motor_tipo": "Central Shimano Steps EP600",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 500,
     "torque_nm": 85,
     "bateria_wh": 504,
     "tensao_v": 36,
@@ -55,6 +55,11 @@
     },
     {
       "url": "https://caloi.com/garantia-caloi/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://bike.shimano.com/stories/article/similarities-and-differences-ep801-ep6.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-27"
     }

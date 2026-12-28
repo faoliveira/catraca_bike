@@ -36,7 +36,7 @@
     "tensao_v": 36,
     "bateria_ah": 14,
     "bateria_removivel": null,
-    "tempo_recarga_h": 10,
+    "tempo_recarga_h": 7.5,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -76,6 +76,11 @@
     },
     {
       "url": "https://tswbike.com/garantia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://si.shimano.com/en/um/7K10A/prescribed_charging_time",
       "tipo": "fabricante",
       "acessado_em": "2026-12-27"
     }

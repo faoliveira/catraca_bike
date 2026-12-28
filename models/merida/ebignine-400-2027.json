@@ -30,7 +30,7 @@
   "ebike": {
     "motor_tipo": "Shimano EP6",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 500,
     "torque_nm": 85,
     "bateria_wh": 630,
     "tensao_v": 36,
@@ -76,6 +76,11 @@
     },
     {
       "url": "https://bike.shimano.com/en-AU/products/components/pdp.P-BT-EN806.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://bike.shimano.com/stories/article/similarities-and-differences-ep801-ep6.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-27"
     }
