@@ -30,11 +30,11 @@
   "ebike": {
     "motor_tipo": "Bosch Performance Line CX (BDU384Y)",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 750,
     "torque_nm": 100,
     "bateria_wh": 800,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 21.3,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
@@ -57,7 +57,7 @@
     {
       "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://cdn.css-help-center.prod.connected-biking.cloud/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2026/BES3/DriveUnit_BDU38x_CX/BDU38XY_DriveUnit_MY26_WEU_oReg_v1.pdf",
@@ -68,6 +68,11 @@
       "url": "https://www.scott-sports.com/be/en/product/scott-patron-920-bike",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.bosch-ebike.com/en/products/batteries/powertube-compacttube",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

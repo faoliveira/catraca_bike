@@ -33,8 +33,8 @@
     "potencia_pico_w": null,
     "torque_nm": 85,
     "bateria_wh": 630,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 17.5,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
@@ -73,6 +73,11 @@
       "url": "https://merida-cdn.m-c-g.net/merida-v2/crud-raw/master/media/downloads/manuals/e-bikes/merida-instruction-manual-EPAC-EN-2023-02-10.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-AU/products/components/pdp.P-BT-EN806.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

@@ -33,7 +33,7 @@
     "potencia_pico_w": null,
     "torque_nm": 100,
     "bateria_wh": null,
-    "tensao_v": null,
+    "tensao_v": 36,
     "bateria_ah": null,
     "bateria_removivel": null,
     "tempo_recarga_h": null,
@@ -45,14 +45,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://caloi.com/produto/e-vibe-explorer-suv/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://web.archive.org/web/20261213193857/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/2-%20E-VIBE%20MOUNTAIN%20BIKE/E-Vibe%20Explorer%20MY2025/Ficha%20t%C3%A9cnica%20E-Vibe%20Explorer%20SUV%20MY25.pdf",
@@ -68,6 +68,11 @@
       "url": "https://caloi.com/blog/eletrica/vai-comprar-uma-bike-eletrica-tudo-o-que-voce-precisa-saber-antes-de-decidir/",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://caloi.com/garantia-caloi/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

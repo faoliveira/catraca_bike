@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": 80,
     "bateria_wh": 748.8,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 15.6,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 7.5,
     "autonomia_declarada_km": null,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,29 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 6,
+    "garantia_motor_meses": 6
   },
   "fontes": [
     {
       "url": "https://ravacycle.com.br/produtos/e-pulse-2025",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://grupojpp.com.br/produtos/mobilidade-urbana/e-pulse",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://cdn.sanity.io/files/0m21kron/production/66bbaf59ecfc04c0b62449c7993c26f56d6d22c0.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://ravacycle.com.br/eletricas",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

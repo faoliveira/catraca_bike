@@ -29,13 +29,13 @@
   "ebike": {
     "motor_tipo": "Shimano EP8 (DUEP801) central",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 600,
     "torque_nm": 85,
     "bateria_wh": 630,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 17.5,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 5.7,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -44,8 +44,8 @@
     "vel_destravada_kmh": null,
     "largura_cm": 76,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
@@ -67,6 +67,26 @@
       "url": "https://bike.shimano.com/en-UK/products/components/pdp.P-DU-EP801.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-AU/products/components/pdp.P-BT-EN806.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://productinfo.shimano.com/en/spec/e-bike-battery",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-DU-EP801.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.soulcycles.com.br/institucional/garantia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

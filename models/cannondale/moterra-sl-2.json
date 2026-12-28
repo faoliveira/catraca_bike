@@ -30,13 +30,13 @@
   "ebike": {
     "motor_tipo": "Shimano EP801",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 600,
     "torque_nm": 85,
     "bateria_wh": 601,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 35.9,
+    "bateria_ah": 16.71,
     "bateria_removivel": false,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 4.5,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -67,12 +67,17 @@
     {
       "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://bike.shimano.com/en-UK/products/components/pdp.P-DU-EP801.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-DU-EP801.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

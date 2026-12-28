@@ -33,8 +33,8 @@
     "potencia_pico_w": null,
     "torque_nm": 85,
     "bateria_wh": 750,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 20.1,
     "bateria_removivel": null,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
@@ -45,19 +45,29 @@
     "vel_destravada_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://caloi.com/produto/e-vibe-peak/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2024/BES3/DriveUnit_Perf_CX_BDU37x/Bosch-eBike-Manual-BDU37XY_DriveUnit_MY24_WEU_oReg_v1.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://help.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2022/Bosch-eBike-Manual-Power-Tube-750-MY22_eBikeUS_oReg.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://caloi.com/garantia-caloi/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

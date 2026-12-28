@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": 95,
     "bateria_wh": 960,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 20,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 7.5,
     "autonomia_declarada_km": 90,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 68.58,
     "entre_eixos_cm": 132.08,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://likebikebr.com/products/bicicleta-eletrica-commuter-rail-6-da-likebike-potencia-de-pico-2000w-bateria-48v-20ah",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://likebike.bike/products/likebike-rail6-ebike",

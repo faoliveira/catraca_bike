@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": 60,
     "bateria_wh": 625,
-    "tensao_v": null,
+    "tensao_v": 48,
     "bateria_ah": null,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 7,
     "autonomia_declarada_km": 96,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,19 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": 120.2,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-electra/e-bikes-electra/e-bikes-para-recrea%C3%A7%C3%A3o/ponto-go/f/EF275/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://electra.trekbikes.com/us/en_US/FAQ/pontogo",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

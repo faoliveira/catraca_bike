@@ -30,8 +30,8 @@
     "potencia_pico_w": null,
     "torque_nm": 40,
     "bateria_wh": 374.4,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 10.4,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": 60,
@@ -42,14 +42,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.decathlon.com.br/bicicleta-eletrica-aro-700-e-100-preta-8635822-btwin/p",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

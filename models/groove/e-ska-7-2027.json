@@ -32,8 +32,8 @@
     "potencia_pico_w": null,
     "torque_nm": 110,
     "bateria_wh": 655,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 18.2,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": 100,
@@ -44,14 +44,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 74,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-ska-7-2027/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://groovebikes.com.br/wp-content/uploads/2026/07/Ficha-Tecnica-Bicicleta-Eletrica_E-Ska7-2027.pdf",

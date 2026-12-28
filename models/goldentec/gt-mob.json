@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 216,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 6,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 4,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,19 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://www.lojaget.com.br/bicicleta-eletrica-dobravel-gt-mob-137/p",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://goldentec.com.br/garantia-e-faq",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

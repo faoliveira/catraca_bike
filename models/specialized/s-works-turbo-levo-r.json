@@ -31,13 +31,13 @@
   "ebike": {
     "motor_tipo": "Specialized 3.1 S-Works Motor",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 850,
     "torque_nm": 111,
     "bateria_wh": 840,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 50.96,
+    "bateria_ah": 15.99,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 3.42,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -46,14 +46,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://www.specialized.com/br/pt/s-works-turbo-levo-r/p/4293781",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://support.specialized.com/kb/sp_en-us/content/ECV3-9757/Turbo-Levo-4-Motors",
@@ -63,12 +63,17 @@
     {
       "url": "https://media.specialized.com/support/collateral/LEVO_R_USER_MANUAL_PORTUGUESE.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.specialized.com/br/pt/electric-bikes",
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://media.specialized.com/support/collateral/0000109735-warranty-br-pt.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

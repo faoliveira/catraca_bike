@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": null,
     "potencia_w": 500,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 1000,
     "torque_nm": null,
     "bateria_wh": 720,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 15,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6,
     "autonomia_declarada_km": 60,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 65,
     "entre_eixos_cm": 105.66,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://likebikebr.com/products/bicicleta-eletrica-likebike-my2-modelo-passante-26-polegadas-para-adultos-e-bike-de-deslocamento-diario-certificada-ul-2849",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

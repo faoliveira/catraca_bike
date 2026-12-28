@@ -32,10 +32,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 360,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 10,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 8,
     "autonomia_declarada_km": 30,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -44,14 +44,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 68,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.lojagtsm1.com.br/bicicleta-eletrica-gts-aro-29-freio-a-disco-cambio-shimano-21-marchas-e-amortecedor-gts-m1-advanced-eletrica-350-w-10-ah",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

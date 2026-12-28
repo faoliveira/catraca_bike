@@ -32,10 +32,10 @@
     "potencia_pico_w": null,
     "torque_nm": 40,
     "bateria_wh": 280,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 7.8,
     "bateria_removivel": false,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -44,19 +44,24 @@
     "vel_destravada_kmh": null,
     "largura_cm": 68,
     "entre_eixos_cm": 102.5,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://oggibikes.com.br/bike/lite-tour-e-500/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://oggibikes.com.br/modelos-eletricas/",
       "tipo": "fabricante",
       "acessado_em": "2026-11-10"
+    },
+    {
+      "url": "https://oggibikes.com.br/procedimento-de-garantia/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

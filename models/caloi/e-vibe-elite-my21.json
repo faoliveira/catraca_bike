@@ -32,8 +32,8 @@
     "potencia_pico_w": null,
     "torque_nm": 60,
     "bateria_wh": 504,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 14,
     "bateria_removivel": null,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
@@ -44,14 +44,19 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://web.archive.org/web/20240717035313/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/2-%20E-VIBE%20MOUNTAIN%20BIKE/E-vibe%20Elite%202021/Ficha%20t%C3%A9cnica%20-%20E-Vibe%20Elite_MY21.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://caloi.com/garantia-caloi/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

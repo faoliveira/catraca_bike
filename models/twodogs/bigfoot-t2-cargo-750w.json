@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 672,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 14,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6,
     "autonomia_declarada_km": 65,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": 40,
     "largura_cm": 60,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-bigfoot-t2-cargo-750w-48v/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

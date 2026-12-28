@@ -31,13 +31,13 @@
   "ebike": {
     "motor_tipo": "MAHLE (cubo traseiro)",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 250,
     "torque_nm": 40,
     "bateria_wh": 250,
-    "tensao_v": null,
+    "tensao_v": 36,
     "bateria_ah": null,
     "bateria_removivel": false,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 4,
     "autonomia_declarada_km": 100,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -46,8 +46,8 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
@@ -58,7 +58,7 @@
     {
       "url": "https://prevenda.soulcycles.com.br/e-spry",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://mahle-smartbike.com/x35/",
@@ -78,7 +78,12 @@
     {
       "url": "https://mahle-smartbike.com/wp-content/uploads/2025/12/EN_Dealer%20Dossier%20V1.5-17102025.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-15"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.soulcycles.com.br/institucional/garantia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

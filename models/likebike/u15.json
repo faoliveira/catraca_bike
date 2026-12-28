@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": null,
     "potencia_w": 1000,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 1000,
     "torque_nm": 85,
     "bateria_wh": 960,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 20,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 7.5,
     "autonomia_declarada_km": 90,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://likebikebr.com/products/likebike-bicicleta-eletrica-u15-com-pneus-largos-e-alta-autonomia-1",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

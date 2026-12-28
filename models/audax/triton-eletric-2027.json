@@ -28,13 +28,13 @@
   "ebike": {
     "motor_tipo": "Shimano Steps DU-E8000 (central)",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 500,
     "torque_nm": 70,
     "bateria_wh": 630,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 17.5,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 10.2,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -66,6 +66,21 @@
       "url": "https://si.shimano.com/en/pdfs/sm/2020_E-BIKE_CAT_US/SM-2020_E-BIKE_CAT-003-ENG-US.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-BT-E8036-A.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/um/7GP0B/UM-7GP0B-005-ENG.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://bike.shimano.com/support-and-service/faq/STP0A.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {
