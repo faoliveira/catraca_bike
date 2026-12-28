@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": null,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 12,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 8,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,8 +40,8 @@
     "vel_destravada_kmh": null,
     "largura_cm": 65,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 6,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
@@ -57,7 +57,12 @@
     {
       "url": "https://golev.com.br/cdn/shop/t/13/assets/vtex-pages-manual-EBIKE.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://golev.com.br/pages/garantias",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

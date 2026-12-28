@@ -28,13 +28,13 @@
   "ebike": {
     "motor_tipo": "Motor central Bafang M430",
     "potencia_w": 500,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 890,
     "torque_nm": 120,
     "bateria_wh": 840,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 17.5,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 8,
     "autonomia_declarada_km": 140,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -43,14 +43,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://groovebikes.com.br/produto/bicicleta-eletrica-groove-e-slap-alloy/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://groovebikes.com.br/wp-content/uploads/2025/08/Ficha-Tecnica-Completa_E-Slap-Full-Alloy-2.pdf",

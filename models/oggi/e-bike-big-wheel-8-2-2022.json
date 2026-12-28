@@ -32,8 +32,8 @@
     "potencia_pico_w": null,
     "torque_nm": 50,
     "bateria_wh": 418,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 11.6,
     "bateria_removivel": null,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
@@ -44,14 +44,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-2-2022/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://oggibikes.com.br/modelos-eletricas/",
@@ -62,6 +62,16 @@
       "url": "https://si.shimano.com/pt/pdfs/um/70H0A/UM-70H0A-012-06-POR.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-11-11"
+    },
+    {
+      "url": "https://si.shimano.com/en/pdfs/um/7GP0B/UM-7GP0B-001-ENG.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://oggibikes.com.br/procedimento-de-garantia/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

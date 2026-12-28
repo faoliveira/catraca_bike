@@ -31,7 +31,7 @@
     "potencia_pico_w": null,
     "torque_nm": 70,
     "bateria_wh": 374.4,
-    "tensao_v": null,
+    "tensao_v": 36,
     "bateria_ah": null,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
@@ -50,7 +50,7 @@
     {
       "url": "https://audaxbike.com/bike/254/velora-eletric-2027",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

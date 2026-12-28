@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": 120,
     "bateria_wh": 720,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 20,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 8,
     "autonomia_declarada_km": 80,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 72,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://www.ebikeella.com.br/products/ella-explorer",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.ebikeella.com.br/pages/ella-explorer",
@@ -62,7 +62,12 @@
     {
       "url": "https://www.bafang-e.com/en/oem-area/components/component/motor/m430",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.ebikeella.com.br/pages/garantia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

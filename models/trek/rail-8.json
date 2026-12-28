@@ -30,13 +30,13 @@
   "ebike": {
     "motor_tipo": "Bosch Performance Line CX",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 750,
     "torque_nm": 120,
     "bateria_wh": 800,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 21.3,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6.9,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -45,8 +45,8 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
@@ -62,7 +62,17 @@
     {
       "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.bosch-ebike.com/en/products/batteries/powertube-compacttube",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/ebike_faq/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

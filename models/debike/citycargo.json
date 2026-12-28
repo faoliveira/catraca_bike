@@ -29,9 +29,9 @@
     "torque_nm": null,
     "bateria_wh": null,
     "tensao_v": null,
-    "bateria_ah": null,
+    "bateria_ah": 19.2,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 8,
     "autonomia_declarada_km": 100,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -47,7 +47,7 @@
     {
       "url": "https://www.d-ebike.com/citycargo",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

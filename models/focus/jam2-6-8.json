@@ -30,10 +30,10 @@
   "ebike": {
     "motor_tipo": "Bosch Performance Line CX",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 750,
     "torque_nm": 85,
     "bateria_wh": null,
-    "tensao_v": null,
+    "tensao_v": 36,
     "bateria_ah": null,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
@@ -45,7 +45,7 @@
     "vel_destravada_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
+    "garantia_bateria_meses": 24,
     "garantia_motor_meses": null
   },
   "fontes": [
@@ -67,12 +67,17 @@
     {
       "url": "https://www.bosch-ebike.com/en/products/performance-line-cx",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.focus-bikes.com/manuals/e-bike/bosch/focus_performance-line-cx_purion200_660925000.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.focus-bikes.com/int/faq",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

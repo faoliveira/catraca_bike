@@ -29,10 +29,10 @@
   "ebike": {
     "motor_tipo": "Shimano EP6 DU-EP600 Pico 500 (central)",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 500,
     "torque_nm": 85,
     "bateria_wh": 1170,
-    "tensao_v": null,
+    "tensao_v": 36,
     "bateria_ah": null,
     "bateria_removivel": null,
     "tempo_recarga_h": null,
@@ -51,7 +51,7 @@
     {
       "url": "https://audaxbike.com/bike/252/furion-e6-eagle-70-2027",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
@@ -62,6 +62,11 @@
       "url": "https://si.shimano.com/en/pdfs/sm/2026_E-BIKE_CAT_GB/SM-2026_E-BIKE_CAT-000-ENG-GB.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://productinfo.shimano.com/en/spec/e-bike-battery",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

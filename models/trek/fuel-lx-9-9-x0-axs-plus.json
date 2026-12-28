@@ -31,13 +31,13 @@
   "ebike": {
     "motor_tipo": "TQ-HPR60",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 350,
     "torque_nm": 60,
     "bateria_wh": 580,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 50.26,
+    "bateria_ah": 11.14,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 4,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -46,19 +46,34 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/fuel/f/F370/fuel%252b-lx-9-9-x0-axs-2%25c2%25aa-gera%25c3%25a7%25c3%25a3o/81737/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Drive_Unit/HPR60_Drive_Unit_BHEN_Rev0100_Web.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Battery/HPR50_BatteryV05_BHEN_Rev0201_Web.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.trekbikes.com/us/en_US/FAQ/fuel-plus-gen2/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/ebike_faq/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

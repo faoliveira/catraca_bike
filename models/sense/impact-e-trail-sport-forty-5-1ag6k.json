@@ -29,13 +29,13 @@
   "ebike": {
     "motor_tipo": "Shimano DU-EP600 (central)",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 500,
     "torque_nm": 85,
     "bateria_wh": 630,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 17.5,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 10.2,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -44,8 +44,8 @@
     "vel_destravada_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
@@ -62,6 +62,26 @@
       "url": "https://bike.shimano.com/stories/article/shimano-e-mtb-basics.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/en-NA/products/components/pdp.P-BT-EN806-A.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://si.shimano.com/en/um/7K10A/prescribed_charging_time",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://bike.shimano.com/en-AU/stories/article/similarities-and-differences-ep801-ep6.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.sensebike.com.br/produtos/impact-e-trail-fun/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

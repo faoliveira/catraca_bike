@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 60,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.dreambike.com.br/produtos/carga/bicicleta-de-carga-long-tail",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

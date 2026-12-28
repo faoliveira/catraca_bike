@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 4,
+    "garantia_motor_meses": 4
   },
   "fontes": [
     {
       "url": "https://www.biobike.com.br/bicicletas-eletricas/bicicleta-eletrica-biobike-classic-aro-26",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

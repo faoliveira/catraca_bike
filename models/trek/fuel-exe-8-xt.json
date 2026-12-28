@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": "TQ-HPR50",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 300,
     "torque_nm": 50,
     "bateria_wh": 360,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 50.4,
+    "bateria_ah": 6.8,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 3,
     "autonomia_declarada_km": null,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -40,19 +40,34 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/mountain-bikes/mountain-bikes-el%C3%A9tricas/fuel-exe/fuel-exe-8-xt/p/41554/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.trekbikes.com/br/pt_BR/fuel-exe/",
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Battery/HPR_BatteryV01_BHEN_Rev0401.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.tq-ebike.com/en/help-support/faq",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/ebike_faq/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

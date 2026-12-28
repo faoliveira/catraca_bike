@@ -41,13 +41,18 @@
     "largura_cm": null,
     "entre_eixos_cm": null,
     "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_motor_meses": 6
   },
   "fontes": [
     {
       "url": "https://duosbikes.com.br/portfolio.html",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://duosemobi.com.br/garantias/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

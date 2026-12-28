@@ -30,10 +30,10 @@
     "potencia_pico_w": null,
     "torque_nm": 40,
     "bateria_wh": 374.4,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 10.4,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 5.5,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -42,14 +42,24 @@
     "vel_destravada_kmh": null,
     "largura_cm": 65.4,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://web.archive.org/web/20261213193905/http://docs.caloi.com/04%20-%20EL%C3%89TRICA/1%20-%20SUBCATEGORIA%20E-VIBE%20URBANA/Mobylette/Ficha%20T%C3%A9cnica%20-%20Mobylette_MY21.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-13"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://caloi.com/wp-content/uploads/2025/12/190628.20008-Manual-Mobylette__R02_.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://caloi.com/garantia-caloi/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

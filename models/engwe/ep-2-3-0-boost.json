@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": "Cubo traseiro",
     "potencia_w": 500,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 750,
     "torque_nm": 75,
     "bateria_wh": 648,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 13.5,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 3.5,
     "autonomia_declarada_km": 120,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": 110,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/bicicleta-eletrica-engwe-ep-2-3-0-boost-500w/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

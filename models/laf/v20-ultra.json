@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 720,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 15,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6,
     "autonomia_declarada_km": 60,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,19 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://www.lafbrasil.com.br/bikes/v20-ultra",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.lafbrasil.com.br/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

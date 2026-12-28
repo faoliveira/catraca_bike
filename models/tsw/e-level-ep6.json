@@ -30,13 +30,13 @@
   "ebike": {
     "motor_tipo": "Shimano EP6 (central)",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 500,
     "torque_nm": 85,
     "bateria_wh": 504,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 14,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 7.5,
     "autonomia_declarada_km": null,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -45,14 +45,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 80,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://tswbike.com/p/1236/e-level-ep6",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://si.shimano.com/pt/pdfs/um/7K70A/UM-7K70A-004-POR.pdf",
@@ -67,12 +67,27 @@
     {
       "url": "https://cdn.sanity.io/files/0m21kron/production/fd9dd87407ea5b02ae9a71828de82caab3828230.pdf",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://si.shimano.com/en/pdfs/sm/2026_E-BIKE_CAT_GB/SM-2026_E-BIKE_CAT-000-ENG-GB.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://bike.shimano.com/stories/article/similarities-and-differences-ep801-ep6.html",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://tswbike.com/garantia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://si.shimano.com/en/um/7K10A/prescribed_charging_time",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

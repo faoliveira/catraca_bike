@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": "Cubo traseiro",
     "potencia_w": 500,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 1000,
     "torque_nm": 55,
     "bateria_wh": 624,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 13,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6.5,
     "autonomia_declarada_km": 120,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": 45,
     "largura_cm": null,
     "entre_eixos_cm": 113.5,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-ep-2-pro-fat-bike-eletrica-dobravel-750w-com-suspensao-dupla-cor-cinza-lancamento-pre-venda1/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

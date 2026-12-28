@@ -28,8 +28,8 @@
     "potencia_pico_w": null,
     "torque_nm": 65,
     "bateria_wh": 500,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 10.4,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": 60,
@@ -40,19 +40,24 @@
     "vel_destravada_kmh": null,
     "largura_cm": 70,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://caloi.com/produto/mobylette-2026/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://caloi.com/wp-content/uploads/2026/12/Ficha-tecnica-Mobylette-Azul-MY26.pdf",
       "tipo": "fabricante",
       "acessado_em": "2026-12-21"
+    },
+    {
+      "url": "https://caloi.com/garantia-caloi/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

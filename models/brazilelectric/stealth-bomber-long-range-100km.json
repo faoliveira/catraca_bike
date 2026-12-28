@@ -30,8 +30,8 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 864,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 24,
     "bateria_removivel": null,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": 100,
@@ -42,14 +42,19 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://brazilelectric.com.br/bicicleta-eletrica-modelos-stealth-bomber-1",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://brazilelectric.com.br/manualproprietariobicicletaeletrica",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

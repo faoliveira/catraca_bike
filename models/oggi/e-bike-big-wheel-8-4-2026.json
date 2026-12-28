@@ -29,11 +29,11 @@
   "ebike": {
     "motor_tipo": "Oggi T-130 (central)",
     "potencia_w": 500,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 870,
     "torque_nm": 130,
     "bateria_wh": 840,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 17.5,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": null,
@@ -44,8 +44,8 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
@@ -56,7 +56,12 @@
     {
       "url": "https://oggibikes.com.br/bike/e-bike-big-wheel-8-4/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://oggibikes.com.br/procedimento-de-garantia/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

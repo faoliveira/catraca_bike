@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": "Cubo traseiro",
     "potencia_w": 750,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 1200,
     "torque_nm": null,
     "bateria_wh": 720,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 15,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 5,
     "autonomia_declarada_km": 96,
     "acelerador": null,
     "assistencia_so_com_pedal": null,
@@ -47,7 +47,7 @@
     {
       "url": "https://aimabrasil.com.br/modelos/santa-monica/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

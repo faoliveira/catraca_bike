@@ -25,11 +25,11 @@
   "ebike": {
     "motor_tipo": null,
     "potencia_w": 750,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 1000,
     "torque_nm": 55,
     "bateria_wh": 1248,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 26,
     "bateria_removivel": true,
     "tempo_recarga_h": null,
     "autonomia_declarada_km": 75,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": 45,
     "largura_cm": 68,
     "entre_eixos_cm": 115.2,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-m20-dual-battery-e-bike-fat-750w-com-2-baterias-e-autonomia-ate-120-km-cor-verde-lancamento-pre-venda1/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-14"
+      "acessado_em": "2026-12-27"
     }
   ],
   "links_compra": [

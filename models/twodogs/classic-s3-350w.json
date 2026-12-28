@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 360,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 36,
+    "bateria_ah": 10,
     "bateria_removivel": false,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 6,
     "autonomia_declarada_km": 35,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 68,
     "entre_eixos_cm": 112,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 12,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://twodogs.com/produto/bicicleta-eletrica-two-dogs-classic-s3-350w/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://twodogs.com/wp-content/uploads/2024/10/Bicicleta-Eletrica-Classic-S3-3-Web.jpg",

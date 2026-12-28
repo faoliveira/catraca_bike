@@ -28,10 +28,10 @@
     "potencia_pico_w": null,
     "torque_nm": null,
     "bateria_wh": 624,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 13,
     "bateria_removivel": null,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 8,
     "autonomia_declarada_km": 45,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,19 +40,24 @@
     "vel_destravada_kmh": null,
     "largura_cm": 65,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://inowbrasil.com.br/modelos/v20-mini",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://drive.google.com/file/d/1hfkxTsm4WsfwAm38ukj9jG3iiSYcBPN_/view",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://inowbrasil.com.br/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

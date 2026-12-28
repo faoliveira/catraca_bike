@@ -25,13 +25,13 @@
   "ebike": {
     "motor_tipo": "Brushless DC",
     "potencia_w": 350,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 450,
     "torque_nm": 30,
     "bateria_wh": 480,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 48,
+    "bateria_ah": 10,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 5,
     "autonomia_declarada_km": 42,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -40,14 +40,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": 52,
     "entre_eixos_cm": 88.3,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 3,
+    "garantia_motor_meses": 3
   },
   "fontes": [
     {
       "url": "https://www.engwebikesbrasil.com.br/produtos/engwe-t14-e-bike-dobravel-compacta-250w-com-pneus-14-mobilidade-urbana-inteligente-cor-preto1/",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://us.engwe.com/products/engwe-t14-350w-miniebike",

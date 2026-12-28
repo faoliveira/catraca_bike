@@ -27,13 +27,13 @@
   "ebike": {
     "motor_tipo": null,
     "potencia_w": 350,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 550,
     "torque_nm": null,
     "bateria_wh": null,
     "tensao_v": null,
-    "bateria_ah": null,
+    "bateria_ah": 10,
     "bateria_removivel": true,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 5,
     "autonomia_declarada_km": 30,
     "acelerador": true,
     "assistencia_so_com_pedal": false,
@@ -42,14 +42,19 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 6,
+    "garantia_motor_meses": 12
   },
   "fontes": [
     {
       "url": "https://www.ezebikes.com.br/bikes-eletricas/speed/bicicleta-eletrica-autopropelida-eze-n2o",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-21"
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.ezebikes.com.br/garantia",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {

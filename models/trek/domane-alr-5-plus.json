@@ -30,13 +30,13 @@
   "ebike": {
     "motor_tipo": "TQ-HPR60",
     "potencia_w": 250,
-    "potencia_pico_w": null,
+    "potencia_pico_w": 350,
     "torque_nm": 60,
     "bateria_wh": 360,
-    "tensao_v": null,
-    "bateria_ah": null,
+    "tensao_v": 50.4,
+    "bateria_ah": 6.8,
     "bateria_removivel": false,
-    "tempo_recarga_h": null,
+    "tempo_recarga_h": 3.75,
     "autonomia_declarada_km": 96,
     "acelerador": false,
     "assistencia_so_com_pedal": true,
@@ -45,14 +45,14 @@
     "vel_destravada_kmh": null,
     "largura_cm": null,
     "entre_eixos_cm": null,
-    "garantia_bateria_meses": null,
-    "garantia_motor_meses": null
+    "garantia_bateria_meses": 24,
+    "garantia_motor_meses": 24
   },
   "fontes": [
     {
       "url": "https://www.trekbikes.com/br/pt_BR/bicicletas/bicicletas-el%C3%A9tricas/bicicletas-el%C3%A9tricas-para-ciclismo-de-estrada/domane-alr-5/p/56175/",
       "tipo": "fabricante",
-      "acessado_em": "2026-11-10"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Drive_Unit/HPR60_Drive_Unit_BHEN_Rev0100_Web.pdf",
@@ -62,12 +62,22 @@
     {
       "url": "https://www.trekbikes.com/br/pt_BR/FAQ/domane_plus_ALR",
       "tipo": "fabricante",
-      "acessado_em": "2026-12-11"
+      "acessado_em": "2026-12-27"
     },
     {
       "url": "https://www.tq-ebike.com/en/help-support/faq",
       "tipo": "fabricante",
       "acessado_em": "2026-12-11"
+    },
+    {
+      "url": "https://www.tq-ebike.com/fileadmin/assets/tq-ebike/downloads/manuals/Battery/HPR_BatteryV01_BHEN_Rev0401.pdf",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
+    },
+    {
+      "url": "https://www.trekbikes.com/br/pt_BR/ebike_faq/",
+      "tipo": "fabricante",
+      "acessado_em": "2026-12-27"
     }
   ],
   "imagem": {
